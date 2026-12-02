@@ -79148,6 +79148,68 @@
       "connections": [],
       "priority": 0,
       "relatedLinks": []
+    },
+    {
+      "id": "federal-treasury-pre-budget-submissions-2027-28",
+      "title": "2027-28 Commonwealth Pre-Budget submissions",
+      "jurisdiction": "federal",
+      "participationLevel": "federal",
+      "kind": "government consultation",
+      "body": "Australian Treasury",
+      "place": "Australia",
+      "status": "open",
+      "purpose": "Share ideas and priorities to inform Commonwealth Budget policy.",
+      "method": "Use the website submission route. Treasury recommends DOCX or RTF and accepts PDF; privacy-collection consent is required.",
+      "opens": null,
+      "deadline": {
+        "date": "2027-01-29",
+        "time": null,
+        "timezone": null,
+        "precision": "date",
+        "note": "Date-only deadline. No invitation-specific closing hour or timezone was independently read."
+      },
+      "eligibility": "Individuals, businesses and community groups are invited.",
+      "disclosure": "Treasury guidelines allow publication of names and submissions; confidentiality needs reasons and separated contact details. Ministerial and FOI disclosure can apply. The response form collection statement was not read.",
+      "sourceUrl": "https://consult.treasury.gov.au/2027-28-pre-budget-submissions",
+      "checked": "2026-12-02",
+      "verification": "The matching retrieved invitation and current native index agree on the January deadline. Opening dates differ: 30 November on the native index and 29 November on the retrieved invitation. Native consultation details return only the JavaScript shell. Matching retrieved material is distinguished from that native response.",
+      "sources": [
+        {
+          "url": "https://consult.treasury.gov.au/2027-28-pre-budget-submissions",
+          "title": "Matching official consultation invitation",
+          "access": "Matching retrieved copy crawled today; native HTTPS 200 returns only a JavaScript shell",
+          "supports": "Purpose, response route, eligibility and copied timeline, subject to stated date/access limits"
+        },
+        {
+          "url": "https://treasury.gov.au/consultation",
+          "title": "Current native Treasury catalogue",
+          "access": "Ordinary native HTTPS 200",
+          "supports": "Current catalogue label and listed closing date"
+        },
+        {
+          "url": "https://treasury.gov.au/submission-guidelines",
+          "title": "Treasury submission guidelines",
+          "access": "Ordinary native HTTPS 200 and retrieved copy two weeks old",
+          "supports": "General publication, confidentiality and disclosure conditions"
+        }
+      ],
+      "uncertaintyFields": [
+        "opens",
+        "disclosure"
+      ],
+      "uncertaintyReason": "Opening-day differences or uncorroborated copied timelines are left unresolved. Native form contents and collection-statement terms were not readable.",
+      "parliamentary": false,
+      "groups": [],
+      "connections": [
+        {
+          "type": "system",
+          "title": "Civic ledger",
+          "url": "https://p4a.xyz/pages/civic-ledger.html",
+          "reason": "This invitation accepts Commonwealth Budget policy priorities. The linked Civic ledger explores making major public spending commitments visible beside competing care needs before decisions are signed."
+        }
+      ],
+      "priority": 2,
+      "relatedLinks": []
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
