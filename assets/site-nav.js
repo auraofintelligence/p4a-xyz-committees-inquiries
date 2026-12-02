@@ -228,6 +228,8 @@
   });
 
   const EXTERNAL = [
+    { href: 'https://auraofintelligence.github.io/p4a-membership/apply/', title: 'Membership guide' },
+    { href: 'https://members.p4a.xyz/', title: 'Member sign in' },
     { href: 'https://github.com/auraofintelligence/p4a-xyz-committees-inquiries', title: 'Committees and inquiries source' },
     { href: 'https://github.com/auraofintelligence/p4a-xyz-cinema', title: 'P4A source' },
     { href: 'https://github.com/auraofintelligence/p4a-xyz-cinema/blob/main/LOCALISE_WITH_AN_AGENT.md', title: 'Localise with an agent' },
