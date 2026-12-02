@@ -3174,7 +3174,7 @@
       "jurisdiction": "sa",
       "level": "state-territory",
       "kind": "royal commission",
-      "status": "open",
+      "status": "unverified",
       "purpose": "Help choose inquiry priorities across AI, public services, innovation, work, education and trust. Data centres, national security, copyright and primarily Commonwealth matters are outside this commission's scope.",
       "body": "South Australian Royal Commission into Artificial Intelligence",
       "method": "Register and write/upload through the official online submission tool. Written submissions are not accepted by email.",
@@ -3229,7 +3229,10 @@
           "supports": "Participation conditions and supporting evidence"
         }
       ],
-      "relatedLinks": []
+      "relatedLinks": [],
+      "statusChecked": "2026-12-02",
+      "uncertaintyReason": "The recorded response deadline has elapsed, but a current closure or extension was not verified. The accessible official page retains invitation wording and native origin access returned 403.",
+      "statusNote": "Acceptance rechecked 2 December 2026. The published 2026-11-30 response deadline has passed. An official retrieved copy labelled today still retains invitation wording; ordinary native HTTPS returned 403. This record is uncertain pending current closure, extension or late-acceptance evidence. It does not declare that the inquiry or process ended. Earlier purpose, method, privacy and source-review dates are retained."
     },
     {
       "id": "tas-electoral-amendment-2025",
