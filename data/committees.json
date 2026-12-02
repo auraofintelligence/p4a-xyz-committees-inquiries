@@ -2818,9 +2818,50 @@
       "checked": "2026-11-07",
       "status": "current directory entry",
       "purpose": "Examines referred Bills, proposed amendments and their effect on individual rights and Parliament.",
-      "verification": "Official current committee directory and this individual committee page retrieved and reviewed on 7 November 2026. No open or upcoming public submission call is asserted from committee membership alone.",
-      "inquiries": [],
-      "participationNote": "The Current Bill Inquiries section is empty. The listed Bill inquiries are in Completed Bill Inquiries."
+      "verification": "Official current committee directory and this individual committee page retrieved and reviewed on 7 November 2026. No open or upcoming public submission call is asserted from committee membership alone. Scoped participation update on 2 December 2026: the official committee listing and three Bill inquiry bodies now identify the current inquiries below. Native access returned 403; the committee copy was crawled two days ago and each Bill detail today. This does not refresh committee membership, establishment or whole-directory coverage.",
+      "inquiries": [
+        {
+          "title": "Sentencing and Sexual Offences (Evidence and Procedure) Amendment Bill 2026",
+          "sourceUrl": "https://parliament.nt.gov.au/committees/list/legislative-scrutiny-committee/85-2026",
+          "status": "submissions open",
+          "statusReason": "Specific official call due Friday 4 December 2026; no cutoff hour or timezone printed. Public briefing is a separate observation method.",
+          "checked": "2026-12-02",
+          "deadline": {
+            "date": "2026-12-04",
+            "time": null,
+            "timezone": null,
+            "precision": "date"
+          }
+        },
+        {
+          "title": "Youth Justice and Other Legislation Amendment Bill 2026",
+          "sourceUrl": "https://parliament.nt.gov.au/committees/list/legislative-scrutiny-committee/84-2026",
+          "status": "submissions open",
+          "statusReason": "Specific official call due Friday 4 December 2026; no cutoff hour or timezone printed. Public briefing is a separate observation method.",
+          "checked": "2026-12-02",
+          "deadline": {
+            "date": "2026-12-04",
+            "time": null,
+            "timezone": null,
+            "precision": "date"
+          }
+        },
+        {
+          "title": "Private Security Amendment Bill 2026",
+          "sourceUrl": "https://parliament.nt.gov.au/committees/list/legislative-scrutiny-committee/83-2026",
+          "status": "submissions open",
+          "statusReason": "Specific official call due Friday 4 December 2026; no cutoff hour or timezone printed. Public briefing is a separate observation method.",
+          "checked": "2026-12-02",
+          "deadline": {
+            "date": "2026-12-04",
+            "time": null,
+            "timezone": null,
+            "precision": "date"
+          }
+        }
+      ],
+      "participationNote": "Historical 7 November 2026 observation: the Current Bill Inquiries section was empty and the listed Bills were completed inquiries. Scoped 2 December 2026 update: the current listing now links Serials 85, 84 and 83. Each specific inquiry invites submissions due Friday 4 December 2026, without a printed cutoff hour or timezone, and advertises a separate public briefing that day. The broad directory and committee membership observation remain dated 7 November.",
+      "participationChecked": "2026-12-02"
     },
     {
       "id": "nt-committee-of-members-interests-14th-assembly",
