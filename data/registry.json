@@ -999,9 +999,9 @@
       "title": "Review of the Nature Conservation (Macropod) Conservation Plan 2017",
       "purpose": "Feedback on the replacement framework for commercial macropod management, conservation and welfare.",
       "body": "Department of the Environment, Tourism, Science and Innovation",
-      "status": "unverified",
-      "verification": "The official invitation was directly re-read on 20 November at 6:03 pm Brisbane time and still published 5 pm on 20 November without naming a timezone. No later extension was shown. Current acceptance after the published cutoff could not be verified; the original source check date and deadline information are retained.",
-      "method": "The recorded participation route was email feedback after reading the consultation paper. Check current acceptance before relying on that route after the published 20 November closing information.",
+      "status": "closed",
+      "verification": "On 2 December 2026 the official Queensland Have your say index explicitly lists this consultation as closed on 20 November. The specific invitation was re-read and retains its 5 pm 20 November 2026 cutoff without a timezone; no extension appears. The older prospective wording on the detail page is preserved as an access/status distinction.",
+      "method": "The closed round used email feedback after reading the consultation paper. The former submission route is retained for the record; this entry does not invite a late response.",
       "deadline": {
         "date": "2026-11-20",
         "time": "17:00",
@@ -1011,7 +1011,7 @@
       "eligibility": "Feedback on the paper's questions and other commercial macropod-management matters is invited; no residency restriction is stated.",
       "disclosure": "Department prefers public submissions. Mark confidentiality requests on the front; confidentiality is not guaranteed, including under right-to-information processes.",
       "source": "https://www.qld.gov.au/environment/plants-animals/wildlife-permits/macropods/have-your-say-review-nature-conservation-macropod-conservation-plan-2017",
-      "checked": "2026-11-06",
+      "checked": "2026-12-02",
       "kind": "government consultation",
       "sourceUrl": "https://www.qld.gov.au/environment/plants-animals/wildlife-permits/macropods/have-your-say-review-nature-conservation-macropod-conservation-plan-2017",
       "parliamentary": false,
@@ -1026,14 +1026,21 @@
           "title": "Official inquiry or participation invitation",
           "access": "Primary source reviewed; any unresolved field is noted above",
           "supports": "Purpose, responsible body, participation route and source-specific conditions"
+        },
+        {
+          "url": "https://www.qld.gov.au/government/engage/have-your-say",
+          "title": "Queensland Have your say: recently closed consultations",
+          "access": "Direct native HTTP 200 on 2 December 2026",
+          "supports": "Explicit closure on 20 November, reconciled against the specific invitation",
+          "checked": "2026-12-02"
         }
       ],
       "relatedLinks": [],
       "uncertaintyFields": [
-        "status",
         "deadline"
       ],
-      "uncertaintyReason": "The page retains its published 5 pm on 20 November cutoff but does not name a timezone or confirm current acceptance. No extension was verified. The original date and time are retained rather than replaced with an invented deadline."
+      "uncertaintyReason": "The original 5 pm cutoff has no published timezone. The official index now confirms closure; the detail page retains older prospective wording.",
+      "statusNote": "Contribution round closed on 20 November according to the official government index; policy review completion is not established."
     },
     {
       "id": "qld-end-of-waste-codes",
