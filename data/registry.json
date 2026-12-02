@@ -76211,9 +76211,9 @@
       "kind": "government consultation",
       "body": "Essential Services Commission Victoria",
       "place": "Victoria",
-      "status": "open",
+      "status": "closed",
       "purpose": "Comment on Symphony Assets Pty Ltd as trustee for Symphony Assets Trust’s electricity transmission licence application.",
-      "method": "Use the official form or send a written document via the Commission’s email route.",
+      "method": "This contribution round is closed. Its former routes were the official survey/document upload and the Commission's written-submission email route. Follow the application page for later licensing updates.",
       "opens": "2026-11-04",
       "deadline": {
         "date": "2026-12-02",
@@ -76226,7 +76226,7 @@
       "disclosure": "The Commission generally publishes the submission and name unless requested otherwise, and redacts other personal details. Contributors can request publication without their name or confidential treatment. Anonymous input may receive less weight. The applicant may respond to feedback. The project says it de-identifies feedback on request and notifies contributors if the response is published.",
       "sourceUrl": "https://engage.vic.gov.au/symphony-assets-pty-ltd-as-trustee-for-symphony-assets-trust-transmission-licence-application",
       "checked": "2026-11-18",
-      "verification": "The primary invitation and supporting official sources listed here were checked on 18 November 2026.",
+      "verification": "The primary invitation and supporting official sources listed here were checked on 18 November 2026. Scoped status review on 2 December 2026: The actual public submission form reports open=false on 2 December and retains its published 2 December 2026 17:00 cutoff without a timezone. The project catalogue still labels the project Open for feedback. No extension is verified. Other participation terms retain their earlier review dates.",
       "sources": [
         {
           "url": "https://engage.vic.gov.au/symphony-assets-pty-ltd-as-trustee-for-symphony-assets-trust-transmission-licence-application",
@@ -76245,7 +76245,9 @@
       "groups": [],
       "connections": [],
       "priority": 0,
-      "relatedLinks": []
+      "relatedLinks": [],
+      "statusChecked": "2026-12-02",
+      "statusNote": "The actual public submission form reports open=false on 2 December and retains its published 2 December 2026 17:00 cutoff without a timezone. The project catalogue still labels the project Open for feedback. No extension is verified."
     },
     {
       "id": "vic-epa-laop-asbestos-retention-app051639",
