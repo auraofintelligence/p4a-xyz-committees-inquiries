@@ -77193,6 +77193,61 @@
       "connections": [],
       "priority": 0,
       "relatedLinks": []
+    },
+    {
+      "id": "redland-victoria-point-reserve-access-parking-2026",
+      "title": "Victoria Point Reserve access and parking plan",
+      "jurisdiction": "qld",
+      "participationLevel": "council",
+      "kind": "Council consultation",
+      "body": "Redland City Council",
+      "place": "Victoria Point Reserve, Redland City",
+      "status": "open",
+      "purpose": "Share experiences of access, movement and parking at Victoria Point Reserve to inform a destination access plan. This is a reserve-specific consultation, not a Minjerribah planning round.",
+      "method": "Complete the linked survey and/or add location markers to the interactive map on the official project.",
+      "deadline": {
+        "date": "2026-12-13",
+        "time": null,
+        "timezone": null,
+        "precision": "date",
+        "note": "The invitation prints this closing date without a timezone."
+      },
+      "eligibility": "Council invites people with experience of accessing or travelling around the reserve. No narrower restriction was verified.",
+      "disclosure": "The portal privacy statement and terms apply. Map contributions may be public and remain online; individual survey publication and response-specific confidentiality were not established. Read each tool notice before participating.",
+      "sourceUrl": "https://yoursay.redland.qld.gov.au/lets-talk-access",
+      "checked": "2026-12-02",
+      "verification": "The specific official invitation and listed supporting sources were read on 2 December 2026. Unverified tool or disclosure details are identified separately.",
+      "sources": [
+        {
+          "url": "https://yoursay.redland.qld.gov.au/lets-talk-access",
+          "title": "Official invitation or participation route",
+          "access": "Direct native HTTP 200 on 2 December 2026",
+          "supports": "Scope, contribution method, published dates and source-specific limits",
+          "checked": "2026-12-02"
+        },
+        {
+          "url": "https://yoursay.redland.qld.gov.au/lets-talk-access/victoria-point-access-plan",
+          "title": "Official invitation or participation route",
+          "access": "Direct native HTTP 200 on 2 December 2026",
+          "supports": "Scope, contribution method, published dates and source-specific limits",
+          "checked": "2026-12-02"
+        },
+        {
+          "url": "https://yoursay.redland.qld.gov.au/lets-talk-access/victoria-point-reserve-interactive-map",
+          "title": "Official invitation or participation route",
+          "access": "Direct native HTTP 200 on 2 December 2026",
+          "supports": "Scope, contribution method, published dates and source-specific limits",
+          "checked": "2026-12-02"
+        }
+      ],
+      "parliamentary": false,
+      "groups": [
+        "homelands"
+      ],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": [],
+      "councilId": "qld-council-6250"
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
