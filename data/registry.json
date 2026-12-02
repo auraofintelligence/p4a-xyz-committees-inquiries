@@ -3500,7 +3500,7 @@
       "status": "upcoming",
       "purpose": "Scrutinise government businesses including energy, transport, water, public finance, insurance, irrigation and heritage bodies.",
       "body": "Legislative Council Government Businesses Scrutiny Committees A and B",
-      "method": "Follow the official timetable and public records as published. The Council authorises sittings on 7 and 8 December; no general public submission call was verified.",
+      "method": "Follow the now-published Committee A timetable for 7 December and Committee B timetable for 8 December. Both are labelled Public Hearings in Committee Room 2. No general public submission or speaking invitation was verified.",
       "deadline": {
         "date": null,
         "time": null,
@@ -3511,16 +3511,16 @@
         "2026-12-07",
         "2026-12-08"
       ],
-      "eventTime": "09:00–17:15 (or varied by Chair)",
-      "eventTimezoneNote": "Resolution gives times without explicitly naming a timezone; Hobart local time is inferred, confirm arrangements.",
-      "eligibility": "Committee stakeholder/deliberative proceedings. Check the eventual public timetable for observing; giving evidence requires committee arrangement.",
+      "eventTime": "09:00-17:15 with breaks; Committee B allocations are proposed",
+      "eventTimezoneNote": "Neither published timetable explicitly names a timezone. No timezone is inferred.",
+      "eligibility": "The published programmes are labelled Public Hearings. This is an observation/programme record; giving evidence requires committee arrangement. Entry and booking conditions were not newly verified.",
       "publicity": "Public proceedings and reports may identify participants. No confidential submission route or general public speaking slot was verified.",
       "sourceUrl": "https://www.parliament.tas.gov.au/committees/legislative-council/select-committees/legislative-council-government-businesses-scrutiny-committees-2026",
-      "sourceDateChecked": "2026-11-06",
-      "verification": "direct official committee page and resolution PDF; Council resolution of 27 October 2026 authorises Committee A on 7 December and B on 8 December; committee page timetable sections currently blank.",
-      "evidenceNote": "Council resolution of 27 October 2026 authorises Committee A on 7 December and B on 8 December; committee page timetable sections currently blank.",
+      "sourceDateChecked": "2026-12-02",
+      "verification": "The official committee page was opened as a retrieved body on 2 December, labelled crawled today, and now links both timetables. Their official PDF extracted text was read and supports the existing 7 and 8 December dates, 09:00-17:15 programme bounds, breaks and Committee Room 2. Committee B labels its allocations Proposed Time Allocation. A visual PDF confirmation was not available from the tool; no visual acceptance is claimed.",
+      "evidenceNote": "Both timetable sections now contain official programme links. This updates the earlier blank-timetable observation without converting the scrutiny programme into an open submission call.",
       "callUrl": "https://www.parliament.tas.gov.au/__data/assets/pdf_file/0006/114000/Cof.cor.261027.mem.Clerk-AssistUBR.GBECommitteesAB.Established2026.sp.001.pdf",
-      "checked": "2026-11-06",
+      "checked": "2026-12-02",
       "disclosure": "Public proceedings and reports may identify participants. No confidential submission route or general public speaking slot was verified.",
       "parliamentary": true,
       "groups": [],
@@ -3535,7 +3535,7 @@
       ],
       "priority": 1,
       "place": "TAS",
-      "statusNote": "Participation / observation dates: 2026-12-07, 2026-12-08. 09:00–17:15 (or varied by Chair). Resolution gives times without explicitly naming a timezone; Hobart local time is inferred, confirm arrangements.",
+      "statusNote": "Public hearing programmes: Committee A 7 December and Committee B 8 December 2026, Committee Room 2. Published programme bounds are 09:00-17:15 with breaks; Committee B allocations are proposed. No timezone is printed, and none is inferred.",
       "sources": [
         {
           "url": "https://www.parliament.tas.gov.au/committees/legislative-council/select-committees/legislative-council-government-businesses-scrutiny-committees-2026",
@@ -3548,6 +3548,18 @@
           "title": "Official call / programme",
           "access": "reviewed",
           "supports": "Participation conditions and supporting evidence"
+        },
+        {
+          "url": "https://www.parliament.tas.gov.au/__data/assets/pdf_file/0027/115947/AMENDED-FINAL-2026-GBA-timetable-webpage-updated-261125.pdf",
+          "title": "Committee A published public-hearing timetable",
+          "access": "official PDF extracted text read; visual confirmation unavailable",
+          "supports": "7 December programme, Committee Room 2, published session and break times"
+        },
+        {
+          "url": "https://www.parliament.tas.gov.au/__data/assets/pdf_file/0028/115948/AMENDED-FINAL-GBB-Timetable-2026-8-December-2026.pdf",
+          "title": "Committee B published public-hearing timetable",
+          "access": "official PDF extracted text read; visual confirmation unavailable",
+          "supports": "8 December programme, Committee Room 2 and proposed time allocations"
         }
       ],
       "relatedLinks": [],
