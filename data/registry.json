@@ -78940,6 +78940,57 @@
       "connections": [],
       "priority": 0,
       "relatedLinks": []
+    },
+    {
+      "id": "federal-pwc-nfsa-nitrate-storage-2026",
+      "title": "National Film and Sound Archive nitrate storage facility",
+      "jurisdiction": "federal",
+      "participationLevel": "federal",
+      "kind": "parliamentary inquiry",
+      "body": "Parliamentary Standing Committee on Public Works",
+      "place": "Mitchell, Australian Capital Territory",
+      "status": "open",
+      "purpose": "Comment on the proposed replacement nitrate-film storage facility for the National Film and Sound Archive at Mitchell, ACT.",
+      "method": "Open the specific inquiry through the Public Works Committee website and follow its submission instructions. The committee's signed release confirms website-based submissions; upload fields and formats were not independently readable.",
+      "opens": null,
+      "deadline": {
+        "date": "2027-01-14",
+        "time": null,
+        "timezone": null,
+        "precision": "date",
+        "note": "The official committee release invites submissions by Thursday 14 January 2027. No closing hour or timezone is stated."
+      },
+      "eligibility": "Interested individuals and organisations are invited to make submissions on this proposal.",
+      "disclosure": "Inquiry-specific publication and confidentiality conditions were not independently reviewed. Check the official submission guidance before providing personal information.",
+      "sourceUrl": "https://www.aph.gov.au/Parliamentary_Business/Committees/Joint/Public_Works/NFSAANitrateStorageACT",
+      "checked": "2026-12-02",
+      "verification": "The committee's signed 2 December release was read through ordinary native HTTPS and an official retrieved copy. It individually identifies this proposal and explicitly invites submissions on all six named proposals by 14 January. The exact inquiry link was followed and returned native 403. Referral on 18 November is not treated as the submission opening date.",
+      "sources": [
+        {
+          "url": "https://newshub.medianet.com.au/2026/12/public-works-committee-launches-six-new-inquiries-into-proposed-works/185006/",
+          "title": "Official Parliament of Australia release: six new Public Works inquiries",
+          "access": "Signed committee release on Medianet, independently native HTTPS 200 and retrieved copy crawled today",
+          "supports": "Named proposal, invitation, date-only cutoff, interested individuals/organisations and website route"
+        },
+        {
+          "url": "https://www.aph.gov.au/Parliamentary_Business/Committees/Joint/Public_Works/NFSAANitrateStorageACT",
+          "title": "Exact official inquiry link supplied by the committee release",
+          "access": "Ordinary native HTTPS 403",
+          "supports": "Inquiry identity and follow-up route; form-specific conditions remain unreviewed"
+        }
+      ],
+      "uncertaintyFields": [
+        "opens",
+        "method",
+        "disclosure"
+      ],
+      "uncertaintyReason": "The detailed APH invitation and response tool are access-blocked. Opening day, upload requirements and inquiry-specific publication/confidentiality conditions were not verified.",
+      "parliamentary": true,
+      "committeeId": "federal-joint-74",
+      "groups": [],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": []
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
