@@ -80272,6 +80272,46 @@
       "uncertaintyReason": "The specific current page retains the elapsed 5 pm AEDT cutoff and invitation text. No explicit tool-closure or extension was verified; no current acceptance is inferred.",
       "statusNote": "The specific current page retains the elapsed 5 pm AEDT cutoff and invitation text. No explicit tool-closure or extension was verified; no current acceptance is inferred.",
       "statusChecked": "2026-12-02"
+    },
+    {
+      "id": "wa-child-protection-delivery-2026",
+      "title": "Delivery of child protection in Western Australia",
+      "jurisdiction": "wa",
+      "participationLevel": "state",
+      "kind": "parliamentary inquiry",
+      "body": "Legislative Council Public Administration Committee",
+      "place": "Western Australia",
+      "status": "unverified",
+      "purpose": "Inquiry into child protection responses, care arrangements, workforce, oversight and coordination across government and community-controlled services.",
+      "method": "An indexed official make-a-submission body describes an online lodgement button, email to lcpac@parliament.wa.gov.au, or post to the committee at Parliament House, 4 Harvest Terrace, West Perth WA 6005. The live invitation and response tool were not accessible.",
+      "opens": null,
+      "deadline": {
+        "date": null,
+        "time": null,
+        "timezone": null,
+        "precision": "unknown",
+        "note": "The indexed body refers to a closing date but does not expose that date. No deadline is guessed."
+      },
+      "eligibility": "The indexed official body describes making a submission. Current acceptance, any restrictions and the exact cutoff require verification.",
+      "disclosure": "Publication, anonymity and confidentiality rules for this call were not verified.",
+      "sourceUrl": "https://www.parliament.wa.gov.au/Parliament/commit.nsf/%28EvidenceOnly%29/EF0BA4544569EF8148258EBB000E1301?opendocument=&type=sub",
+      "checked": "2026-12-02",
+      "verification": "Official search-retrieved make-a-submission text, labelled crawled 3 days ago, supplies the new inquiry and intended methods. Native HTTPS returned 403 and web reader detail opens failed. This is retained as an uncertain lead, not a confirmed live open call.",
+      "sources": [
+        {
+          "url": "https://www.parliament.wa.gov.au/Parliament/commit.nsf/%28EvidenceOnly%29/EF0BA4544569EF8148258EBB000E1301?opendocument=&type=sub",
+          "title": "Official indexed make-a-submission lead",
+          "access": "indexed official body; live access failed",
+          "supports": "New inquiry and proposed contribution methods only"
+        }
+      ],
+      "parliamentary": true,
+      "groups": [],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": [],
+      "uncertaintyReason": "Only indexed official invitation text is available. Current acceptance, deadline and response-specific privacy conditions could not be directly verified.",
+      "committeeId": "wa-committee-lcnt0000304a"
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
