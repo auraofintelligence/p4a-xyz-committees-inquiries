@@ -78332,6 +78332,63 @@
       "priority": 0,
       "relatedLinks": [],
       "submissionUrl": "https://www.business.qld.gov.au/industries/mining-energy-water/water/catchments-planning/water-plan-areas/georgina-diamantina/review/have-your-say/submission-form"
+    },
+    {
+      "id": "act-city-hill-park-use-survey-2026",
+      "title": "City Hill park future use and experience survey",
+      "jurisdiction": "act",
+      "level": "state-territory",
+      "kind": "government consultation",
+      "status": "open",
+      "purpose": "Describe how the community would like to use and experience City Hill park. Feedback is intended to inform detailed design, staged implementation and ongoing management.",
+      "body": "ACT Government",
+      "place": "ACT",
+      "method": "Review the masterplan framework and concept design, then complete the linked survey. The invitation expressly does not seek feedback on redesigning the completed framework or concept.",
+      "deadline": {
+        "date": "2026-12-17",
+        "time": null,
+        "timezone": null,
+        "precision": "date",
+        "note": "The direct survey says it is open until Thursday 17 December 2026. No cutoff hour or timezone is printed."
+      },
+      "eligibility": "The wider community is invited to contribute views on using the park; no narrower residence or age restriction was verified in the invitation. Earlier selected People's Panel and stakeholder activities are separate.",
+      "disclosure": "YourSay terms distinguish public posts from surveys, allow report summaries and quotations, and describe handling by government and its platform provider. No anonymous or confidential treatment of individual survey responses was independently established; read the survey collection notice before responding.",
+      "sourceUrl": "https://yoursayconversations.act.gov.au/city-hill-park",
+      "checked": "2026-12-02",
+      "sourceDateChecked": "2026-12-02",
+      "verification": "The current official invitation and its linked participation page or pages were read from ordinary native HTTPS 200 bodies on 2 December 2026. Visible invitation text, specific conditions and remaining form-access limits are distinguished. No response, account creation or contact was performed.",
+      "parliamentary": false,
+      "groups": [],
+      "participationLevel": "state",
+      "connections": [],
+      "priority": 0,
+      "sources": [
+        {
+          "url": "https://yoursayconversations.act.gov.au/city-hill-park",
+          "title": "Official project invitation",
+          "access": "Ordinary native HTTPS 200 body directly read on 2 December 2026; no form submitted",
+          "supports": "Public survey scope and 19 November to 17 December consultation round",
+          "checked": "2026-12-02"
+        },
+        {
+          "url": "https://yoursayconversations.act.gov.au/city-hill-park/city-hill-park-masterplan-framework-concept-design-survey",
+          "title": "Official participation page",
+          "access": "Ordinary native HTTPS 200 body directly read on 2 December 2026; no form submitted",
+          "supports": "Direct survey, date-only 17 December close and instructions to review the concepts first",
+          "checked": "2026-12-02"
+        }
+      ],
+      "relatedLinks": [
+        {
+          "url": "https://yoursayconversations.act.gov.au/city-hill-park/city-hill-park-masterplan-framework-concept-design-survey",
+          "title": "Official participation tool"
+        }
+      ],
+      "opens": "2026-11-19",
+      "uncertaintyFields": [
+        "disclosure"
+      ],
+      "uncertaintyReason": "The date-only cutoff is verified. Tool-specific collection and individual response-publication conditions remain unverified; no anonymous handling is promised."
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
