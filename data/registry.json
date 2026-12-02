@@ -3571,10 +3571,10 @@
       "jurisdiction": "act",
       "level": "state-territory",
       "kind": "parliamentary inquiry",
-      "status": "open",
+      "status": "unverified",
       "purpose": "Scrutinise referred 2025–26 annual and financial reports of ACT Government agencies within this committee's responsibilities.",
       "body": "Standing Committee on Economics, Industry and Recreation",
-      "method": "The direct page labels submissions open and lists the secretariat contact, but publishes no closing date. Confirm the current conditions before preparing or lodging written evidence. Public hearings with ministers and relevant officials run from 9 to 20 November 2026. Watch the official live stream, read the programme or use later recordings/transcripts. Speaking requires committee agreement; this is not an unrestricted public speaking session.",
+      "method": "The current inquiry page is marked Ongoing and lists the earlier 9 to 20 November hearing program. It no longer supplies the earlier open-submission invitation. Current acceptance of new written evidence and any later hearing opportunity remain unverified; use the official inquiry page before preparing a contribution.",
       "deadline": {
         "date": null,
         "time": null,
@@ -3585,15 +3585,15 @@
       "eventStart": "2026-11-09",
       "eventEnd": "2026-11-20",
       "eventTimezoneNote": "See the official session schedule; no session time is invented here.",
-      "submissionStatus": "page-label-open-cutoff-unconfirmed",
+      "submissionStatus": "current-acceptance-unverified",
       "eligibility": "Relevant evidence concerns reports referred to this committee. Public hearing observation is distinct from being invited or approved to give evidence.",
       "publicity": "Public hearings are live streamed and recordings/transcripts are published. Witness names and evidence can become public. Confirm treatment of written evidence and confidentiality with the committee before including sensitive details.",
       "sourceUrl": "https://www.parliament.act.gov.au/parliamentary-business/in-committees/committees-11th-assembly/economics,-industry-and-recreation/inquiry-into-annual-and-financial-reports-2025-26",
       "scheduleUrl": "https://www.parliament.act.gov.au/parliamentary-business/in-committees/public-hearings-schedule",
       "sourceDateChecked": "2026-11-06",
-      "verification": "direct official inquiry and public-hearing schedule pages; The inquiry page labels submissions open despite omission from the index's seven-item open box. No cutoff is given; fresh browser recheck recommended.",
+      "verification": "Scoped current-acceptance check on 2 December 2026: the native 200 inquiry body is marked Ongoing and gives no current written-submission invitation or closing date. The earlier page observation that submissions were open is retained as history and is not treated as continuing acceptance. The advertised November hearing window has elapsed; the inquiry itself is not declared complete.",
       "evidenceNote": "The inquiry page labels submissions open despite omission from the index's seven-item open box. No cutoff is given; fresh browser recheck recommended.",
-      "checked": "2026-11-07",
+      "checked": "2026-12-02",
       "disclosure": "Public hearings are live streamed and recordings/transcripts are published. Witness names and evidence can become public. Confirm treatment of written evidence and confidentiality with the committee before including sensitive details.",
       "parliamentary": true,
       "groups": [],
@@ -3607,10 +3607,24 @@
           "title": "Official inquiry or participation invitation",
           "access": "Primary source reviewed; any unresolved field is noted above",
           "supports": "Purpose, responsible body, participation route and source-specific conditions"
+        },
+        {
+          "url": "https://www.parliament.act.gov.au/parliamentary-business/in-committees/committees-11th-assembly/economics,-industry-and-recreation/inquiry-into-annual-and-financial-reports-2025-26",
+          "title": "Official inquiry: current acceptance not established",
+          "access": "Ordinary native HTTPS 200 directly read on 2 December 2026",
+          "supports": "Current Ongoing label, retained old program and absence of a new written invitation",
+          "checked": "2026-12-02"
         }
       ],
       "relatedLinks": [],
-      "committeeId": "act-committee-economics-2c-industry-and-recreation"
+      "committeeId": "act-committee-economics-2c-industry-and-recreation",
+      "statusChecked": "2026-12-02",
+      "uncertaintyFields": [
+        "status",
+        "deadline"
+      ],
+      "uncertaintyReason": "An ongoing inquiry and an old hearing program do not establish current acceptance. No new submission cutoff or explicit written-round closure was verified. The 12 May 2027 reporting date remains separate.",
+      "statusNote": "Current written acceptance is unverified; no closure of the whole inquiry is inferred."
     },
     {
       "id": "act-annual-reports-environment",
