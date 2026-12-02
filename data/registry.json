@@ -3018,7 +3018,7 @@
       "jurisdiction": "tas",
       "level": "state-territory",
       "kind": "parliamentary inquiry",
-      "status": "open",
+      "status": "unverified",
       "purpose": "Hear from candidates, voters and the community about election administration and accessibility, including improvements.",
       "body": "Joint Standing Committee on Electoral Matters",
       "method": "Written submission by email to electoralmatters@parliament.tas.gov.au or post to the committee secretary, House of Assembly, Parliament House, Hobart TAS 7000.",
@@ -3066,7 +3066,10 @@
         }
       ],
       "relatedLinks": [],
-      "committeeId": "tas-committee-2efb165f4fd5"
+      "committeeId": "tas-committee-2efb165f4fd5",
+      "statusChecked": "2026-12-02",
+      "uncertaintyReason": "The recorded response deadline has elapsed, but a current closure or extension was not verified. The accessible official page retains invitation wording and native origin access returned 403.",
+      "statusNote": "Acceptance rechecked 2 December 2026. The published 2026-11-30 response deadline has passed. An official retrieved copy labelled 2 weeks still retains invitation wording; ordinary native HTTPS returned 403. This record is uncertain pending current closure, extension or late-acceptance evidence. It does not declare that the inquiry or process ended. Earlier purpose, method, privacy and source-review dates are retained."
     },
     {
       "id": "vic-sentencing-act-review-2027",
