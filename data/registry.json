@@ -76438,9 +76438,9 @@
       "kind": "government consultation",
       "body": "Australian Treasury",
       "place": "Australia",
-      "status": "open",
+      "status": "closed",
       "purpose": "Comment on draft Banking Act amendments raising the estate court-fee withdrawal limit from $15,000 to $30,000, and Financial Accountability Regime ministerial rules raising the enhanced bank notification threshold from $20 billion to $30 billion.",
-      "method": "Use Make a submission on Treasury's consultation page. The invitation recommends a DOCX or RTF response, with PDF accepted as an alternative, and requires agreement to its privacy collection statement. The listed unit email addresses are enquiry contacts.",
+      "method": "This contribution round is closed. The former route was Make a submission on Treasury's consultation page; follow the official page for later developments.",
       "opens": null,
       "deadline": {
         "date": "2026-11-20",
@@ -76454,7 +76454,7 @@
       "disclosure": "Treasury may publish submissions and names. Confidentiality requests need reasons and separate contact details. Material can reach ministers or FOI processes. Submission grants Treasury a permanent licence to reuse it.",
       "sourceUrl": "https://consult.treasury.gov.au/c2026-813364",
       "checked": "2026-11-20",
-      "verification": "Official Treasury invitation, consultation index and linked submission guidelines reviewed on 20 November 2026. Both invitation and index give 20 November as the closing date. The guidelines explicitly permit submissions until midnight AEST on the closing day.",
+      "verification": "Official Treasury invitation, consultation index and linked submission guidelines reviewed on 20 November 2026. Both invitation and index give 20 November as the closing date. The guidelines explicitly permit submissions until midnight AEST on the closing day. Scoped status review on 2 December 2026: The official retrieved invitation explicitly marks the round Closed on 20 November 2026. No extension is verified. Other participation terms retain their earlier review dates.",
       "sources": [
         {
           "url": "https://consult.treasury.gov.au/c2026-813364",
@@ -76488,7 +76488,9 @@
         "economy",
         "governance"
       ],
-      "relatedLinks": []
+      "relatedLinks": [],
+      "statusChecked": "2026-12-02",
+      "statusNote": "The official retrieved invitation explicitly marks the round Closed on 20 November 2026. No extension is verified."
     },
     {
       "id": "wa-blacksmith-transport-corridor-referral-2026",
