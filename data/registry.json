@@ -226,7 +226,7 @@
       "body": "Redland City Council",
       "place": "Redland City, including Minjerribah",
       "kind": "Council local-law consultation",
-      "status": "open",
+      "status": "closed",
       "purpose": "Review proposed rules for hens, miniature goats and honeybees, with location-specific dog access proposals elsewhere in Redland City.",
       "method": "Read the explanatory notes and complete the short Your Say survey.",
       "opens": "2026-10-26",
@@ -252,11 +252,18 @@
           "title": "Council news: Community to have a say on proposed changes to animal local laws",
           "access": "directly read",
           "supports": "26 October–22 November 2026 period and scope"
+        },
+        {
+          "url": "https://yoursay.redland.qld.gov.au/local-laws-amendments/animal-management-local-laws",
+          "title": "Council invitation: verified contribution-round closure",
+          "access": "Direct native HTTP 200 on 2 December 2026",
+          "supports": "The specific Council invitation explicitly says the engagement closed on 22 November and feedback is under review.",
+          "checked": "2026-12-02"
         }
       ],
-      "checked": "2026-11-06",
+      "checked": "2026-12-02",
       "jurisdiction": "qld",
-      "verification": "Direct primary-source page reviewed",
+      "verification": "Closure-only review on 2 December 2026: The specific Council invitation explicitly says the engagement closed on 22 November and feedback is under review. Earlier invitation dates, methods, eligibility and publication caveats are retained as the history of this round.",
       "parliamentary": false,
       "groups": [
         "homelands"
@@ -264,7 +271,8 @@
       "participationLevel": "council",
       "connections": [],
       "priority": 0,
-      "relatedLinks": []
+      "relatedLinks": [],
+      "statusNote": "The contribution round is closed. Council is reviewing feedback before considering changes; final adoption is not established."
     },
     {
       "id": "redland-city-plan-preliminary-feedback",
