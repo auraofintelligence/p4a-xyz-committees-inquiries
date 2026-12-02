@@ -2480,10 +2480,10 @@
       "jurisdiction": "act",
       "level": "state-territory",
       "kind": "parliamentary inquiry",
-      "status": "open",
+      "status": "closed",
       "purpose": "Public evidence on Gambling Amendment Bills. Read the linked terms of reference before preparing a contribution.",
       "body": "Standing Committee on Economics, Industry and Recreation",
-      "method": "Email (preferred) to LACommitteeEconomics@parliament.act.gov.au or post to the named committee, ACT Legislative Assembly, GPO Box 1020, Canberra ACT 2601.",
+      "method": "The written-submission round has closed. Its earlier email/post routes are retained in the historical record; this entry does not invite a late response. Check the inquiry page for later hearings.",
       "deadline": {
         "date": "2026-11-22",
         "time": "17:00",
@@ -2495,9 +2495,9 @@
       "publicity": "Submissions may be published online; personal contact details are removed. Publication of names is not promised confidential.",
       "sourceUrl": "https://www.parliament.act.gov.au/parliamentary-business/in-committees/committees-11th-assembly/economics,-industry-and-recreation/Inquiry-into-Gambling-Amendment-Bills",
       "sourceDateChecked": "2026-11-06",
-      "verification": "direct official page; Direct page states submissions open and separately specifies submissions close 5pm on the recorded date.",
+      "verification": "Closure-only review on 2 December 2026: the fresh native 200 inquiry body expressly says submissions have now closed and identifies 22 November as the closing date. The inquiry itself is ongoing and advertises a separate 9 December hearing; no conclusion of the inquiry is inferred.",
       "evidenceNote": "Direct page states submissions open and separately specifies submissions close 5pm on the recorded date.",
-      "checked": "2026-11-07",
+      "checked": "2026-12-02",
       "disclosure": "Submissions may be published online; personal contact details are removed. Publication of names is not promised confidential.",
       "parliamentary": true,
       "groups": [],
@@ -2518,6 +2518,13 @@
           "title": "Official inquiry or participation invitation",
           "access": "Primary source reviewed; any unresolved field is noted above",
           "supports": "Purpose, responsible body, participation route and source-specific conditions"
+        },
+        {
+          "url": "https://www.parliament.act.gov.au/parliamentary-business/in-committees/committees-11th-assembly/economics,-industry-and-recreation/Inquiry-into-Gambling-Amendment-Bills",
+          "title": "Official inquiry: closed written round",
+          "access": "Ordinary native HTTPS 200 body directly read on 2 December 2026",
+          "supports": "Explicit closure on 22 November, continuing inquiry and distinct future hearing",
+          "checked": "2026-12-02"
         }
       ],
       "relatedLinks": [
@@ -2528,7 +2535,9 @@
           "after": " retrieves and cites legal text you have indexed. Check the current official legislation and the date that applies to your question."
         }
       ],
-      "committeeId": "act-committee-economics-2c-industry-and-recreation"
+      "committeeId": "act-committee-economics-2c-industry-and-recreation",
+      "statusChecked": "2026-12-02",
+      "statusNote": "Written-submission round closed; the later public hearing is a separate observation opportunity."
     },
     {
       "id": "act-domestic-violence-agencies",
