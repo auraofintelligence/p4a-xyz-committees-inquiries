@@ -78237,6 +78237,48 @@
       "priority": 0,
       "relatedLinks": [],
       "opens": "2026-11-05"
+    },
+    {
+      "id": "nsw-macleay-water-sharing-plan-2026",
+      "title": "Draft Macleay Unregulated and Alluvial Water Sources sharing plan",
+      "jurisdiction": "nsw",
+      "participationLevel": "state",
+      "kind": "government consultation",
+      "body": "NSW Department of Climate Change, Energy, the Environment and Water",
+      "place": "Macleay catchment, New South Wales",
+      "status": "open",
+      "purpose": "Comment on proposed water-sharing rules in the draft replacement plan for the Macleay Unregulated and Alluvial Water Sources.",
+      "method": "Use the online submission route on the department's consultation page, email water.enquiries@dcceew.nsw.gov.au, or post to Macleay Unregulated and Alluvial Water Sources WSP, NSW DCCEEW, Locked Bag 5022, Parramatta NSW 2124.",
+      "opens": "2026-10-21",
+      "deadline": {
+        "date": "2026-12-15",
+        "time": null,
+        "timezone": null,
+        "precision": "date",
+        "note": "No timezone is printed by the reviewed invitation. No closing hour is assigned where the visible invitation gives a date only."
+      },
+      "eligibility": "Local communities, water users, interest groups, businesses and other interested parties are invited.",
+      "disclosure": "The project-specific conditions for publishing individual responses or contributor details were not confirmed. Review the official collection notice before providing personal information.",
+      "sourceUrl": "https://www.nsw.gov.au/have-your-say/draft-macleay-water-sharing-plan",
+      "checked": "2026-12-02",
+      "verification": "The specific official invitation and its current linked destination were read through ordinary Windows HTTPS with normal TLS/default headers on 2 December 2026. Only the described participation round is represented; no project approval, completed hearing, consent or broader catalogue coverage is inferred.",
+      "sources": [
+        {
+          "url": "https://www.nsw.gov.au/have-your-say/draft-macleay-water-sharing-plan",
+          "title": "Official NSW Government invitation",
+          "access": "Ordinary native HTTPS 200, with final destination recorded in evidence",
+          "supports": "Purpose, responsible body, participation route, literal deadline and source-specific caveats"
+        }
+      ],
+      "parliamentary": false,
+      "groups": [],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": [],
+      "uncertaintyFields": [
+        "disclosure"
+      ],
+      "uncertaintyReason": "The invitation gives a closing date without a closing hour or timezone. Its advertised November webinar and community meetings are past events; no new meeting is inferred."
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
