@@ -79395,6 +79395,60 @@
       "connections": [],
       "priority": 0,
       "relatedLinks": []
+    },
+    {
+      "id": "federal-dvsc-military-sexual-violence-submissions-2027",
+      "title": "Military Sexual Violence Inquiry: public submissions",
+      "jurisdiction": "federal",
+      "participationLevel": "federal",
+      "kind": "government inquiry",
+      "body": "Defence and Veterans' Service Commission",
+      "place": "Australia",
+      "status": "upcoming",
+      "purpose": "Provide evidence and ideas about preventing and responding to military sexual violence, including reporting, support, justice and systemic accountability. The inquiry does not investigate individual cases.",
+      "method": "An online submission form will be linked on the official inquiry page from 11 January 2027. Written submissions run from 11 January to 14 March 2027; this is separate from planned community consultations.",
+      "opens": "2027-01-11",
+      "deadline": {
+        "date": "2027-03-14",
+        "time": null,
+        "timezone": null,
+        "precision": "date",
+        "note": "The inquiry gives opening and closing dates only; no hour or timezone is printed."
+      },
+      "eligibility": "Individuals and organisations with relevant perspectives, expertise or lived experience may contribute. Personal experience of military sexual violence is not required.",
+      "disclosure": "The preparation factsheet says collection and storage follow the Australian Privacy Principles and DVSC privacy policy. It asks contributors not to identify other people without permission and to consider operationally sensitive or classified information. Publication and confidentiality options in the future online form were not confirmed.",
+      "sourceUrl": "https://www.dvsc.gov.au/inquiries/MSV",
+      "checked": "2026-12-02",
+      "verification": "The current official inquiry page and 1 December commencement announcement were read through ordinary native HTTPS on 2 December. The preparation factsheet was read as official retrieved PDF text. The online response form is not yet published.",
+      "sources": [
+        {
+          "url": "https://www.dvsc.gov.au/inquiries/MSV",
+          "title": "Official Military Sexual Violence Inquiry participation page",
+          "access": "Ordinary native HTTPS 200",
+          "supports": "Scope, broad eligibility, 11 January to 14 March dates and future form route"
+        },
+        {
+          "url": "https://www.dvsc.gov.au/news/commencement-military-sexual-violence-inquiry",
+          "title": "Official 1 December inquiry commencement announcement",
+          "access": "Ordinary native HTTPS 200",
+          "supports": "Upcoming submission period and form publication plan"
+        },
+        {
+          "url": "https://www.dvsc.gov.au/sites/default/files/2026-12/Factsheet%20-%20Preparing%20your%20submission.pdf",
+          "title": "Preparing your submission factsheet, updated 1 December",
+          "access": "Official retrieved PDF text, crawled today",
+          "supports": "Eligibility, scope and personal-information cautions"
+        }
+      ],
+      "uncertaintyFields": [
+        "disclosure"
+      ],
+      "uncertaintyReason": "The submission form will be published on 11 January; form-specific publication/confidentiality choices are not yet verified.",
+      "parliamentary": false,
+      "groups": [],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": []
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
