@@ -2896,7 +2896,7 @@
       "publicity": "The committee decides publication. Request publication with/without name, or partial/full confidentiality with reasons; a request is considered, not guaranteed. Hearing invitations are decided by the committee.",
       "sourceUrl": "https://www.parliament.nsw.gov.au/parliamentary-business/committees/inquiry-details?committeeInquiryId=3216",
       "sourceDateChecked": "2026-11-06",
-      "verification": "direct official page; Both are the two results on the official open-submissions index, and each direct page says it is receiving submissions.",
+      "verification": "direct official page; Both are the two results on the official open-submissions index, and each direct page says it is receiving submissions. Scoped 2 December venue reconciliation: the current official retrieved page names Dubbo RSL for the advertised 1 December hearing. The earlier date and all other events are retained. No hearing completion or transcript contents are asserted.",
       "evidenceNote": "Both are the two results on the official open-submissions index, and each direct page says it is receiving submissions.",
       "guidanceUrl": "https://www.parliament.nsw.gov.au/_media/documents/lc/lc-committees/Factsheet_Making-a-submission.pdf",
       "checked": "2026-11-06",
@@ -2919,6 +2919,12 @@
           "title": "Official submission guidance",
           "access": "reviewed",
           "supports": "Participation conditions and supporting evidence"
+        },
+        {
+          "url": "https://www.parliament.nsw.gov.au/parliamentary-business/committees/inquiry-details?committeeInquiryId=3216",
+          "title": "Official Firearms inquiry hearing venue reconciliation",
+          "access": "Official retrieved copy crawled today; native request returned 403",
+          "supports": "Dubbo RSL, Dubbo NSW 2830 replaces the previous venue-to-be-confirmed label for 1 December"
         }
       ],
       "relatedLinks": [
@@ -2937,7 +2943,7 @@
         },
         {
           "date": "2026-12-01",
-          "label": "Hearing - Venue to be confirmed, Dubbo"
+          "label": "Hearing - Dubbo RSL, Dubbo NSW 2830"
         },
         {
           "date": "2026-12-07",
@@ -2955,7 +2961,8 @@
           "date": "2027-02-02",
           "label": "Hearing - Macquarie Room, Parliament House, Sydney"
         }
-      ]
+      ],
+      "hearingVenueChecked": "2026-12-02"
     },
     {
       "id": "tas-lc-elections-2026",
