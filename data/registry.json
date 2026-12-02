@@ -77067,6 +77067,61 @@
         }
       ],
       "committeeId": "nt-legislative-scrutiny-committee"
+    },
+    {
+      "id": "federal-treasury-cdr-fapi2-draft-standards-2026",
+      "title": "Consumer Data Right FAPI 2.0 alignment: draft standards",
+      "jurisdiction": "federal",
+      "participationLevel": "federal",
+      "kind": "government consultation",
+      "body": "Australian Treasury / Data Standards Body",
+      "place": "Australia",
+      "status": "open",
+      "purpose": "Comment on draft CDR standards aligning security with the FAPI 2.0 profile.",
+      "method": "Use the website submission route. Treasury recommends DOCX or RTF and accepts PDF; privacy-collection consent is required.",
+      "opens": null,
+      "deadline": {
+        "date": "2026-12-03",
+        "time": null,
+        "timezone": null,
+        "precision": "date",
+        "note": "Date-only deadline. No invitation-specific closing hour or timezone was independently read."
+      },
+      "eligibility": "Public feedback is invited; no narrower restriction was stated.",
+      "disclosure": "Treasury guidelines allow publication of names and submissions; confidentiality needs reasons and separated contact details. Ministerial and FOI disclosure can apply. The response form collection statement was not read.",
+      "sourceUrl": "https://consult.treasury.gov.au/c2026-815797",
+      "checked": "2026-12-02",
+      "verification": "The matching retrieved invitation explicitly extends the original 26 November deadline to 3 December. The current native index agrees on 3 December. Opening dates differ: 29 October on the native index and 28 October on the retrieved invitation. Native consultation details return only the JavaScript shell. Matching retrieved material is distinguished from that native response.",
+      "sources": [
+        {
+          "url": "https://consult.treasury.gov.au/c2026-815797",
+          "title": "Matching official consultation invitation",
+          "access": "Matching retrieved copy crawled yesterday; native HTTPS 200 returns only a JavaScript shell",
+          "supports": "Purpose, response route, eligibility and copied timeline, subject to stated date/access limits"
+        },
+        {
+          "url": "https://treasury.gov.au/consultation",
+          "title": "Current native Treasury catalogue",
+          "access": "Ordinary native HTTPS 200",
+          "supports": "Current catalogue label and listed closing date"
+        },
+        {
+          "url": "https://treasury.gov.au/submission-guidelines",
+          "title": "Treasury submission guidelines",
+          "access": "Ordinary native HTTPS 200 and retrieved copy two weeks old",
+          "supports": "General publication, confidentiality and disclosure conditions"
+        }
+      ],
+      "uncertaintyFields": [
+        "opens",
+        "disclosure"
+      ],
+      "uncertaintyReason": "Opening-day differences or uncorroborated copied timelines are left unresolved. Native form contents and collection-statement terms were not readable.",
+      "parliamentary": false,
+      "groups": [],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": []
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
