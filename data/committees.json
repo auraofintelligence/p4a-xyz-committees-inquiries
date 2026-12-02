@@ -49,8 +49,10 @@
       "jurisdiction": "sa",
       "sourceUrl": "https://www.parliament.sa.gov.au/en/Committees/Committees-List",
       "checked": "2026-11-07",
-      "listedCount": 19,
-      "note": "All 19 current committee entries and current/future inquiry folders were enumerated through the Parliament’s official public API. Its house field identifies administration and does not always establish the full membership composition."
+      "listedCount": 20,
+      "note": "All 19 current committee entries and current/future inquiry folders were enumerated through the Parliament’s official public API. Its house field identifies administration and does not always establish the full membership composition.",
+      "inventoryCountChecked": "2026-12-02",
+      "inventoryCountNote": "Stored committee-entry count includes scoped additions checked 2 December 2026. The directory-wide source review retains its earlier check date; this is not a fresh complete official census."
     },
     {
       "jurisdiction": "act",
@@ -4082,6 +4084,29 @@
       "verification": "Current 16-entry directory and individual card links freshly observed in normal browser on 7 November 2026; type and house corroborated by official chamber directories.",
       "inquiries": [],
       "participationNote": "An active committee does not automatically invite public submissions. See its named inquiries or participation notices."
+    },
+    {
+      "id": "sa-committee-469",
+      "jurisdiction": "sa",
+      "name": "Major Government-funded Projects in South Australia",
+      "sourceUrl": "https://www.parliament.sa.gov.au/Search/Result?id=469&type=committee",
+      "house": "Legislative Council",
+      "type": "Select Committees",
+      "checked": "2026-12-02",
+      "status": "Active",
+      "purpose": "Examine major government-funded projects, including Torrens to Darlington, focusing on improper influence, contracting and procurement, oversight, whistleblower protection, costs, safety and accountability.",
+      "verification": "The specific official committee detail body was opened on 2 December 2026 as a retrieved copy labelled crawled today. It identifies the committee as Active, appointed 11 November 2026, under the Legislative Council in the current 56th Parliament. Native origin returned 403. This is a scoped committee addition, not a new complete directory review.",
+      "inquiries": [
+        {
+          "title": "Major government-funded projects in South Australia",
+          "sourceUrl": "https://www.parliament.sa.gov.au/en/News/2026/11/25/01/27/Committee-Submissions-Open-Select-Committee-on-Major-Government-funded-Projects-in-SA",
+          "status": "current",
+          "statusReason": "Participation: open under the separately verified 25 November written invitation, due 29 January 2027. The submission record retains methods and privacy gaps.",
+          "checked": "2026-12-02"
+        }
+      ],
+      "houseNote": "The specific official detail identifies Legislative Council authority. No broader house or committee membership audit was undertaken.",
+      "participationNote": "Committee existence and the separate written invitation are distinct records. The published call also accepts expressions of interest in giving oral evidence; an expression of interest does not itself grant a speaking slot."
     }
   ]
 }
