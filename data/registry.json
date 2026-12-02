@@ -5919,7 +5919,7 @@
       "councilId": "qld-council-1000",
       "kind": "council consultation",
       "body": "Brisbane City Council",
-      "status": "open",
+      "status": "closed",
       "purpose": "Share experiences of Brisbane between 4am and 7am to inform early-morning planning and investment.",
       "method": "Complete the approximately five-minute survey about typical early-morning experiences.",
       "deadline": {
@@ -5933,7 +5933,7 @@
       "disclosure": "Project-specific collection and publication conditions have not been fully reviewed. Check the notice before contributing; public idea posts may have different visibility from survey responses.",
       "sourceUrl": "https://yoursay.brisbane.qld.gov.au/brisbanes-dawn-economy",
       "checked": "2026-11-07",
-      "verification": "The current direct project detail and browser review state 22 November 2026 at 11.59pm. The homepage public page data still says Sunday 20 November 2026, which conflicts with both that detail and the calendar. Use the direct detail date, and retain this source conflict.",
+      "verification": "Earlier invitation observation dated 7 November 2026: The current direct project detail and browser review state 22 November 2026 at 11.59pm. The homepage public page data still says Sunday 20 November 2026, which conflicts with both that detail and the calendar. Use the direct detail date, and retain this source conflict. Closure-only follow-up on 2 December 2026: the exact official project and linked survey-tab bodies both returned native HTTPS 200 and expressly say this community engagement has closed. They retain 22 November 2026 as the round closing date; no extension is advertised in these inspected bodies. The earlier 23:59 hour and null timezone are preserved as the 7 November observation, since the current closure text gives the date only. Earlier methods, eligibility and privacy caveats are retained as the history of this contribution round.",
       "connections": [],
       "priority": 0,
       "groups": [],
@@ -5950,12 +5950,28 @@
           "title": "Your City Your Say current engagement opportunities",
           "supports": "Listed as a current engagement opportunity.",
           "access": "Direct official homepage public page data and browser reviewed"
+        },
+        {
+          "url": "https://yoursay.brisbane.qld.gov.au/brisbanes-dawn-economy",
+          "title": "Official project closure notice",
+          "access": "Ordinary native HTTPS 200 directly read on 2 December 2026; no response or form submitted",
+          "supports": "Explicit closure of this feedback round and retained 22 November 2026 closing date; no extension advertised in the inspected body",
+          "checked": "2026-12-02"
+        },
+        {
+          "url": "https://yoursay.brisbane.qld.gov.au/brisbanes-dawn-economy?tool=survey_tool&tool_id=brisbanes-dawn-economy-survey",
+          "title": "Official linked survey tab: closure recheck",
+          "access": "Ordinary native HTTPS 200 directly read on 2 December 2026; no response or form submitted",
+          "supports": "Explicit closure of this feedback round and retained 22 November 2026 closing date; no extension advertised in the inspected body",
+          "checked": "2026-12-02"
         }
       ],
       "topics": [
         "economy",
         "community"
-      ]
+      ],
+      "statusChecked": "2026-12-02",
+      "statusNote": "The recorded feedback round is expressly closed. This does not establish completion, adoption or delivery of the wider project or program."
     },
     {
       "id": "brisbane-fortitude-valley-draft-plan-2026",
