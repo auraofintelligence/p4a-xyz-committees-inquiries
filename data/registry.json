@@ -78506,6 +78506,59 @@
       "connections": [],
       "priority": 0,
       "relatedLinks": []
+    },
+    {
+      "id": "qld-delivering-infrastructure-discussion-paper-2026",
+      "title": "Delivering for Queensland Infrastructure discussion paper",
+      "jurisdiction": "qld",
+      "participationLevel": "state",
+      "kind": "government consultation",
+      "body": "Queensland Department of State Development, Infrastructure and Planning",
+      "place": "Queensland",
+      "status": "open",
+      "purpose": "Comment on long-term infrastructure priorities, investment and delivery, including the proposed vision and practical areas for improvement.",
+      "method": "Read the discussion paper and email written comments to InfrastructurePolicy@dsdip.qld.gov.au. The departmental page also links a survey, but a separate survey tool was not readable.",
+      "deadline": {
+        "date": "2026-12-18",
+        "time": null,
+        "timezone": null,
+        "precision": "date",
+        "note": "The invitation prints this closing date without a timezone."
+      },
+      "eligibility": "Government, industry, councils, infrastructure operators, peak bodies, community representatives and other interested stakeholders are invited.",
+      "disclosure": "Portal responses fall under departmental and Social Pinpoint privacy policies. Terms allow public posts to remain online and be shared; publication of an individual written response is not established.",
+      "sourceUrl": "https://haveyoursay.statedevelopment.qld.gov.au/delivering-queensland-infrastructure-discussion-paper",
+      "checked": "2026-12-02",
+      "verification": "The specific official invitation and listed supporting sources were read on 2 December 2026. Unverified tool or disclosure details are identified separately.",
+      "sources": [
+        {
+          "url": "https://haveyoursay.statedevelopment.qld.gov.au/delivering-queensland-infrastructure-discussion-paper",
+          "title": "Official project invitation",
+          "access": "Native HTTP 200 body read 2 December 2026",
+          "supports": "Current 18 December deadline, written route, scope, audience and portal conditions",
+          "checked": "2026-12-02"
+        },
+        {
+          "url": "https://www.statedevelopment.qld.gov.au/infrastructure/infrastructure-planning/delivering-for-queensland-infrastructure",
+          "title": "Current departmental detail",
+          "access": "Official retrieved body crawled today; native HTTP 403",
+          "supports": "18 December closing date and survey lead; updated 30 November",
+          "checked": "2026-12-02"
+        },
+        {
+          "url": "https://www.statedevelopment.qld.gov.au/news-and-events/consultations",
+          "title": "Older department consultation index",
+          "access": "Official retrieved body crawled today",
+          "supports": "Retained conflicting 11 December listing; last updated 4 November",
+          "checked": "2026-12-02"
+        }
+      ],
+      "parliamentary": false,
+      "groups": [],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": [],
+      "statusNote": "The current specific project and department detail give 18 December 2026, while the older department consultation index still lists 11 December. No closing hour or timezone is printed in the current detail."
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
