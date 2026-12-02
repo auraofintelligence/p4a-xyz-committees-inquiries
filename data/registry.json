@@ -3744,10 +3744,10 @@
       "jurisdiction": "act",
       "level": "state-territory",
       "kind": "public hearing",
-      "status": "upcoming",
+      "status": "closed",
       "purpose": "Scrutinise referred 2025–26 annual and financial reports of ACT Government agencies within this committee's responsibilities.",
       "body": "Standing Committee on Legal Affairs",
-      "method": "Public hearings with ministers and relevant officials run from 9 to 20 November 2026. Watch the official live stream, read the programme or use later recordings/transcripts. Speaking requires committee agreement; this is not an unrestricted public speaking session.",
+      "method": "The advertised November 2026 public-hearing observation window has elapsed. Use the official inquiry page for recordings, transcripts and any later scheduled proceedings. This record does not invite unscheduled oral evidence.",
       "deadline": {
         "date": null,
         "time": null,
@@ -3764,9 +3764,9 @@
       "sourceUrl": "https://www.parliament.act.gov.au/parliamentary-business/in-committees/committees-11th-assembly/legal-affairs/inquiry-into-annual-and-financial-reports-2025-2026",
       "scheduleUrl": "https://www.parliament.act.gov.au/parliamentary-business/in-committees/public-hearings-schedule",
       "sourceDateChecked": "2026-11-06",
-      "verification": "direct official inquiry and public-hearing schedule pages; Direct page status Ongoing and separately advertises the 9–20 November public hearings.",
+      "verification": "Observation-window-only review on 2 December 2026: the specific native 200 inquiry page still identifies the 9 to 20 November annual-report hearing round. The fresh public-hearing index lists different December hearings. This archives the elapsed advertised observation window, without inferring that the inquiry or its report is complete.",
       "evidenceNote": "Direct page status Ongoing and separately advertises the 9–20 November public hearings.",
-      "checked": "2026-11-07",
+      "checked": "2026-12-02",
       "disclosure": "Public hearings are live streamed and recordings/transcripts are published. Witness names and evidence can become public. Confirm treatment of written evidence and confidentiality with the committee before including sensitive details.",
       "parliamentary": true,
       "groups": [],
@@ -3780,10 +3780,19 @@
           "title": "Official inquiry or participation invitation",
           "access": "Primary source reviewed; any unresolved field is noted above",
           "supports": "Purpose, responsible body, participation route and source-specific conditions"
+        },
+        {
+          "url": "https://www.parliament.act.gov.au/parliamentary-business/in-committees/committees-11th-assembly/legal-affairs/inquiry-into-annual-and-financial-reports-2025-2026",
+          "title": "Official annual-report inquiry: scoped observation-window check",
+          "access": "Ordinary native HTTPS 200 directly read on 2 December 2026",
+          "supports": "Retained November program and ongoing inquiry stage",
+          "checked": "2026-12-02"
         }
       ],
       "relatedLinks": [],
-      "committeeId": "act-committee-legal-affairs"
+      "committeeId": "act-committee-legal-affairs",
+      "statusChecked": "2026-12-02",
+      "statusNote": "The earlier advertised hearing observation window has elapsed. The inquiry remains ongoing; reporting by 12 May 2027 is not a public submission deadline."
     },
     {
       "id": "act-annual-reports-accounts",
