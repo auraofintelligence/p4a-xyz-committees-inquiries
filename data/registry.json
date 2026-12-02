@@ -830,8 +830,8 @@
       "title": "Mobile services inquiry: discussion-paper submissions",
       "purpose": "Evidence about mobile competition, coverage, service quality and possible regulation of wholesale access.",
       "body": "Australian Competition and Consumer Commission",
-      "status": "open",
-      "verification": "direct official pages retrieved",
+      "status": "unverified",
+      "verification": "direct official pages retrieved Scoped 2 December current-acceptance check: The retained 26 November discussion-paper cutoff has passed. The current retrieved invitation still gives that deadline and an email route, but continuing acceptance or an extension is not confirmed. Earlier substantive checks remain dated as before.",
       "method": "Email a response to the discussion paper using the address on the official page.",
       "deadline": {
         "date": "2026-11-26",
@@ -890,7 +890,13 @@
           "before": "If your evidence starts with a contract, renewal or unexplained charge, use ",
           "after": " to record the wording, fees and relevant dates before deciding what to contribute."
         }
-      ]
+      ],
+      "statusChecked": "2026-12-02",
+      "statusNote": "The retained 26 November discussion-paper cutoff has passed. The current retrieved invitation still gives that deadline and an email route, but continuing acceptance or an extension is not confirmed.",
+      "uncertaintyFields": [
+        "status"
+      ],
+      "uncertaintyReason": "The retained 26 November discussion-paper cutoff has passed. The current retrieved invitation still gives that deadline and an email route, but continuing acceptance or an extension is not confirmed."
     },
     {
       "id": "federal-accc-mobile-survey",
