@@ -5770,7 +5770,7 @@
       "councilId": "qld-council-1000",
       "kind": "council consultation",
       "body": "Brisbane City Council",
-      "status": "open",
+      "status": "closed",
       "purpose": "Help shape a 20-year plan for recreation, resilience and access along the bayside foreshores.",
       "method": "Complete the linked survey. Information kiosks are also advertised for 11 November 2026, 2pm to 4pm at Wynnum Wading Pool Park, and 16 November, 2pm to 4pm at Lota Camping Reserve. No timezone is stated for these sessions. The 7 November morning kiosk has passed.",
       "deadline": {
@@ -5784,7 +5784,7 @@
       "disclosure": "The survey notice says Qualtrics stores responses on Australian servers and Council accesses them under its privacy policy. Individual publication and reporting conditions were not stated in that notice; do not assume anonymity.",
       "sourceUrl": "https://yoursay.brisbane.qld.gov.au/draft-wynnum-manly-lota-foreshores-revitalisation-master-plan",
       "checked": "2026-11-07",
-      "verification": "The official current-engagement index and project invitation were directly read on 7 November 2026. Individual response forms were not completed.",
+      "verification": "Earlier invitation observation dated 7 November 2026: The official current-engagement index and project invitation were directly read on 7 November 2026. Individual response forms were not completed. Closure-only follow-up on 2 December 2026: the exact official project and linked survey-tab bodies both returned native HTTPS 200 and expressly say this community engagement has closed. They retain 22 November 2026 as the round closing date; no extension is advertised in these inspected bodies. The earlier 23:59 hour and null timezone are preserved as the 7 November observation, since the current closure text gives the date only. Earlier methods, eligibility and privacy caveats are retained as the history of this contribution round.",
       "connections": [],
       "priority": 0,
       "groups": [],
@@ -5807,13 +5807,29 @@
           "title": "Survey collection notice",
           "supports": "Qualtrics storage location and Council access; later response pages not completed.",
           "access": "Direct survey introduction read in browser"
+        },
+        {
+          "url": "https://yoursay.brisbane.qld.gov.au/draft-wynnum-manly-lota-foreshores-revitalisation-master-plan",
+          "title": "Official project closure notice",
+          "access": "Ordinary native HTTPS 200 directly read on 2 December 2026; no response or form submitted",
+          "supports": "Explicit closure of this feedback round and retained 22 November 2026 closing date; no extension advertised in the inspected body",
+          "checked": "2026-12-02"
+        },
+        {
+          "url": "https://yoursay.brisbane.qld.gov.au/draft-wynnum-manly-lota-foreshores-revitalisation-master-plan?tool=survey_tool&tool_id=survey",
+          "title": "Official linked survey tab: closure recheck",
+          "access": "Ordinary native HTTPS 200 directly read on 2 December 2026; no response or form submitted",
+          "supports": "Explicit closure of this feedback round and retained 22 November 2026 closing date; no extension advertised in the inspected body",
+          "checked": "2026-12-02"
         }
       ],
       "topics": [
         "environment",
         "infrastructure",
         "community"
-      ]
+      ],
+      "statusChecked": "2026-12-02",
+      "statusNote": "The recorded feedback round is expressly closed. This does not establish completion, adoption or delivery of the wider project or program."
     },
     {
       "id": "brisbane-metro-expansions-2026",
