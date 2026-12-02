@@ -77248,6 +77248,84 @@
       "priority": 0,
       "relatedLinks": [],
       "councilId": "qld-council-6250"
+    },
+    {
+      "id": "act-domestic-violence-agencies-hearing-2026-12-04",
+      "title": "ACT Domestic Violence Agencies Amendment Bill public hearing",
+      "jurisdiction": "act",
+      "level": "state-territory",
+      "kind": "parliamentary public hearing",
+      "status": "upcoming",
+      "purpose": "Observe the committee hearing on the named Bill inquiry. The written-submission round is separate and its closure is not reopened by the hearing listing.",
+      "body": "ACT Legislative Assembly Standing Committee on Legal Affairs",
+      "method": "Watch the Assembly public webcast using the official hearing schedule, or check the Assembly attendance guide for in-person observation. Giving evidence requires committee invitation or agreement; the advertised event is not an unrestricted public speaking session.",
+      "deadline": {
+        "date": null,
+        "time": null,
+        "timezone": null,
+        "precision": "none"
+      },
+      "event": {
+        "date": "2026-12-04",
+        "startTime": "09:00",
+        "endTime": "11:50",
+        "timezone": null,
+        "venue": "Prince Edward Island Room, ACT Legislative Assembly",
+        "note": "The official schedule is subject to change. Session hours are printed without a timezone."
+      },
+      "eligibility": "The public may observe the advertised hearing or its webcast. Witness participation is arranged by the committee.",
+      "disclosure": "The hearing is publicly streamed. Recordings and transcripts may be published; observation is distinct from providing private evidence.",
+      "sourceUrl": "https://www.parliament.act.gov.au/parliamentary-business/in-committees/public-hearings-schedule",
+      "sourceDateChecked": "2026-12-02",
+      "checked": "2026-12-02",
+      "verification": "Fresh ordinary native 200 hearing index and inquiry bodies were read on 2 December 2026. The hearing is scheduled, not evidence that proceedings have occurred. The current inquiry body still carries an older open-submission label alongside its 13 November cutoff; this hearing record does not reopen that previously archived written round.",
+      "parliamentary": true,
+      "groups": [],
+      "participationLevel": "state",
+      "connections": [],
+      "priority": 0,
+      "place": "ACT",
+      "sources": [
+        {
+          "url": "https://www.parliament.act.gov.au/parliamentary-business/in-committees/public-hearings-schedule",
+          "title": "Official ACT public hearing schedule",
+          "access": "Ordinary native HTTPS 200 body directly read on 2 December 2026",
+          "supports": "Date, room, public webcast and schedule-change qualification",
+          "checked": "2026-12-02"
+        },
+        {
+          "url": "https://www.parliament.act.gov.au/parliamentary-business/in-committees/committees-11th-assembly/legal-affairs/inquiry-into-domestic-violence-agencies-amendment-bill-2026",
+          "title": "Official Bill inquiry",
+          "access": "Ordinary native HTTPS 200 body directly read on 2 December 2026",
+          "supports": "Later 4 December hearing; retained older open-submission label and 13 November cutoff are distinguished from this observation event",
+          "checked": "2026-12-02"
+        },
+        {
+          "url": "https://www.parliament.act.gov.au/visit-and-learn/visit/attend-a-public-hearing",
+          "title": "Assembly public-hearing attendance guide",
+          "access": "Ordinary native HTTPS 200 body directly read on 2 December 2026",
+          "supports": "Public observation and attendance arrangements",
+          "checked": "2026-12-02"
+        },
+        {
+          "url": "https://www.parliament.act.gov.au/__data/assets/pdf_file/0007/3170167/Public-hearing-schedule-Inquiry-into-Domestic-Violence-Agencies-Amendment-Bill-2026-4-December-2026.pdf",
+          "title": "Official 4 December public-hearing program",
+          "access": "Native 200 PDF independently extracted and both pages visually inspected on 2 December 2026",
+          "supports": "Dated witness program, 9 am start and 11:50 am scheduled finish",
+          "checked": "2026-12-02"
+        }
+      ],
+      "relatedLinks": [
+        {
+          "url": "https://www.parliament.act.gov.au/parliamentary-business/in-committees/committees-11th-assembly/legal-affairs/inquiry-into-domestic-violence-agencies-amendment-bill-2026",
+          "title": "Inquiry details and later proceedings"
+        },
+        {
+          "url": "https://www.parliament.act.gov.au/__data/assets/pdf_file/0007/3170167/Public-hearing-schedule-Inquiry-into-Domestic-Violence-Agencies-Amendment-Bill-2026-4-December-2026.pdf",
+          "title": "Public hearing program"
+        }
+      ],
+      "committeeId": "act-committee-legal-affairs"
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
