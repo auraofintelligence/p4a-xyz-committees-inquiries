@@ -76677,9 +76677,9 @@
       "kind": "government consultation",
       "body": "Australian Treasury",
       "place": "Australia",
-      "status": "open",
+      "status": "closed",
       "purpose": "Comment on draft amendments aligning Australia's global and domestic minimum tax laws with OECD guidance, including safe harbours, deferred-tax tracking and allocation of controlled foreign company taxes.",
-      "method": "Use Make a submission on Treasury's consultation page. The invitation recommends a DOCX or RTF response, with PDF accepted as an alternative, and requires agreement to its privacy collection statement. The Corporate and International Tax Division email is an enquiry contact.",
+      "method": "The reviewed submission round is closed. Consult the official page for any later invitation; the earlier website route is retained only as historical context.",
       "opens": null,
       "deadline": {
         "date": "2026-11-26",
@@ -76693,7 +76693,7 @@
       "disclosure": "Treasury may publish submissions and names. Confidentiality requests need reasons and separate contact details. Material can reach ministers or FOI processes. Submission grants Treasury a permanent licence to reuse it.",
       "sourceUrl": "https://consult.treasury.gov.au/c2026-821082",
       "checked": "2026-11-20",
-      "verification": "Official Treasury invitation, consultation index and linked submission guidelines reviewed on 20 November 2026. Both invitation and index give 26 November as the closing date. The guidelines explicitly permit submissions until midnight AEST on the closing day.",
+      "verification": "Official Treasury invitation, consultation index and linked submission guidelines reviewed on 20 November 2026. Both invitation and index give 26 November as the closing date. The guidelines explicitly permit submissions until midnight AEST on the closing day. Scoped 2 December closure check: the native catalogue explicitly labels this round Closed and a matching official retrieved invitation, crawled yesterday, marks its 26 November timeline Closed. Earlier direct-reader attempts returned unrelated Budget content and were excluded. Ordinary native detail still returns only a JavaScript shell.",
       "sources": [
         {
           "url": "https://consult.treasury.gov.au/c2026-821082",
@@ -76712,6 +76712,18 @@
           "title": "Treasury submission guidelines, linked by this invitation",
           "access": "directly read",
           "supports": "End-of-day timing and publication conditions"
+        },
+        {
+          "url": "https://treasury.gov.au/consultation",
+          "title": "Current Treasury closure label",
+          "access": "Ordinary native HTTPS 200 on 2 December",
+          "supports": "Explicit Closed catalogue label with 26 November cutoff"
+        },
+        {
+          "url": "https://consult.treasury.gov.au/c2026-821082",
+          "title": "Matching minimum-tax invitation closure",
+          "access": "Official web-search retrieved body crawled yesterday; native JavaScript shell",
+          "supports": "Correctly titled round and explicit Closed 26 November timeline"
         }
       ],
       "uncertaintyFields": [
@@ -76727,7 +76739,9 @@
         "economy",
         "governance"
       ],
-      "relatedLinks": []
+      "relatedLinks": [],
+      "statusChecked": "2026-12-02",
+      "statusNote": "The current native Treasury catalogue and a matching retrieved invitation both explicitly mark the round closed on 26 November. This is stronger evidence than an elapsed date alone."
     },
     {
       "id": "federal-treasury-fraud-financial-abuse-2026",
