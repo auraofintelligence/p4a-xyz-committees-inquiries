@@ -78457,6 +78457,55 @@
         "disclosure"
       ],
       "uncertaintyReason": "The 23:59 cutoff has no printed timezone. Full response-form collection fields and individual-response publication treatment remain unverified."
+    },
+    {
+      "id": "federal-ahrc-military-sexual-trauma-survey-2026",
+      "title": "Military Sexual Trauma Research Project survey",
+      "jurisdiction": "federal",
+      "participationLevel": "federal",
+      "kind": "government research survey",
+      "body": "Australian Human Rights Commission",
+      "place": "Australia",
+      "status": "open",
+      "purpose": "Contribute to independent research on military sexual violence and trauma and improvements to prevention and support. This research is separate from the DVSC inquiry.",
+      "method": "Follow Complete the survey on the official AHRC invitation to the anonymous Qualtrics survey. The invitation describes a 10-30 minute voluntary survey with optional questions and the ability to stop.",
+      "opens": null,
+      "deadline": {
+        "date": "2026-12-18",
+        "time": null,
+        "timezone": null,
+        "precision": "date",
+        "note": "The specific AHRC survey invitation says open until 18 December 2026; no hour or timezone is printed."
+      },
+      "eligibility": "Participants must be 18 or older and either a current serving ADF member (SERCAT 3-7) or an ex-serving member who has served since 2011. Personal experience of sexual violence is not required.",
+      "disclosure": "The AHRC says participation is anonymous and confidential. Individual responses are seen by Allen + Clarke and the AHRC project team, not ADF or DVA. De-identified quotes may appear in published resources. The Qualtrics participant-information and consent text was not readable in this review.",
+      "sourceUrl": "https://humanrights.gov.au/resource-hub/search-all-our-publications/reports-and-projects/projects/sex-and-gender-rights/military-sexual-trauma-project-survey",
+      "checked": "2026-12-02",
+      "verification": "The specific official AHRC invitation was read through the web reader, crawled today. It explicitly invites participation until 18 December. Native AHRC requests returned 403; the linked Qualtrics landing returned no readable text through the web reader.",
+      "sources": [
+        {
+          "url": "https://humanrights.gov.au/resource-hub/search-all-our-publications/reports-and-projects/projects/sex-and-gender-rights/military-sexual-trauma-project-survey",
+          "title": "Official AHRC survey invitation and frequently asked questions",
+          "access": "Official retrieved copy crawled today; native 403",
+          "supports": "Current invitation, date-only deadline, restricted eligibility and anonymity/publication conditions"
+        },
+        {
+          "url": "https://ahrc.qualtrics.com/jfe/form/SV_e37gyO4jWyJwYBM",
+          "title": "AHRC-linked Qualtrics survey",
+          "access": "Web-reader landing had no readable text; no consent selected",
+          "supports": "Exact linked response destination; form conditions remain unreviewed"
+        }
+      ],
+      "uncertaintyFields": [
+        "opens",
+        "disclosure"
+      ],
+      "uncertaintyReason": "Exact opening day and the tool's participant-information/consent wording were not independently confirmed. Native access is blocked; this record relies on the current official retrieved invitation.",
+      "parliamentary": false,
+      "groups": [],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": []
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
