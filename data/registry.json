@@ -77122,6 +77122,68 @@
       "connections": [],
       "priority": 0,
       "relatedLinks": []
+    },
+    {
+      "id": "federal-educational-attainment-hearing-2026-12-03",
+      "title": "Educational attainment public hearing on 3 December",
+      "jurisdiction": "federal",
+      "participationLevel": "federal",
+      "kind": "parliamentary hearing observation",
+      "body": "House of Representatives Standing Committee on Education",
+      "place": "Australia",
+      "status": "upcoming",
+      "purpose": "Observe the committee's public hearing on factors influencing educational attainment, student engagement, participation and achievement.",
+      "method": "Listen to the advertised live audio-only broadcast through the Australian Parliament website or its YouTube channel. Consult the official program before attending in person; the announcement is not an invitation to give evidence.",
+      "opens": null,
+      "deadline": {
+        "date": null,
+        "time": null,
+        "timezone": null,
+        "precision": "none"
+      },
+      "eligibility": "The accessible official feed advertises a public hearing but does not establish admission, registration or speaking arrangements.",
+      "disclosure": "The committee announces a live audio-only broadcast through Parliament and YouTube. Witness admission, speaking arrangements and evidence-publication conditions were not separately reviewed.",
+      "sourceUrl": "https://www.aph.gov.au/About_Parliament/House_of_Representatives/About_the_House_News/Media_Releases/Supporting_schools_and_learning_Public_hearing_on_educational_attainment",
+      "checked": "2026-12-02",
+      "verification": "The signed House of Representatives release published on 2 December was read through ordinary native HTTPS and its retrieved copy, corroborating the official RSS announcement. It gives the session date, literal hours, venue and audio-only broadcast. The APH program page remains access-blocked.",
+      "event": {
+        "date": "2026-12-03",
+        "startTime": "10:00",
+        "endTime": "16:00",
+        "timezone": null,
+        "venue": "Committee Room 1R4, Parliament House, Canberra",
+        "note": "The signed committee release gives 10 am to 4 pm without a timezone. RSS publication offsets are not session timezones."
+      },
+      "sources": [
+        {
+          "url": "https://www.aph.gov.au/house/rss/media_releases",
+          "title": "Official parliamentary RSS announcement",
+          "access": "Ordinary native HTTPS 200",
+          "supports": "Advertised hearing date and only the venue wording present in the feed"
+        },
+        {
+          "url": "https://www.aph.gov.au/About_Parliament/House_of_Representatives/About_the_House_News/Media_Releases/Supporting_schools_and_learning_Public_hearing_on_educational_attainment",
+          "title": "Official linked announcement or hearing page",
+          "access": "Native 403 and no readable web-reader body",
+          "supports": "Follow-up program and access route, not independently readable"
+        },
+        {
+          "url": "https://newshub.medianet.com.au/2026/12/supporting-schools-and-learning-public-hearing-on-educational-attainment/184945/",
+          "title": "Signed House of Representatives public-hearing release",
+          "access": "Ordinary native HTTPS 200 and retrieved copy crawled today",
+          "supports": "3 December, 10 am to 4 pm, Committee Room 1R4 and audio-only broadcast"
+        }
+      ],
+      "uncertaintyFields": [
+        "event.timezone",
+        "eligibility"
+      ],
+      "uncertaintyReason": "No timezone is printed for the session and in-person access or witness arrangements were not independently confirmed.",
+      "parliamentary": true,
+      "groups": [],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": []
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
