@@ -77003,6 +77003,70 @@
         }
       ],
       "committeeId": "nt-legislative-scrutiny-committee"
+    },
+    {
+      "id": "nt-youth-justice-bill-submissions-2026",
+      "title": "Submissions on Youth Justice and Other Legislation Amendment Bill 2026",
+      "jurisdiction": "nt",
+      "level": "state-territory",
+      "kind": "parliamentary inquiry",
+      "status": "open",
+      "purpose": "Comment on whether the Assembly should pass or amend the Bill and whether it adequately respects individual rights and liberties and the institution of Parliament. Read the linked Bill, explanatory statement and full terms of reference before responding.",
+      "body": "Legislative Scrutiny Committee",
+      "method": "Email the Secretary, Legislative Scrutiny Committee at LSC@nt.gov.au, preferably as PDF or Word, or post to Secretary, Legislative Scrutiny Committee, GPO Box 3721, Darwin NT 0801. The committee guidelines discuss arranging an audio/video alternative if written evidence is not possible.",
+      "deadline": {
+        "date": "2026-12-04",
+        "time": null,
+        "timezone": null,
+        "precision": "date",
+        "note": "The official call specifies Friday 4 December 2026 without a cutoff hour or timezone. The public briefing time is a separate event, not the submission deadline."
+      },
+      "eligibility": "All interested people and organisations are invited. Contributions must directly address the Bill; the committee may decline material outside that scope. Prepare the submission solely for the inquiry and include author and contact details.",
+      "disclosure": "Submissions are normally published with the author or organisation name; personal contact details are removed. Put contact details in a covering message. Confidentiality may be requested with reasons, but the committee retains authority to publish. Do not publish or distribute a lodged submission without committee authorisation.",
+      "sourceUrl": "https://parliament.nt.gov.au/committees/list/legislative-scrutiny-committee/84-2026",
+      "sourceDateChecked": "2026-12-02",
+      "verification": "Official inquiry and call-for-submissions PDF text were read through the official retrieved source on 2 December 2026. Native requests returned 403. The detail identifies referral on 25 November, an open written call due 4 December and reporting by 23 December; the reporting date is not a submission deadline.",
+      "checked": "2026-12-02",
+      "parliamentary": true,
+      "groups": [],
+      "participationLevel": "state",
+      "connections": [],
+      "priority": 0,
+      "place": "NT",
+      "sources": [
+        {
+          "url": "https://parliament.nt.gov.au/committees/list/legislative-scrutiny-committee/84-2026",
+          "title": "Official Bill inquiry",
+          "access": "Official retrieved body/PDF text read on 2 December 2026; ordinary native request returned 403",
+          "supports": "Responsible committee, open call, referral and reporting stages",
+          "checked": "2026-12-02"
+        },
+        {
+          "url": "https://parliament.nt.gov.au/__data/assets/pdf_file/0007/1661218/Call-for-Submissions-Notice-Serial-84.pdf",
+          "title": "Official call for submissions",
+          "access": "Official retrieved body/PDF text read on 2 December 2026; ordinary native request returned 403",
+          "supports": "Invitation, Bill-specific scope, date-only deadline and email/post methods",
+          "checked": "2026-12-02"
+        },
+        {
+          "url": "https://parliament.nt.gov.au/committees/get-involved/Guidelines-for-Making-a-Submission-12-September-2024.pdf",
+          "title": "Assembly submission guidelines",
+          "access": "Official retrieved two-page PDF text read; copy crawled 5 days ago; native 403; no new PDF visual verification",
+          "supports": "Format, author identification, publication and confidentiality conditions",
+          "checked": "2026-12-02"
+        }
+      ],
+      "relatedLinks": [
+        {
+          "url": "https://parliament.nt.gov.au/__data/assets/pdf_file/0007/1661218/Call-for-Submissions-Notice-Serial-84.pdf",
+          "title": "Call for submissions and inquiry scope"
+        },
+        {
+          "url": "https://parliament.nt.gov.au/committees/get-involved/Guidelines-for-Making-a-Submission-12-September-2024.pdf",
+          "title": "Submission guidelines and publication conditions"
+        }
+      ],
+      "committeeId": "nt-legislative-scrutiny-committee"
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
