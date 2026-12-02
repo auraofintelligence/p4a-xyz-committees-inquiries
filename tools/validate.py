@@ -152,6 +152,13 @@ def validate_calendars(parsed):
                         assert event.get('title') and event['url'] in page.links,(key,event)
 
 
+def source_check_date(value, today, label):
+    """Validate an individual review date independently of a broad snapshot."""
+    checked = date.fromisoformat(value)
+    assert checked <= today, label + ': future source check'
+    return checked
+
+
 def validate():
     data=json.loads((ROOT/'data/registry.json').read_text(encoding='utf-8'))
     checked=date.fromisoformat(data['checked']);records=data['records'];ids=set()
@@ -206,7 +213,8 @@ def validate():
     for c in committees:
         assert re.fullmatch('[a-z0-9-]+',c['id']),c['id']
         assert c['name'] and c['sourceUrl'].startswith('https://')
-        assert date.fromisoformat(c['checked'])<=checked
+        # A scoped committee review can be newer than the broad snapshot.
+        source_check_date(c['checked'], today, c['id'])
         for inquiry in c.get('inquiries',[]):assert inquiry['title'] and inquiry['sourceUrl'].startswith('https://')
     for directory in committee_data['directories']:
         assert directory['listedCount']==sum(c['jurisdiction']==directory['jurisdiction'] for c in committees),directory
@@ -220,8 +228,7 @@ def validate():
         if r.get('councilId'):assert r['councilId'] in council_ids and r['participationLevel']=='council'
         if r.get('committeeId'):assert r['committeeId'] in committee_ids and r['participationLevel'] in ('state','federal')
         # A scoped review can be newer than the broad source snapshot.
-        record_checked = date.fromisoformat(r['checked'])
-        assert record_checked <= today, ident+': future source check'
+        record_checked = source_check_date(r['checked'], today, ident)
         d=r['deadline'];assert all(k in d for k in ('date','time','timezone')),ident
         if d.get('date'):
             assert date.fromisoformat(d['date']).isoformat()==d['date']

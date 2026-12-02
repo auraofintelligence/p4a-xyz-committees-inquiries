@@ -18,6 +18,7 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
+      - run: python tools/test_scoped_source_dates.py
       - run: python tools/build.py
       - run: python tools/validate.py
       - run: node --check assets/site-nav.js && node --check assets/participation.js && node --check assets/site-map.js
