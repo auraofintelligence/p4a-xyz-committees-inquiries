@@ -79351,6 +79351,50 @@
       "connections": [],
       "priority": 0,
       "relatedLinks": []
+    },
+    {
+      "id": "tas-northern-regional-land-use-strategy-2026",
+      "title": "Draft Northern Tasmania Regional Land Use Strategy",
+      "jurisdiction": "tas",
+      "participationLevel": "state",
+      "kind": "government consultation",
+      "body": "State Planning Office, Building Tasmania",
+      "place": "Tasmania",
+      "status": "open",
+      "purpose": "Comment on the draft regional strategy guiding Northern Tasmania land use, housing, infrastructure, heritage, environmental protection, hazards and economic development.",
+      "method": "Email a written submission to haveyoursay@stateplanning.tas.gov.au or post to State Planning Office, Building Tasmania, GPO Box 536, Hobart TAS 7001. Submissions must reach the office before the period closes.",
+      "opens": "2026-12-01",
+      "deadline": {
+        "date": "2027-02-26",
+        "time": "17:00",
+        "timezone": null,
+        "precision": "date-time-zone-unconfirmed",
+        "note": "The specific invitation gives 5 pm on 26 February 2027 without naming a timezone."
+      },
+      "eligibility": "Public consultation on the draft Northern Tasmania strategy. The invitation does not state an age restriction.",
+      "disclosure": "Submissions are treated as public and published unless confidentiality is specifically requested. Only the individual or organisation name is published from personal information.",
+      "sourceUrl": "https://shapingtasmania.com.au/northern-region",
+      "checked": "2026-12-02",
+      "verification": "The government-linked Shaping Tasmania specific invitation returned native HTTPS 200 and was read on 2 December. It directly supplies the dates, receipt deadline, email/post method and publication conditions. The State Planning Office page was also opened as an official retrieved copy, labelled yesterday; native access to that separate page returned 403.",
+      "sources": [
+        {
+          "url": "https://shapingtasmania.com.au/northern-region",
+          "title": "Official Northern Tasmania draft strategy invitation",
+          "access": "native HTTPS 200 directly read",
+          "supports": "Current round, purpose, dates, email/post submission and publication conditions"
+        },
+        {
+          "url": "https://www.stateplanning.tas.gov.au/have-your-say/consultations/regional-land-use-strategy-reviews/regional-land-use-strategies-review",
+          "title": "State Planning Office regional review page",
+          "access": "official retrieved page body read; native origin returned 403",
+          "supports": "Official link to the response route and distinction from other regional review stages"
+        }
+      ],
+      "parliamentary": false,
+      "groups": [],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": []
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
