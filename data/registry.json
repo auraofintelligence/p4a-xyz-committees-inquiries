@@ -76626,7 +76626,7 @@
       "kind": "government consultation",
       "body": "South Australian Department for Housing and Urban Development, Office of the Surveyor-General",
       "place": "South Australia",
-      "status": "open",
+      "status": "unverified",
       "purpose": "Comment on the proposed South Beach suburb name and boundary realignment at the former Port Stanvac refinery site in Lonsdale.",
       "method": "Use the short survey on the official project page, email DHUD.PlaceNames@sa.gov.au, or post a written submission to Office of the Surveyor-General, GPO Box 1815, Adelaide SA 5001.",
       "opens": "2026-10-22",
@@ -76660,7 +76660,10 @@
       "groups": [],
       "connections": [],
       "priority": 0,
-      "relatedLinks": []
+      "relatedLinks": [],
+      "statusChecked": "2026-12-02",
+      "uncertaintyReason": "The recorded response deadline has elapsed, but a current closure or extension was not verified. The accessible official page retains invitation wording and native origin access returned 403.",
+      "statusNote": "Acceptance rechecked 2 December 2026. The published 2026-11-23 response deadline has passed. An official retrieved copy labelled last week still retains invitation wording; ordinary native HTTPS returned 403. This record is uncertain pending current closure, extension or late-acceptance evidence. It does not declare that the inquiry or process ended. Earlier purpose, method, privacy and source-review dates are retained."
     },
     {
       "id": "nsw-advo-sdapo-law-reforms-review-2026",
