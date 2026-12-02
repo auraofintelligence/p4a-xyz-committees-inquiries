@@ -74995,7 +74995,7 @@
       "kind": "government consultation",
       "body": "Western Australian Department of Energy and Economic Diversification",
       "place": "Western Australia",
-      "status": "open",
+      "status": "closed",
       "purpose": "Comment on changes to recover regulatory and arbitration costs from gas pipelines and facilities, including standing charges and the allocation of charges across pipelines.",
       "method": "Read the consultation paper and use the optional template. Email feedback to gasnetworkpolicy@deed.wa.gov.au. Provide evidence of direct impacts where possible.",
       "opens": null,
@@ -75023,7 +75023,9 @@
       "groups": [],
       "connections": [],
       "priority": 0,
-      "relatedLinks": []
+      "relatedLinks": [],
+      "statusChecked": "2026-12-02",
+      "statusNote": "Direct official source rechecked 2 December 2026. The current departmental invitation explicitly labels the consultation closed and states it closed at 5 pm AWST on 25 November 2026. This archives that response round only; it does not end the wider regulatory work."
     },
     {
       "id": "wa-gas-pipeline-coordination-2026",
