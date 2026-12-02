@@ -80013,6 +80013,62 @@
         "deadline"
       ],
       "uncertaintyReason": "No exact EOI close date, event schedule or guaranteed place is provided. Full form controls remain unreadable; the closed strategic-plan round is not reopened."
+    },
+    {
+      "id": "federal-treasury-cdr-baseline-authentication-2026",
+      "title": "Consumer Data Right minimum baseline authentication: draft standards",
+      "jurisdiction": "federal",
+      "participationLevel": "federal",
+      "kind": "government consultation",
+      "body": "Australian Treasury / Data Standards Body",
+      "place": "Australia",
+      "status": "unverified",
+      "purpose": "Comment on proposed authentication changes for CDR security, accessibility and consumer experience.",
+      "method": "Check the current invitation before responding. The native catalogue lists an extension, while the older readable detailed copy retains the original cutoff. Use the website submission route. Treasury recommends DOCX or RTF and accepts PDF; privacy-collection consent is required.",
+      "opens": null,
+      "deadline": {
+        "date": "2026-12-03",
+        "time": null,
+        "timezone": null,
+        "precision": "date",
+        "note": "Date-only deadline. No invitation-specific closing hour or timezone was independently read."
+      },
+      "eligibility": "Public feedback is invited; no narrower restriction was stated.",
+      "disclosure": "Treasury guidelines allow publication of names and submissions; confidentiality needs reasons and separated contact details. Ministerial and FOI disclosure can apply. The response form collection statement was not read.",
+      "sourceUrl": "https://consult.treasury.gov.au/c2026-815783",
+      "checked": "2026-12-02",
+      "verification": "The native index now labels this call Open with 3 December as its deadline. The only readable matching invitation copy is three weeks old and still gives 26 November. A current detailed extension notice was not readable. Opening dates also differ: 29 October on the native index and 28 October on the old copy. Native consultation details return only the JavaScript shell. Matching retrieved material is distinguished from that native response.",
+      "sources": [
+        {
+          "url": "https://consult.treasury.gov.au/c2026-815783",
+          "title": "Matching official consultation invitation",
+          "access": "Matching retrieved copy crawled 3 weeks ago; native HTTPS 200 returns only a JavaScript shell",
+          "supports": "Purpose, response route, eligibility and copied timeline, subject to stated date/access limits"
+        },
+        {
+          "url": "https://treasury.gov.au/consultation",
+          "title": "Current native Treasury catalogue",
+          "access": "Ordinary native HTTPS 200",
+          "supports": "Current catalogue label and listed closing date"
+        },
+        {
+          "url": "https://treasury.gov.au/submission-guidelines",
+          "title": "Treasury submission guidelines",
+          "access": "Ordinary native HTTPS 200 and retrieved copy two weeks old",
+          "supports": "General publication, confidentiality and disclosure conditions"
+        }
+      ],
+      "uncertaintyFields": [
+        "opens",
+        "disclosure",
+        "status"
+      ],
+      "uncertaintyReason": "Opening-day differences or uncorroborated copied timelines are left unresolved. Native form contents and collection-statement terms were not readable. Acceptance after the original cutoff is not confirmed by a fresh detailed invitation.",
+      "parliamentary": false,
+      "groups": [],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": []
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
