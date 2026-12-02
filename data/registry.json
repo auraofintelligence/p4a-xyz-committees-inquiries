@@ -75514,9 +75514,9 @@
       "kind": "parliamentary public hearing",
       "body": "Standing Committee on Social Policy",
       "place": "ACT Legislative Assembly, Canberra",
-      "status": "upcoming",
+      "status": "closed",
       "purpose": "Follow the Committee’s hearing on petitions E-Pet 078-25 and Pet 041-26 for career guidance in ACT public schools in Years 7 to 10.",
-      "method": "Watch the public webcast using the Assembly hearing schedule. Check the schedule for changes and available attendance arrangements.",
+      "method": "The advertised November public-hearing observation window has elapsed. The official inquiry page and retained program remain available for the historical timetable, recordings or transcripts and any later participation announcements.",
       "opens": null,
       "deadline": {
         "date": null,
@@ -75527,14 +75527,28 @@
       "eligibility": "The public can watch the live stream. The schedule does not invite unscheduled oral evidence.",
       "disclosure": "Hearings are publicly streamed and recordings or transcripts may be published.",
       "sourceUrl": "https://www.parliament.act.gov.au/parliamentary-business/in-committees/public-hearings-schedule",
-      "checked": "2026-11-18",
-      "verification": "The primary invitation and supporting official sources listed here were checked on 18 November 2026.",
+      "checked": "2026-12-02",
+      "verification": "Specific invitation check on 2 December 2026: the current native 200 inquiry page and its exact linked native 200 program were read. The one-page program was independently extracted and visually inspected. This archives the elapsed advertised observation window, without inferring actual proceedings or completion of the inquiry. The specific program names Kiribati Room, correcting the earlier generic Prince Edward Island Room value.",
       "sources": [
         {
           "url": "https://www.parliament.act.gov.au/parliamentary-business/in-committees/public-hearings-schedule",
           "title": "Official ACT Assembly public hearings schedule",
           "access": "directly read",
           "supports": "Committee, public broadcast, event date and current programme"
+        },
+        {
+          "url": "https://www.parliament.act.gov.au/parliamentary-business/in-committees/committees-11th-assembly/social-policy/Inquiry-into-E-PET-078-25-and-PET-041-26",
+          "title": "Official inquiry: historical hearing record",
+          "access": "Ordinary native HTTPS 200 directly read on 2 December 2026",
+          "supports": "The specific earlier hearing invitation and links to its current program",
+          "checked": "2026-12-02"
+        },
+        {
+          "url": "https://www.parliament.act.gov.au/__data/assets/pdf_file/0008/3167783/Public-Hearing-Schedule-24-November-2026.pdf",
+          "title": "Official hearing program rechecked on 2 December",
+          "access": "Ordinary native HTTPS 200 directly read on 2 December 2026",
+          "supports": "Exact date, advertised session hours and room where printed; program visually inspected",
+          "checked": "2026-12-02"
         }
       ],
       "parliamentary": true,
@@ -75547,9 +75561,11 @@
         "date": "2026-11-24",
         "startTime": "15:30",
         "endTime": "16:00",
-        "venue": "Prince Edward Island Room, ACT Legislative Assembly",
-        "note": "The Assembly publishes these clock times without a timezone on the schedule. Check for changes before attending."
-      }
+        "venue": "Kiribati Room, ACT Legislative Assembly",
+        "note": "The specific 24 November program gives the Kiribati Room and 3:30 pm to 4 pm, correcting the earlier generic room. The source prints no timezone. These are advertised historical details."
+      },
+      "statusChecked": "2026-12-02",
+      "statusNote": "This advertised observation window has elapsed. The underlying inquiry may continue or schedule further activity."
     },
     {
       "id": "act-cit-governance-hearing-2026-11-25",
