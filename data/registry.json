@@ -79262,6 +79262,45 @@
       "priority": 1,
       "relatedLinks": [],
       "committeeId": "sa-committee-470"
+    },
+    {
+      "id": "sa-major-government-projects-2026",
+      "title": "Major government-funded projects in South Australia",
+      "jurisdiction": "sa",
+      "participationLevel": "state",
+      "kind": "parliamentary inquiry",
+      "body": "Legislative Council Select Committee on Major Government-funded Projects in South Australia",
+      "place": "South Australia",
+      "status": "open",
+      "purpose": "Examine major government-funded projects, including Torrens to Darlington, focusing on improper influence, contracting and procurement, oversight, whistleblower protection, costs, safety and accountability.",
+      "method": "Email written submissions or expressions of interest in giving oral evidence to scmajorprojects@parliament.sa.gov.au, or post to the committee secretary, Parliament House, GPO Box 572, Adelaide SA 5001. An expression of interest does not itself grant an oral evidence slot.",
+      "opens": null,
+      "deadline": {
+        "date": "2027-01-29",
+        "time": null,
+        "timezone": null,
+        "precision": "date",
+        "note": "The specific invitation gives Friday 29 January 2027 without a closing hour or timezone."
+      },
+      "eligibility": "Any person or organisation is invited to respond to the terms of reference.",
+      "disclosure": "The specific call does not state publication, anonymity or confidentiality arrangements. These conditions remain unverified for this invitation.",
+      "sourceUrl": "https://www.parliament.sa.gov.au/en/News/2026/11/25/01/27/Committee-Submissions-Open-Select-Committee-on-Major-Government-funded-Projects-in-SA",
+      "checked": "2026-12-02",
+      "verification": "The 25 November official call was opened as an official retrieved page body on 2 December 2026, labelled crawled today. It invites written submissions and oral-evidence expressions of interest by 29 January 2027. Ordinary native HTTPS returned 403.",
+      "sources": [
+        {
+          "url": "https://www.parliament.sa.gov.au/en/News/2026/11/25/01/27/Committee-Submissions-Open-Select-Committee-on-Major-Government-funded-Projects-in-SA",
+          "title": "Official 25 November committee invitation",
+          "access": "official retrieved page body read; native origin returned 403",
+          "supports": "Scope, written and oral-interest routes, audience and date-only deadline"
+        }
+      ],
+      "parliamentary": true,
+      "groups": [],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": [],
+      "committeeId": "sa-committee-469"
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
