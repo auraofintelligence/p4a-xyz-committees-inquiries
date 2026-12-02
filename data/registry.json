@@ -77616,6 +77616,67 @@
       "connections": [],
       "priority": 0,
       "relatedLinks": []
+    },
+    {
+      "id": "federal-productivity-hearing-2026-12-04",
+      "title": "Productivity in Australia hearing on 4 December",
+      "jurisdiction": "federal",
+      "participationLevel": "federal",
+      "kind": "parliamentary hearing observation",
+      "body": "Senate Select Committee on Productivity in Australia",
+      "place": "Australia",
+      "status": "upcoming",
+      "purpose": "An advertised parliamentary public-hearing observation window. This listing does not invite or guarantee a speaking role.",
+      "method": "Check the official hearing page for its current program, venue, public access and any broadcast arrangements before making plans. Witness participation and public admission were not confirmed by the accessible announcement.",
+      "opens": null,
+      "deadline": {
+        "date": null,
+        "time": null,
+        "timezone": null,
+        "precision": "none"
+      },
+      "eligibility": "The accessible official feed advertises a public hearing but does not establish admission, registration or speaking arrangements.",
+      "disclosure": "Recording, broadcasting and evidence-publication conditions were not confirmed from the accessible feed. Review the committee program before participating.",
+      "sourceUrl": "https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Productivity_in_Australia/ProductivityinAustralia/Public_Hearings",
+      "checked": "2026-12-02",
+      "verification": "The official RSS feed was read through ordinary native HTTPS on 2 December and advertises the stated hearing date. The specific linked HTML page returned 403 and was inaccessible through the web reader. No exact session time or source timezone is inferred from RSS publication timestamps.",
+      "event": {
+        "date": "2026-12-04",
+        "startTime": null,
+        "endTime": null,
+        "timezone": null,
+        "venue": "Canberra, venue TBC",
+        "note": "Official feed says Friday 4 December 2026, Venue TBC, Canberra. No session hour or source timezone is stated."
+      },
+      "sources": [
+        {
+          "url": "https://www.aph.gov.au/senate/rss/upcoming_hearings",
+          "title": "Official parliamentary RSS announcement",
+          "access": "Ordinary native HTTPS 200",
+          "supports": "Advertised hearing date and only the venue wording present in the feed"
+        },
+        {
+          "url": "https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Productivity_in_Australia/ProductivityinAustralia/Public_Hearings",
+          "title": "Official linked announcement or hearing page",
+          "access": "Native 403 and no readable web-reader body",
+          "supports": "Follow-up program and access route, not independently readable"
+        }
+      ],
+      "uncertaintyFields": [
+        "event.startTime",
+        "event.endTime",
+        "event.timezone",
+        "event.venue",
+        "eligibility",
+        "disclosure"
+      ],
+      "uncertaintyReason": "The linked program and admission/participation conditions are inaccessible; the feed alone does not establish a speaking invitation or complete hearing details.",
+      "parliamentary": true,
+      "groups": [],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": [],
+      "committeeId": "federal-senate-24195"
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
