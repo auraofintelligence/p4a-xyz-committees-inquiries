@@ -79580,6 +79580,63 @@
         "disclosure"
       ],
       "uncertaintyReason": "The current written invitation is verified; full online form controls and collection fields remain unreadable. The earlier closed panel survey and invited peak-body roundtables are separate methods."
+    },
+    {
+      "id": "act-molonglo-town-centre-community-panel-eoi-2026",
+      "title": "Molonglo Town Centre Community Panel expressions of interest",
+      "jurisdiction": "act",
+      "level": "state-territory",
+      "kind": "government consultation",
+      "status": "open",
+      "purpose": "Offer local perspectives through the refreshed advisory and testing panel as Molonglo Town Centre moves from design to delivery.",
+      "body": "ACT Government Suburban Land Agency",
+      "place": "ACT",
+      "method": "Use the expression-of-interest registration on the official panel page. Applications are considered to assemble a diverse group; expressing interest does not guarantee selection or compensation.",
+      "deadline": {
+        "date": null,
+        "time": null,
+        "timezone": null,
+        "precision": "unknown",
+        "note": "No exact closing date, cutoff hour or timezone was verified. A project milestone or future event is not substituted for one."
+      },
+      "eligibility": "Participants must be at least 16, live in the ACT and have no conflict of interest with the ACT Government, including current employment or contracting arrangements. The invitation seeks people living in or aspiring to live in the Molonglo Valley.",
+      "disclosure": "YourSay privacy terms describe collection by government and its provider and possible report use. Panel-specific selection-data retention, individual-publication and collection controls were not readable in the ordinary page; no confidentiality or anonymity is promised.",
+      "sourceUrl": "https://yoursayconversations.act.gov.au/molonglo-town-centre/molonglo-town-centre-community-panel",
+      "checked": "2026-12-02",
+      "sourceDateChecked": "2026-12-02",
+      "verification": "The current official invitation and its linked participation page or pages were read from ordinary native HTTPS 200 bodies on 2 December 2026. Visible invitation text, specific conditions and remaining form-access limits are distinguished. No response, account creation or contact was performed.",
+      "parliamentary": false,
+      "groups": [],
+      "participationLevel": "state",
+      "connections": [],
+      "priority": 0,
+      "sources": [
+        {
+          "url": "https://yoursayconversations.act.gov.au/molonglo-town-centre/molonglo-town-centre-community-panel",
+          "title": "Official project invitation",
+          "access": "Ordinary native HTTPS 200 body directly read on 2 December 2026; no form submitted",
+          "supports": "Registrations open, panel role, strict eligibility and representative selection",
+          "checked": "2026-12-02"
+        },
+        {
+          "url": "https://yoursayconversations.act.gov.au/molonglo-town-centre",
+          "title": "Official participation page",
+          "access": "Ordinary native HTTPS 200 body directly read on 2 December 2026; no form submitted",
+          "supports": "Current parent invitation links the refreshed panel separately from targeted Molonglo 2 engagement",
+          "checked": "2026-12-02"
+        }
+      ],
+      "relatedLinks": [
+        {
+          "url": "https://yoursayconversations.act.gov.au/molonglo-town-centre",
+          "title": "Official participation tool"
+        }
+      ],
+      "uncertaintyFields": [
+        "deadline",
+        "disclosure"
+      ],
+      "uncertaintyReason": "No exact registration close date, hour or timezone is stated. Panel-specific personal-information conditions remain unverified. Eligibility is directly verified; registration is not an appointment."
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
