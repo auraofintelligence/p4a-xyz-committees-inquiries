@@ -76585,7 +76585,7 @@
       "kind": "government consultation",
       "body": "Western Australian Environmental Protection Authority",
       "place": "Western Australia",
-      "status": "open",
+      "status": "closed",
       "purpose": "Comment on whether the EPA should assess the proposed transport and services corridor linking the existing Blacksmith and Solomon iron ore mines, and the appropriate level of assessment.",
       "method": "Use the official online comment form. Give succinct reasons for your assessment recommendation, within the published 500-word limit.",
       "opens": "2026-11-16",
@@ -76619,7 +76619,9 @@
       "groups": [],
       "connections": [],
       "priority": 0,
-      "relatedLinks": []
+      "relatedLinks": [],
+      "statusChecked": "2026-12-02",
+      "statusNote": "Direct official source rechecked 2 December 2026. The specific official EPA invitation now labels this comment round Closed 22 Nov 2026. This archives the referral comment invitation only; it does not determine the EPA assessment decision or close other stages."
     },
     {
       "id": "sa-lonsdale-south-beach-naming-2026",
