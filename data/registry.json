@@ -76737,9 +76737,9 @@
       "kind": "government consultation",
       "body": "Australian Treasury and Department of Social Services",
       "place": "Australia",
-      "status": "open",
+      "status": "closed",
       "purpose": "Comment on proposed ATO powers addressing tax-agent fraud, victim debt relief and recovery from jointly held assets, and options to address financial abuse through tax, social security and child support systems.",
-      "method": "Use Make a submission on Treasury's consultation page. The invitation recommends a DOCX or RTF response, with PDF accepted as an alternative, and requires agreement to its privacy collection statement. The listed taxfraud and debt-compliance email addresses are enquiry contacts.",
+      "method": "This contribution round is closed. The former route was Make a submission on Treasury's consultation page; follow the official page for later developments.",
       "opens": null,
       "deadline": {
         "date": "2026-11-27",
@@ -76753,7 +76753,7 @@
       "disclosure": "Treasury may publish submissions and names. Confidentiality requests need reasons and separate contact details. Material can reach ministers or FOI processes. Submission grants Treasury a permanent licence to reuse it.",
       "sourceUrl": "https://consult.treasury.gov.au/c2026-812389",
       "checked": "2026-11-20",
-      "verification": "Official Treasury invitation, consultation index and linked submission guidelines reviewed on 20 November 2026. Both invitation and index give 27 November as the closing date. The guidelines explicitly permit submissions until midnight AEST on the closing day.",
+      "verification": "Official Treasury invitation, consultation index and linked submission guidelines reviewed on 20 November 2026. Both invitation and index give 27 November as the closing date. The guidelines explicitly permit submissions until midnight AEST on the closing day. Scoped status review on 2 December 2026: The official retrieved invitation explicitly marks the round Closed on 27 November 2026. No extension is verified. Other participation terms retain their earlier review dates.",
       "sources": [
         {
           "url": "https://consult.treasury.gov.au/c2026-812389",
@@ -76794,7 +76794,9 @@
         "rights",
         "economy"
       ],
-      "relatedLinks": []
+      "relatedLinks": [],
+      "statusChecked": "2026-12-02",
+      "statusNote": "The official retrieved invitation explicitly marks the round Closed on 27 November 2026. No extension is verified."
     },
     {
       "id": "wa-national-gas-law-other-gases-package-2026",
