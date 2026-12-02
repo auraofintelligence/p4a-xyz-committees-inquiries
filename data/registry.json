@@ -79449,6 +79449,74 @@
       "connections": [],
       "priority": 0,
       "relatedLinks": []
+    },
+    {
+      "id": "act-aquatic-strategy-community-input-2026",
+      "title": "ACT Aquatic Strategy community feedback",
+      "jurisdiction": "act",
+      "level": "state-territory",
+      "kind": "government consultation",
+      "status": "open",
+      "purpose": "Help set priorities and trade-offs for future aquatic infrastructure, programs and services across the ACT.",
+      "body": "ACT Government",
+      "place": "ACT",
+      "method": "Use the current community survey or the linked Fund It activity to allocate a hypothetical $100 across aquatic priorities. One older frequency poll explicitly says it has concluded; a different embedded poll requires an account. This record does not count those as new open methods or reopen the earlier YourSay Panel research.",
+      "deadline": {
+        "date": null,
+        "time": null,
+        "timezone": null,
+        "precision": "unknown",
+        "note": "The page expressly labels the project open for feedback, but no exact current survey/allocation close date, hour or timezone was verified. A March 2027 draft-strategy milestone is not a response deadline."
+      },
+      "eligibility": "The broader Canberra community is invited, alongside facility users, sporting organisations, community councils, peak bodies and advocacy groups. No narrower restriction for the main survey or allocation activity was verified.",
+      "disclosure": "YourSay privacy terms cover collection by government and its provider, possible report summaries and quotations, and public usernames/comments for public tools. The survey/allocation-specific form controls and individual-response publication choices were not fully readable; do not assume anonymity or confidentiality.",
+      "sourceUrl": "https://yoursayconversations.act.gov.au/act-aquatic-strategy",
+      "checked": "2026-12-02",
+      "sourceDateChecked": "2026-12-02",
+      "verification": "The current official invitation and its linked participation page or pages were read from ordinary native HTTPS 200 bodies on 2 December 2026. Visible invitation text, specific conditions and remaining form-access limits are distinguished. No response, account creation or contact was performed.",
+      "parliamentary": false,
+      "groups": [],
+      "participationLevel": "state",
+      "connections": [],
+      "priority": 0,
+      "sources": [
+        {
+          "url": "https://yoursayconversations.act.gov.au/act-aquatic-strategy",
+          "title": "Official project invitation",
+          "access": "Ordinary native HTTPS 200 body directly read on 2 December 2026; no form submitted",
+          "supports": "Current open community round, eligible interests and separation from concluded earlier research/poll",
+          "checked": "2026-12-02"
+        },
+        {
+          "url": "https://yoursayconversations.act.gov.au/act-aquatic-strategy/act-aquatic-strategy-survey",
+          "title": "Official participation page",
+          "access": "Ordinary native HTTPS 200 body directly read on 2 December 2026; no form submitted",
+          "supports": "Current survey introduction and official response destination",
+          "checked": "2026-12-02"
+        },
+        {
+          "url": "https://yoursayconversations.act.gov.au/act-aquatic-strategy/act-aquatic-strategy-fund-it",
+          "title": "Official participation page",
+          "access": "Ordinary native HTTPS 200 body directly read on 2 December 2026; no form submitted",
+          "supports": "Official hypothetical-allocation activity destination",
+          "checked": "2026-12-02"
+        }
+      ],
+      "relatedLinks": [
+        {
+          "url": "https://yoursayconversations.act.gov.au/act-aquatic-strategy/act-aquatic-strategy-survey",
+          "title": "Official participation tool"
+        },
+        {
+          "url": "https://yoursayconversations.act.gov.au/act-aquatic-strategy/act-aquatic-strategy-fund-it",
+          "title": "Official participation tool"
+        }
+      ],
+      "uncertaintyFields": [
+        "deadline",
+        "disclosure"
+      ],
+      "uncertaintyReason": "The current project invitation is verified. Exact cutoff and full survey/allocation controls remain unverified. A concluded embedded poll and earlier panel-only research are not treated as open calls."
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
