@@ -78559,6 +78559,44 @@
       "priority": 0,
       "relatedLinks": [],
       "statusNote": "The current specific project and department detail give 18 December 2026, while the older department consultation index still lists 11 December. No closing hour or timezone is printed in the current detail."
+    },
+    {
+      "id": "qld-trawl-saucer-scallop-management-2026",
+      "title": "Trawl and saucer scallop fisheries management",
+      "jurisdiction": "qld",
+      "participationLevel": "state",
+      "kind": "government consultation",
+      "body": "Queensland Department of Primary Industries",
+      "place": "Queensland",
+      "status": "open",
+      "purpose": "Comment on proposed trawl management reforms and arrangements for the 2027 east coast saucer scallop season. The consultation does not announce a final management decision.",
+      "method": "Read the discussion paper, then use the survey, upload written comments or follow the postal instructions. The upload form requests name, telephone number and email.",
+      "deadline": {
+        "date": "2026-12-18",
+        "time": "17:00",
+        "timezone": null,
+        "precision": "date-time-zone-unconfirmed",
+        "note": "The invitation prints this closing date and hour without a timezone."
+      },
+      "eligibility": "People interested in the affected fisheries are invited, including recreational and commercial fishers, retailers and environmental organisations. Survey questions are voluntary.",
+      "disclosure": "Fisheries Queensland uses responses to develop management options and understand stakeholder preferences. Personal information is not shared without consent unless law permits or requires it. Publication of individual responses is not specified.",
+      "sourceUrl": "https://dpi.engagementhub.com.au/trawl-scallop-management",
+      "checked": "2026-12-02",
+      "verification": "The specific official invitation and listed supporting sources were read on 2 December 2026. Unverified tool or disclosure details are identified separately.",
+      "sources": [
+        {
+          "url": "https://dpi.engagementhub.com.au/trawl-scallop-management",
+          "title": "Official invitation or participation route",
+          "access": "Direct native HTTP 200 on 2 December 2026",
+          "supports": "Scope, contribution method, published dates and source-specific limits",
+          "checked": "2026-12-02"
+        }
+      ],
+      "parliamentary": false,
+      "groups": [],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": []
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
