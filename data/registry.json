@@ -76629,29 +76629,29 @@
       "method": "Use the required Submission Form linked on the Treasury invitation and email the completed form to communityconsultation@treasury.tas.gov.au. All form fields are optional. Supporting documents may be attached and are optional. Treasury says it will acknowledge receipt.",
       "opens": "2026-11-16",
       "deadline": {
-        "date": "2026-12-07",
+        "date": "2026-12-14",
         "time": null,
         "timezone": null,
         "precision": "date",
-        "note": "Treasury publishes a receipt deadline of 7 December 2026 without a cutoff hour or timezone."
+        "note": "The current Treasury invitation requires submissions to be received by 14 December 2026. No cutoff hour or timezone is published. The earlier 17 November Treasurer announcement still gives 7 December."
       },
       "eligibility": "Treasury invites submissions from Tasmanians. The Treasurer's announcement expressly invites community groups, individuals and businesses. The invitation does not state an age restriction.",
       "disclosure": "Treasury says all submissions will be made available to Ministers and relevant agencies, which may contact contributors about their ideas or seek further information. The invitation does not state whether submissions will be published publicly or how confidentiality requests will be handled.",
       "sourceUrl": "https://www.treasury.tas.gov.au/budget-and-financial-management/guidelines-instructions-and-legislation/budget-guidelines/have-your-say-pre-budget-consultation",
-      "checked": "2026-11-20",
-      "verification": "The official Treasury invitation and the Treasurer's announcement were directly read on 20 November 2026. Treasury's page is dated 16 November and states the consultation runs from 16 November to 7 December. The required form's download link was verified on the invitation, but the DOCX contents were not independently read.",
+      "checked": "2026-12-02",
+      "verification": "The current Treasury invitation was read by ordinary native HTTPS on 2 December 2026 and now requires receipt by 14 December. It labels its last publication as 26 November 2026 at 1:34 PM without a timezone. The earlier 20 November review and 17 November Treasurer announcement gave 7 December; that older announcement is retained as historical supporting evidence. The required DOCX form contents were not newly reviewed. Other participation and disclosure conditions retain their earlier provenance.",
       "sources": [
         {
           "url": "https://www.treasury.tas.gov.au/budget-and-financial-management/guidelines-instructions-and-legislation/budget-guidelines/have-your-say-pre-budget-consultation",
           "title": "Treasury's official 2027-28 pre-budget invitation",
           "access": "directly read",
-          "supports": "Purpose, eligibility, opening and receipt dates, required form, email method, optional fields and attachments, acknowledgement and sharing with Ministers and agencies"
+          "supports": "Current 14 December receipt deadline, required form link and invitation; no published closing hour or timezone"
         },
         {
           "url": "https://www.premier.tas.gov.au/latest-news/2026/november/2027-28-budget-consultation-now-underway",
           "title": "Treasurer's 17 November budget consultation announcement",
-          "access": "directly read",
-          "supports": "Invitation to Tasmanians, community groups, individuals and businesses, 7 December deadline, and exclusion of additional funding requests"
+          "access": "Earlier 20 November direct review retained; not a new 2 December source check",
+          "supports": "Historical 17 November invitation, audience and exclusion of additional funding requests; its 7 December deadline is superseded by the current Treasury invitation"
         }
       ],
       "parliamentary": false,
