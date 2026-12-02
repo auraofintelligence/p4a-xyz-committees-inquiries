@@ -77715,6 +77715,51 @@
       "connections": [],
       "priority": 0,
       "relatedLinks": []
+    },
+    {
+      "id": "wa-balcatta-youth-susd-development-2026",
+      "title": "Balcatta Youth Step Up/Step Down Service development application",
+      "jurisdiction": "wa",
+      "participationLevel": "state",
+      "kind": "government consultation",
+      "body": "Western Australian Department of Housing and Works",
+      "place": "Western Australia",
+      "status": "open",
+      "purpose": "Comment on the proposed youth mental-health service development at 41-51 Morley Drive, Balcatta, including its design, context and proposed operations.",
+      "method": "Read the development proposal on the official invitation and use its linked Youth SUSD Balcatta development-application comment form. The response form could not be read in this review.",
+      "opens": "2026-11-23",
+      "deadline": {
+        "date": "2026-12-07",
+        "time": null,
+        "timezone": null,
+        "precision": "date",
+        "note": "The official invitation gives 7 December 2026 without a closing hour or timezone."
+      },
+      "eligibility": "The department invites public comment on the development application. Specific form requirements and any additional eligibility restrictions remain unverified.",
+      "disclosure": "The invitation does not establish response-specific publication or confidentiality conditions. The linked Microsoft form could not be read, so its collection notice remains unverified.",
+      "sourceUrl": "https://www.wa.gov.au/organisation/department-of-housing-and-works/youth-step-upstep-down-service-41-51-morley-drive-balcatta",
+      "checked": "2026-12-02",
+      "verification": "The specific departmental invitation returned native HTTPS 200 on 2 December and says the application is open for public comment until 7 December. This is a state planning decision under delegated WAPC powers, not a City of Stirling council consultation.",
+      "sources": [
+        {
+          "url": "https://www.wa.gov.au/organisation/department-of-housing-and-works/youth-step-upstep-down-service-41-51-morley-drive-balcatta",
+          "title": "Official Balcatta development invitation",
+          "access": "native HTTPS 200 directly read",
+          "supports": "Purpose, public comment, state decision maker, proposal documents, form link and dates"
+        },
+        {
+          "url": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=ArE0t2eimkK0XkYMitY64nrLhXTOVUZEqBURnYXmu0xUQjM0UENDSTZBM1U4MzVaWElCMjQ4Q0xXTS4u",
+          "title": "Official linked comment form",
+          "access": "web reader could not open the linked form",
+          "supports": "Response route only; tool content and privacy notice unverified"
+        }
+      ],
+      "parliamentary": false,
+      "groups": [],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": [],
+      "submissionUrl": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=ArE0t2eimkK0XkYMitY64nrLhXTOVUZEqBURnYXmu0xUQjM0UENDSTZBM1U4MzVaWElCMjQ4Q0xXTS4u"
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
