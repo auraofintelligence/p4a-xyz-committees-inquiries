@@ -78034,6 +78034,48 @@
         "disclosure"
       ],
       "uncertaintyReason": "The opening date and map-specific disclosure conditions were not confirmed. The main invitation gives 11 December without a closing hour or timezone."
+    },
+    {
+      "id": "nsw-coniston-station-accessibility-2026",
+      "title": "Coniston Station accessibility upgrade concept design",
+      "jurisdiction": "nsw",
+      "participationLevel": "state",
+      "kind": "government consultation",
+      "body": "Transport for NSW",
+      "place": "Coniston, New South Wales",
+      "status": "open",
+      "purpose": "Comment on proposed lifts, accessible paths, platform and station facilities, parking, interchange, lighting and wayfinding improvements.",
+      "method": "Complete the survey on the official project page, or use the published phone/email feedback routes there.",
+      "opens": null,
+      "deadline": {
+        "date": "2026-12-13",
+        "time": "23:59",
+        "timezone": null,
+        "precision": "date-time-zone-unconfirmed",
+        "note": "No timezone is printed by the reviewed invitation. No closing hour is assigned where the visible invitation gives a date only."
+      },
+      "eligibility": "The wider community, including public-transport passengers and people with mobility needs, is invited to contribute.",
+      "disclosure": "Transport may use feedback in aggregated or de-identified reports. Personal information is not published without consent or a legal requirement. Contact details may be used to clarify feedback, and information may be shared with NSW Customer Service teams for analysis.",
+      "sourceUrl": "https://www.nsw.gov.au/have-your-say/coniston-station-accessibility-upgrade",
+      "checked": "2026-12-02",
+      "verification": "The specific official invitation and its current linked destination were read through ordinary Windows HTTPS with normal TLS/default headers on 2 December 2026. Only the described participation round is represented; no project approval, completed hearing, consent or broader catalogue coverage is inferred.",
+      "sources": [
+        {
+          "url": "https://www.nsw.gov.au/have-your-say/coniston-station-accessibility-upgrade",
+          "title": "Official NSW Government invitation",
+          "access": "Ordinary native HTTPS 200, with final destination recorded in evidence",
+          "supports": "Purpose, responsible body, participation route, literal deadline and source-specific caveats"
+        }
+      ],
+      "parliamentary": false,
+      "groups": [],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": [],
+      "uncertaintyFields": [
+        "opens"
+      ],
+      "uncertaintyReason": "The opening date was not independently confirmed."
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
