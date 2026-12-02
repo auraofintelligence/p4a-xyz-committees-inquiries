@@ -79957,6 +79957,62 @@
         "deadline"
       ],
       "uncertaintyReason": "The ongoing comment route supplies no exact closing date, hour or timezone. Account creation and submission were not tested; targeted stakeholder activities are not public registration invitations."
+    },
+    {
+      "id": "act-youth-justice-community-engagement-eoi-2026",
+      "title": "ACT youth-justice future engagement expressions of interest",
+      "jurisdiction": "act",
+      "level": "state-territory",
+      "kind": "ongoing government participation route",
+      "status": "ongoing",
+      "purpose": "Register interests in future community-safety and youth-justice engagement activities supporting delivery of the Strategic Plan.",
+      "body": "ACT Government",
+      "place": "ACT",
+      "method": "Complete the official expression-of-interest form and identify relevant areas of interest. The page says consultation on the draft Strategic Plan has closed. This route is consideration for future activities; not everyone registering will be invited and no event date is promised.",
+      "deadline": {
+        "date": null,
+        "time": null,
+        "timezone": null,
+        "precision": "unknown",
+        "note": "No exact closing date, cutoff hour or timezone was verified. A project milestone or future event is not substituted for one."
+      },
+      "eligibility": "People interested in future community engagement on youth justice and community safety are invited to express interest. The page states no narrower age or residence condition in the readable invitation.",
+      "disclosure": "The page says it asks for names and contact details, protects them under the YourSay privacy statement and uses them only to communicate about this work. The complete form controls were not readable, and no account or submission was tested.",
+      "sourceUrl": "https://yoursayconversations.act.gov.au/youth-justice-reform/youth-justice-reform-express-your-interest",
+      "checked": "2026-12-02",
+      "sourceDateChecked": "2026-12-02",
+      "verification": "The current official invitation and its linked participation page or pages were read from ordinary native HTTPS 200 bodies on 2 December 2026. Visible invitation text, specific conditions and remaining form-access limits are distinguished. No response, account creation or contact was performed.",
+      "parliamentary": false,
+      "groups": [],
+      "participationLevel": "state",
+      "connections": [],
+      "priority": 0,
+      "sources": [
+        {
+          "url": "https://yoursayconversations.act.gov.au/youth-justice-reform/youth-justice-reform-express-your-interest",
+          "title": "Official project invitation",
+          "access": "Ordinary native HTTPS 200 body directly read on 2 December 2026; no form submitted",
+          "supports": "Current EOI invitation, limited selection, names/contact collection and communication-only purpose",
+          "checked": "2026-12-02"
+        },
+        {
+          "url": "https://yoursayconversations.act.gov.au/youth-justice-reform",
+          "title": "Official participation page",
+          "access": "Ordinary native HTTPS 200 body directly read on 2 December 2026; no form submitted",
+          "supports": "Context: draft-plan consultation closed 11 August 2026; later engagement is separate",
+          "checked": "2026-12-02"
+        }
+      ],
+      "relatedLinks": [
+        {
+          "url": "https://yoursayconversations.act.gov.au/youth-justice-reform",
+          "title": "Official participation tool"
+        }
+      ],
+      "uncertaintyFields": [
+        "deadline"
+      ],
+      "uncertaintyReason": "No exact EOI close date, event schedule or guaranteed place is provided. Full form controls remain unreadable; the closed strategic-plan round is not reopened."
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
