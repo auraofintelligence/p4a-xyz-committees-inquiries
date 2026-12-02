@@ -78743,6 +78743,50 @@
       "connections": [],
       "priority": 0,
       "relatedLinks": []
+    },
+    {
+      "id": "vic-epa-cleanaway-app054679",
+      "title": "Cleanaway Dynon Road waste facility development licence application",
+      "jurisdiction": "vic",
+      "participationLevel": "state",
+      "kind": "government consultation",
+      "body": "Environment Protection Authority Victoria",
+      "place": "West Melbourne, Victoria",
+      "status": "open",
+      "purpose": "Comment on Cleanaway's application to redevelop its Dynon Road waste transfer station at 391-395 Dynon Road, West Melbourne, for waste and resource recovery.",
+      "method": "Use Make a submission on the official Engage Victoria project. The form accepts comments and an attachment for a separate written submission; no account is required.",
+      "opens": "2026-12-02",
+      "deadline": {
+        "date": "2027-01-13",
+        "time": "23:59",
+        "timezone": null,
+        "precision": "date-time-zone-unconfirmed",
+        "note": "The actual submission form says 11:59 PM, 13 January 2027. It does not print a timezone."
+      },
+      "eligibility": "EPA invites comments from anyone who may be affected by the proposed development licence.",
+      "disclosure": "EPA removes names and contact details, provides de-identified submissions to the applicant for response and publishes them online. Personal information is retained to clarify submissions and provide assessment updates. The form requires acknowledgement that the submission is a public document and asks contributors not to disclose personal or sensitive information about themselves or others.",
+      "sourceUrl": "https://engage.vic.gov.au/cleanaway-app054679",
+      "checked": "2026-12-02",
+      "verification": "The official project, public forms list and exact form 6895 were read through ordinary native HTTPS on 2 December 2026. The form reports open=true and require_account=false. The project timeline opens the period on 2 December. A later online information session is announced but has no verified date or registration details.",
+      "sources": [
+        {
+          "url": "https://engage.vic.gov.au/cleanaway-app054679",
+          "title": "Official Cleanaway development licence invitation",
+          "access": "Ordinary native HTTPS 200; public embedded project data read",
+          "supports": "Proposal, affected audience, 2 December opening and undated future information-session lead"
+        },
+        {
+          "url": "https://engage.vic.gov.au/project/cleanaway-app054679/survey/6895",
+          "title": "Official Cleanaway submission form 6895",
+          "access": "Ordinary native HTTPS 200; public embedded form data read without entering data",
+          "supports": "Open status, exact cutoff, no account, comment/upload route and collection notice"
+        }
+      ],
+      "parliamentary": false,
+      "groups": [],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": []
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
