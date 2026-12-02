@@ -75534,9 +75534,9 @@
       "kind": "parliamentary public hearing",
       "body": "Standing Committee on Economics, Industry and Recreation",
       "place": "ACT Legislative Assembly, Canberra",
-      "status": "upcoming",
+      "status": "closed",
       "purpose": "Follow the public committee hearing on governance arrangements at the Canberra Institute of Technology.",
-      "method": "Watch the public webcast using the Assembly hearing schedule. Check the schedule for changes and available attendance arrangements.",
+      "method": "The advertised November public-hearing observation window has elapsed. The official inquiry page and retained program remain available for the historical timetable, recordings or transcripts and any later participation announcements.",
       "opens": null,
       "deadline": {
         "date": null,
@@ -75547,8 +75547,8 @@
       "eligibility": "The public can watch the live stream. The schedule does not invite unscheduled oral evidence.",
       "disclosure": "Hearings are publicly streamed and recordings or transcripts may be published.",
       "sourceUrl": "https://www.parliament.act.gov.au/parliamentary-business/in-committees/public-hearings-schedule",
-      "checked": "2026-11-20",
-      "verification": "The official ACT Assembly public hearing schedule and the new witness program were directly read on 20 November 2026. Both publish a 9:30 am start and 5 pm finish for 25 November. The schedule retains the Prince Edward Island Room venue; neither checked source names a timezone.",
+      "checked": "2026-12-02",
+      "verification": "Specific invitation check on 2 December 2026: the current native 200 inquiry page and its exact linked native 200 program were read. The one-page program was independently extracted and visually inspected. This archives the elapsed advertised observation window, without inferring actual proceedings or completion of the inquiry. Separately, the official 2 December committee release expressly says it held the 25 November hearing and intends further evidence gathering into the new year.",
       "sources": [
         {
           "url": "https://www.parliament.act.gov.au/parliamentary-business/in-committees/public-hearings-schedule",
@@ -75561,6 +75561,27 @@
           "title": "Official CIT governance public hearing witness program",
           "access": "directly read",
           "supports": "25 November hearing date, 9:30 am start, 5 pm finish and witness timetable"
+        },
+        {
+          "url": "https://www.parliament.act.gov.au/parliamentary-business/in-committees/committees-11th-assembly/economics,-industry-and-recreation/Inquiry-into-governance-arrangements-at-CIT",
+          "title": "Official inquiry: historical hearing record",
+          "access": "Ordinary native HTTPS 200 directly read on 2 December 2026",
+          "supports": "The specific earlier hearing invitation and links to its current program",
+          "checked": "2026-12-02"
+        },
+        {
+          "url": "https://www.parliament.act.gov.au/__data/assets/pdf_file/0006/3165558/EIR-Public-Hearing-Schedule-Inquiry-into-governance-arrangements-at-CIT-V.4.pdf",
+          "title": "Official hearing program rechecked on 2 December",
+          "access": "Ordinary native HTTPS 200 directly read on 2 December 2026",
+          "supports": "Exact date, advertised session hours and room where printed; program visually inspected",
+          "checked": "2026-12-02"
+        },
+        {
+          "url": "https://www.parliament.act.gov.au/parliamentary-business/in-committees/committees-11th-assembly/economics,-industry-and-recreation/Inquiry-into-governance-arrangements-at-CIT/other-documents/media-release-inquiry-into-governance-arrangements-at-citupdate",
+          "title": "Official committee update dated 2 December 2026",
+          "access": "Ordinary native HTTPS 200 directly read on 2 December 2026",
+          "supports": "Attributes that the 25 November hearing was held and that evidence gathering is intended to continue into the new year",
+          "checked": "2026-12-02"
         }
       ],
       "parliamentary": true,
@@ -75580,7 +75601,9 @@
         "endTime": "17:00",
         "venue": "Prince Edward Island Room, ACT Legislative Assembly",
         "note": "The official hearing schedule and witness program publish these clock times without a timezone. Check the schedule for changes before attending or watching."
-      }
+      },
+      "statusChecked": "2026-12-02",
+      "statusNote": "The advertised 25 November observation window has ended. A separate official 2 December release confirms the hearing was held and says evidence gathering is intended to continue into the new year; no new public date or open written call is supplied."
     },
     {
       "id": "act-property-developers-bill-hearing-2026-11-26",
