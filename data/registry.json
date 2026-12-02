@@ -77405,6 +77405,85 @@
         "venue": "Litchfield Room, Level 3, Parliament House, Darwin",
         "note": "Official inquiry and upcoming-briefing pages print these hours without a timezone. The schedule is subject to change."
       }
+    },
+    {
+      "id": "nt-sentencing-sexual-offences-bill-public-briefing-2026-12-04",
+      "title": "Public briefing on Sentencing and Sexual Offences (Evidence and Procedure) Amendment Bill 2026",
+      "jurisdiction": "nt",
+      "level": "state-territory",
+      "kind": "parliamentary public briefing",
+      "status": "upcoming",
+      "purpose": "Observe the committee receiving background information on the Bill from the invited government department. Public observation is separate from lodging written evidence.",
+      "body": "Legislative Scrutiny Committee",
+      "method": "The official upcoming-briefing list says this meeting is open to the public in the Litchfield Room, Level 3, Parliament House. Check the official list for changes. Presenting evidence is by committee invitation; this is not an open microphone session.",
+      "deadline": {
+        "date": null,
+        "time": null,
+        "timezone": null,
+        "precision": "none",
+        "note": "This is a public observation event, not a registration or written-submission deadline."
+      },
+      "eligibility": "The meeting is advertised as open to the public. The committee selects and invites witnesses; public attendance does not entitle an attendee to speak.",
+      "disclosure": "The program names the invited departmental witnesses. Assembly guidance says public hearings are usually public and broadcast, while committees can hold private hearings. No private registration or personal-information collection was undertaken.",
+      "sourceUrl": "https://parliament.nt.gov.au/committees/list/legislative-scrutiny-committee/85-2026",
+      "sourceDateChecked": "2026-12-02",
+      "verification": "Official inquiry, upcoming-briefing index and program text were read on 2 December 2026. They advertise the 4 December public briefing. The program identifies invited government witnesses; no actual proceedings or public speaking entitlement is inferred.",
+      "checked": "2026-12-02",
+      "parliamentary": true,
+      "groups": [],
+      "participationLevel": "state",
+      "connections": [],
+      "priority": 0,
+      "place": "NT",
+      "sources": [
+        {
+          "url": "https://parliament.nt.gov.au/committees/list/legislative-scrutiny-committee/85-2026",
+          "title": "Official Bill inquiry",
+          "access": "Official retrieved body/PDF text read on 2 December 2026; ordinary native request returned 403",
+          "supports": "Briefing date and session hours",
+          "checked": "2026-12-02"
+        },
+        {
+          "url": "https://parliament.nt.gov.au/committees/upcoming-public-hearings",
+          "title": "Upcoming public hearings and briefings",
+          "access": "Official retrieved body/PDF text read on 2 December 2026; ordinary native request returned 403",
+          "supports": "Public observation, room and schedule-change qualification",
+          "checked": "2026-12-02"
+        },
+        {
+          "url": "https://parliament.nt.gov.au/__data/assets/pdf_file/0007/1661857/Public-Briefing-Schedule-Serials-83_84_85.pdf",
+          "title": "Official public briefing schedule",
+          "access": "Official retrieved one-page PDF text read; copy crawled today; native 403; no new PDF visual verification",
+          "supports": "Bill-specific order, invited departments and final close",
+          "checked": "2026-12-02"
+        },
+        {
+          "url": "https://parliament.nt.gov.au/committees/get-involved",
+          "title": "Assembly participation guidance",
+          "access": "Official retrieved body read; copy crawled last month; native 403",
+          "supports": "Witnesses are invited; public observation is a separate method",
+          "checked": "2026-12-02"
+        }
+      ],
+      "relatedLinks": [
+        {
+          "url": "https://parliament.nt.gov.au/__data/assets/pdf_file/0007/1661857/Public-Briefing-Schedule-Serials-83_84_85.pdf",
+          "title": "Public briefing program"
+        },
+        {
+          "url": "https://parliament.nt.gov.au/committees/upcoming-public-hearings",
+          "title": "Check the current public briefing list"
+        }
+      ],
+      "committeeId": "nt-legislative-scrutiny-committee",
+      "event": {
+        "date": "2026-12-04",
+        "startTime": "14:00",
+        "endTime": "14:30",
+        "timezone": null,
+        "venue": "Litchfield Room, Level 3, Parliament House, Darwin",
+        "note": "Official inquiry and upcoming-briefing pages print these hours without a timezone. The schedule is subject to change."
+      }
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
