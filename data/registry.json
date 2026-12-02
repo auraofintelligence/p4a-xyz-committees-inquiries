@@ -77677,6 +77677,44 @@
       "priority": 0,
       "relatedLinks": [],
       "committeeId": "federal-senate-24195"
+    },
+    {
+      "id": "nsw-north-rothbury-ambulance-station-ref-2026",
+      "title": "North Rothbury Ambulance Station environmental review",
+      "jurisdiction": "nsw",
+      "participationLevel": "state",
+      "kind": "government consultation",
+      "body": "Health Infrastructure NSW",
+      "place": "North Rothbury, New South Wales",
+      "status": "open",
+      "purpose": "Comment on the Review of Environmental Factors and design for the proposed ambulance station at 10 Winepress Road, North Rothbury.",
+      "method": "Use the Make a submission form on the official project page. The published form configuration does not require registration.",
+      "opens": "2026-11-06",
+      "deadline": {
+        "date": "2026-12-05",
+        "time": "23:59",
+        "timezone": null,
+        "precision": "date-time-zone-unconfirmed",
+        "note": "No timezone is printed by the reviewed invitation. No closing hour is assigned where the visible invitation gives a date only."
+      },
+      "eligibility": "Community members and stakeholders may provide feedback on the proposed station.",
+      "disclosure": "Health Infrastructure may publish the submission, contributor name unless withholding is requested, and suburb. Email addresses are retained confidentially for notifications, clarification and subscribed updates.",
+      "sourceUrl": "https://www.nsw.gov.au/have-your-say/north-rothbury-ambulance-station",
+      "checked": "2026-12-02",
+      "verification": "The specific official invitation and its current linked destination were read through ordinary Windows HTTPS with normal TLS/default headers on 2 December 2026. Only the described participation round is represented; no project approval, completed hearing, consent or broader catalogue coverage is inferred.",
+      "sources": [
+        {
+          "url": "https://www.nsw.gov.au/have-your-say/north-rothbury-ambulance-station",
+          "title": "Official NSW Government invitation",
+          "access": "Ordinary native HTTPS 200, with final destination recorded in evidence",
+          "supports": "Purpose, responsible body, participation route, literal deadline and source-specific caveats"
+        }
+      ],
+      "parliamentary": false,
+      "groups": [],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": []
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
