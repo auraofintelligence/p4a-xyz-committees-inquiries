@@ -966,7 +966,7 @@
       "title": "Bribie Island bridge: proposed marine park zoning amendments",
       "purpose": "Consider a zoning change and works area for a proposed bridge corridor across Pumicestone Passage.",
       "body": "Department of Transport and Main Roads; Department of the Environment, Tourism, Science and Innovation",
-      "status": "open",
+      "status": "closed",
       "verification": "direct official detail page retrieved",
       "method": "Written submission through the linked project site, email or post; TMR supplies all submissions to DETSI.",
       "deadline": {
@@ -994,9 +994,18 @@
           "title": "Official inquiry or participation invitation",
           "access": "Primary source reviewed; any unresolved field is noted above",
           "supports": "Purpose, responsible body, participation route and source-specific conditions"
+        },
+        {
+          "url": "https://www.detsi.qld.gov.au/our-department/public-notices/proposed-bribie-is-bridge-amendments-marine-parks-moreton-bay-zoning-plan-2017-major-works",
+          "title": "Specific official closed consultation notice",
+          "access": "Official retrieved body crawled today; native HTTP 403",
+          "supports": "Explicit closed label and retained 27 November 2026 5 pm cutoff",
+          "checked": "2026-12-02"
         }
       ],
-      "relatedLinks": []
+      "relatedLinks": [],
+      "statusChecked": "2026-12-02",
+      "statusNote": "On 2 December 2026 the specific official notice explicitly labels the round closed on 27 November at 5 pm. Native access returned 403; the official retrieved body was labelled crawled today. This confirms closure of this submission round only, not adoption of the amendments or approval of major works."
     },
     {
       "id": "qld-macropod-plan",
