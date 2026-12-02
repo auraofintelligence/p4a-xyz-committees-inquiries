@@ -79308,6 +79308,49 @@
       "priority": 0,
       "relatedLinks": [],
       "committeeId": "sa-committee-469"
+    },
+    {
+      "id": "federal-treasury-cdr-implementation-effort-survey-2026",
+      "title": "CDR Data Standards implementation effort survey",
+      "jurisdiction": "federal",
+      "participationLevel": "federal",
+      "kind": "government survey",
+      "body": "Australian Treasury / Data Standards Body",
+      "place": "Australia",
+      "status": "open",
+      "purpose": "Provide estimates of implementation effort and cost to improve the CDR standards cost model. This survey is separate from comments on the draft authentication standards.",
+      "method": "Complete the online survey on the invitation page; progress can be saved. Privacy-collection consent is required.",
+      "opens": null,
+      "deadline": {
+        "date": "2027-02-15",
+        "time": null,
+        "timezone": null,
+        "precision": "date",
+        "note": "Date-only deadline. No invitation-specific closing hour or timezone was independently read."
+      },
+      "eligibility": "CDR data holders and accredited data recipients are asked to respond.",
+      "disclosure": "The survey invitation says reporting will combine responses and organisations will not be identified without permission. The exact collection statement was not readable.",
+      "sourceUrl": "https://consult.treasury.gov.au/c2026-821974",
+      "checked": "2026-12-02",
+      "verification": "A matching official retrieved invitation advertises the survey and February deadline. It gives an opening day of 17 November, but that timeline was not independently confirmed in a readable native body. The first native catalogue page does not list this survey. Native consultation details return only the JavaScript shell. Matching retrieved material is distinguished from that native response.",
+      "sources": [
+        {
+          "url": "https://consult.treasury.gov.au/c2026-821974",
+          "title": "Matching official consultation invitation",
+          "access": "Matching retrieved copy crawled yesterday; native HTTPS 200 returns only a JavaScript shell",
+          "supports": "Purpose, response route, eligibility and copied timeline, subject to stated date/access limits"
+        }
+      ],
+      "uncertaintyFields": [
+        "opens",
+        "disclosure"
+      ],
+      "uncertaintyReason": "Opening-day differences or uncorroborated copied timelines are left unresolved. Native form contents and collection-statement terms were not readable.",
+      "parliamentary": false,
+      "groups": [],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": []
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
