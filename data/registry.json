@@ -78597,6 +78597,45 @@
       "connections": [],
       "priority": 0,
       "relatedLinks": []
+    },
+    {
+      "id": "tas-not-for-profit-associations-review-2026",
+      "title": "Tasmanian not-for-profit incorporated associations law review",
+      "jurisdiction": "tas",
+      "participationLevel": "state",
+      "kind": "law reform consultation",
+      "body": "Tasmania Law Reform Institute, University of Tasmania",
+      "place": "Tasmania",
+      "status": "open",
+      "purpose": "Comment on the laws, regulations and model rules governing incorporated not-for-profit organisations and how they can better support organisations and volunteers.",
+      "method": "Use the submission template available through the Institute, email law.reform@utas.edu.au, or post to Tasmania Law Reform Institute, PO Box 844, Sandy Bay TAS 7006. Respond to some or all of the issues-paper questions.",
+      "opens": null,
+      "deadline": {
+        "date": "2026-12-24",
+        "time": null,
+        "timezone": null,
+        "precision": "date",
+        "note": "The official invitation gives Thursday 24 December 2026 without a closing hour or timezone."
+      },
+      "eligibility": "Tasmanians are invited to share views, especially people with experience volunteering in not-for-profit organisations. The invitation does not state an age restriction.",
+      "disclosure": "The invitation expressly says responses can be provided confidentially. It does not state the default publication rule or how confidentiality is to be requested; those details remain unverified.",
+      "sourceUrl": "https://www.utas.edu.au/about/news-and-stories/articles/2026/community-input-sought-on-not-for-profits-rules",
+      "guidanceUrl": "https://www.utas.edu.au/research/institutes-and-centres/tasmania-law-reform-institute",
+      "checked": "2026-12-02",
+      "verification": "The official University of Tasmania invitation was opened as a retrieved body on 2 December, labelled crawled today. It gives the 24 December deadline, partial-question responses, template/email/post routes and availability of confidentiality. The submission template and response tool were not independently read. This is an Institute law-reform consultation, not a parliamentary inquiry.",
+      "sources": [
+        {
+          "url": "https://www.utas.edu.au/about/news-and-stories/articles/2026/community-input-sought-on-not-for-profits-rules",
+          "title": "Official Institute consultation announcement",
+          "access": "official retrieved body read; native attempt separately recorded",
+          "supports": "Purpose, invited audience, date-only deadline, methods and limited confidentiality statement"
+        }
+      ],
+      "parliamentary": false,
+      "groups": [],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": []
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
