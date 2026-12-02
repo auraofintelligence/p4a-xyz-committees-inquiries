@@ -78389,6 +78389,74 @@
         "disclosure"
       ],
       "uncertaintyReason": "The date-only cutoff is verified. Tool-specific collection and individual response-publication conditions remain unverified; no anonymous handling is promised."
+    },
+    {
+      "id": "act-woden-service-centre-relocation-2026",
+      "title": "Woden service-centre relocation design feedback",
+      "jurisdiction": "act",
+      "level": "state-territory",
+      "kind": "government consultation",
+      "status": "open",
+      "purpose": "Help make the relocated Access Canberra service centre easy to find, accessible, welcoming and inclusive, while informing co-location with Woden Library.",
+      "body": "ACT Government",
+      "place": "ACT",
+      "method": "Use the linked service-centre survey or library-experience form. The project also offers a quick-comment option; an account or login prompt may apply to public comments. Feedback informs design alongside operational, technical and budget requirements.",
+      "deadline": {
+        "date": "2026-12-18",
+        "time": "23:59",
+        "timezone": null,
+        "precision": "minute",
+        "note": "The project and library-experience page print 11:59 pm on 18 December 2026 without a timezone. No offset is inferred."
+      },
+      "eligibility": "Community members and service/library users are invited to share their experiences. No narrower participation restriction was verified.",
+      "disclosure": "The project promises a summary of feedback after consultation. YourSay public comments can display a username and remain online; survey and library-form individual-response treatment was not independently established. Tool-specific collection fields should be checked before supplying personal details.",
+      "sourceUrl": "https://yoursayconversations.act.gov.au/accesscanberrawoden",
+      "checked": "2026-12-02",
+      "sourceDateChecked": "2026-12-02",
+      "verification": "The current official invitation and its linked participation page or pages were read from ordinary native HTTPS 200 bodies on 2 December 2026. Visible invitation text, specific conditions and remaining form-access limits are distinguished. No response, account creation or contact was performed.",
+      "parliamentary": false,
+      "groups": [],
+      "participationLevel": "state",
+      "connections": [],
+      "priority": 0,
+      "sources": [
+        {
+          "url": "https://yoursayconversations.act.gov.au/accesscanberrawoden",
+          "title": "Official project invitation",
+          "access": "Ordinary native HTTPS 200 body directly read on 2 December 2026; no form submitted",
+          "supports": "Open 6 November to 18 December round, literal 11:59 pm cutoff, design scope and feedback-use limits",
+          "checked": "2026-12-02"
+        },
+        {
+          "url": "https://yoursayconversations.act.gov.au/accesscanberrawoden/relocation-access-canberra-survey",
+          "title": "Official participation page",
+          "access": "Ordinary native HTTPS 200 body directly read on 2 December 2026; no form submitted",
+          "supports": "Official service-centre survey destination",
+          "checked": "2026-12-02"
+        },
+        {
+          "url": "https://yoursayconversations.act.gov.au/accesscanberrawoden/tell-us-about-woden-library",
+          "title": "Official participation page",
+          "access": "Ordinary native HTTPS 200 body directly read on 2 December 2026; no form submitted",
+          "supports": "Library experience method and matching literal cutoff",
+          "checked": "2026-12-02"
+        }
+      ],
+      "relatedLinks": [
+        {
+          "url": "https://yoursayconversations.act.gov.au/accesscanberrawoden/relocation-access-canberra-survey",
+          "title": "Official participation tool"
+        },
+        {
+          "url": "https://yoursayconversations.act.gov.au/accesscanberrawoden/tell-us-about-woden-library",
+          "title": "Official participation tool"
+        }
+      ],
+      "opens": "2026-11-06",
+      "uncertaintyFields": [
+        "disclosure"
+      ],
+      "uncertaintyReason": "The 23:59 cutoff has no printed timezone. Full response-form collection fields and individual-response publication treatment remain unverified."
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
