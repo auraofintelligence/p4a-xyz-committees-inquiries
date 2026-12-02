@@ -2310,8 +2310,8 @@
       "title": "Medical specialist access: patient, family and carer survey",
       "purpose": "Share experience of access to and affordability of medical specialist care.",
       "body": "House Standing Committee on Health, Aged Care and Disability",
-      "status": "open",
-      "verification": "Official invitation, inquiry detail and supporting index reviewed on 2026-11-06. Field-specific uncertainty is stated separately.",
+      "status": "unverified",
+      "verification": "Official invitation, inquiry detail and supporting index reviewed on 2026-11-06. Field-specific uncertainty is stated separately. Scoped access recheck on 2 December 2026 returned native 403 and no readable web-reader body. The earlier successful checked date and participation conditions are retained.",
       "verificationFields": [
         "status",
         "deadline.date",
@@ -2364,7 +2364,13 @@
         }
       ],
       "relatedLinks": [],
-      "committeeId": "federal-house-24188"
+      "committeeId": "federal-house-24188",
+      "statusChecked": "2026-12-02",
+      "statusNote": "The previously published contribution deadline has passed. On 2 December the specific official invitation could not be read, so continuing acceptance, an extension or closure is not confirmed.",
+      "uncertaintyFields": [
+        "status"
+      ],
+      "uncertaintyReason": "The specific invitation is inaccessible after its retained published deadline; no closure or extension is inferred from the date alone."
     },
     {
       "id": "federal-defence-estate-perth-registration",
