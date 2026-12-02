@@ -75035,7 +75035,7 @@
       "kind": "government consultation",
       "body": "Western Australian Department of Energy and Economic Diversification",
       "place": "Western Australia",
-      "status": "open",
+      "status": "closed",
       "purpose": "Comment on proposed information sharing and operational coordination between WA gas pipeline operators and the Australian Energy Market Operator to improve system reliability.",
       "method": "Read the further consultation paper and email written feedback to energymarkets@deed.wa.gov.au.",
       "opens": null,
@@ -75063,7 +75063,9 @@
       "groups": [],
       "connections": [],
       "priority": 0,
-      "relatedLinks": []
+      "relatedLinks": [],
+      "statusChecked": "2026-12-02",
+      "statusNote": "Direct official source rechecked 2 December 2026. The current GSI Rules page expressly says the supplementary consultation feedback window closed at 5 pm on 25 November 2026. This archives the supplementary coordination round only, retaining its separately sourced AWST timezone and keeping the earlier February round distinct."
     },
     {
       "id": "qld-urangan-boat-harbour-master-plan-2026",
