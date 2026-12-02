@@ -75155,9 +75155,9 @@
       "kind": "government consultation",
       "body": "Northern Territory Planning Commission",
       "place": "Alice Springs, Northern Territory",
-      "status": "open",
+      "status": "closed",
       "purpose": "Give feedback on living in Alice Springs and future priorities for housing, services, transport, employment, facilities and public spaces.",
-      "method": "Complete the Community Profile and Liveability Survey linked in the official project announcement.",
+      "method": "The Community Profile and Liveability Survey has concluded. The former survey route is retained as the history of this round; the broader land-use review may have later participation opportunities.",
       "opens": null,
       "deadline": {
         "date": "2026-11-30",
@@ -75169,21 +75169,30 @@
       "eligibility": "The Commission invites people living in Alice Springs, including both longtime and recent residents.",
       "disclosure": "The announcement explains how feedback will inform regional planning. It does not specify whether individual responses will be published.",
       "sourceUrl": "https://haveyoursay.nt.gov.au/alice-springs-regional-land-use-review/news_feed/alice-springs-residents-invited-to-share-what-matters-most-for-the-future",
-      "checked": "2026-11-18",
-      "verification": "The primary invitation and supporting official sources listed here were checked on 18 November 2026.",
+      "checked": "2026-12-02",
+      "verification": "Closure-only review on 2 December 2026: the original official news item retains 30 November, and its directly linked native 200 survey tool explicitly says the survey has concluded. This establishes closure of this contribution round, not completion of the land-use review.",
       "sources": [
         {
           "url": "https://haveyoursay.nt.gov.au/alice-springs-regional-land-use-review/news_feed/alice-springs-residents-invited-to-share-what-matters-most-for-the-future",
           "title": "Planning Commission survey announcement",
           "access": "directly read",
           "supports": "Scope, resident invitation, live tool and deadline"
+        },
+        {
+          "url": "https://haveyoursay.nt.gov.au/alice-springs-regional-land-use-review/surveys/alice-springs-liveability-survey",
+          "title": "Official Community Profile and Liveability Survey",
+          "access": "Ordinary native HTTPS 200 body directly read on 2 December 2026",
+          "supports": "Explicit survey-concluded status after the advertised 30 November round",
+          "checked": "2026-12-02"
         }
       ],
       "parliamentary": false,
       "groups": [],
       "connections": [],
       "priority": 0,
-      "relatedLinks": []
+      "relatedLinks": [],
+      "statusChecked": "2026-12-02",
+      "statusNote": "The specific survey tool explicitly reports closure; no extension or completion of the wider review is inferred."
     },
     {
       "id": "nt-remote-rent-consultation-2026",
