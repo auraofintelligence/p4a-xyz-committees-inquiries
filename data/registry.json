@@ -75378,9 +75378,9 @@
       "kind": "government consultation",
       "body": "Essential Services Commission Victoria",
       "place": "Greater Western Water service area, Victoria",
-      "status": "open",
+      "status": "closed",
       "purpose": "Comment on the utility’s request to extend its current regulatory period and defer its next price review by 12 months to 1 July 2029.",
-      "method": "Use the Commission’s consultation form. The form also lists an email route for a separate written submission.",
+      "method": "This deferral-request contribution round is closed. Follow the Greater Western Water project page and the Commission's Water Price Review 2028 page for its assessment and any later opportunities.",
       "opens": "2026-10-14",
       "deadline": {
         "date": "2026-11-23",
@@ -75393,7 +75393,7 @@
       "disclosure": "The Commission generally publishes the submission and name unless requested otherwise, and redacts other personal details. Contributors can request publication without their name or confidential treatment. Anonymous input may receive less weight.",
       "sourceUrl": "https://engage.vic.gov.au/project/water-price-review-2028/page/greater-western-water-price-review-2028",
       "checked": "2026-11-18",
-      "verification": "The primary invitation and supporting official sources listed here were checked on 18 November 2026.",
+      "verification": "The primary invitation and supporting official sources listed here were checked on 18 November 2026. Scoped status review on 2 December 2026: The specific Greater Western Water deferral form in the public forms list reports open=false and retains its 23 November 2026 17:00 cutoff without a timezone. The overarching Water Price Review 2028 project still carries an Open for feedback label. Other participation terms retain their earlier review dates.",
       "sources": [
         {
           "url": "https://engage.vic.gov.au/project/water-price-review-2028/page/greater-western-water-price-review-2028",
@@ -75419,7 +75419,8 @@
       "connections": [],
       "priority": 0,
       "relatedLinks": [],
-      "statusNote": "This round concerns Greater Western Water’s deferral request. Other distributors’ price reviews have separate processes."
+      "statusNote": "The specific Greater Western Water deferral form in the public forms list reports open=false and retains its 23 November 2026 17:00 cutoff without a timezone. The overarching Water Price Review 2028 project still carries an Open for feedback label.",
+      "statusChecked": "2026-12-02"
     },
     {
       "id": "qld-cape-york-torres-strait-regional-plan-2026",
