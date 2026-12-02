@@ -79637,6 +79637,103 @@
         "disclosure"
       ],
       "uncertaintyReason": "No exact registration close date, hour or timezone is stated. Panel-specific personal-information conditions remain unverified. Eligibility is directly verified; registration is not an appointment."
+    },
+    {
+      "id": "act-youth-homelessness-strategy-2026",
+      "title": "Developing an ACT Youth Homelessness Strategy",
+      "jurisdiction": "act",
+      "level": "state-territory",
+      "kind": "government consultation",
+      "status": "open",
+      "purpose": "Help shape the strategy vision, objectives, actions and outcomes for preventing and responding to youth homelessness.",
+      "body": "ACT Government",
+      "place": "ACT",
+      "method": "Young people with lived experience can use the linked lived-experience survey. Service providers can use the support-worker survey or upload written or audio feedback through the submission page. The separate in-person page asks interested 15 to 24 year olds to email youth.homelessness.strategy@act.gov.au for group-discussion details; expressing interest does not establish an event place or scheduled date.",
+      "deadline": {
+        "date": null,
+        "time": null,
+        "timezone": null,
+        "precision": "unknown",
+        "note": "The timeline says consultation opens December 2026 and the engagement period closes March 2027. No exact closing day, hour or timezone is stated; March 31 is not inferred."
+      },
+      "eligibility": "The project seeks young people aged 15 to 24 with lived experience of homelessness and people working in organisations that support young people. Use the route matching your role. The in-person interest route specifically identifies ages 15 to 24.",
+      "disclosure": "The project says personal information is used for this engagement; organisation names may be reported, while individuals are deidentified unless prior approval is obtained. Uploading feedback consents to its use, in whole or part, in the consultation report and strategy. Tool-specific fields are not fully readable in the ordinary bodies.",
+      "sourceUrl": "https://yoursayconversations.act.gov.au/youth-homelessness-strategy",
+      "checked": "2026-12-02",
+      "sourceDateChecked": "2026-12-02",
+      "verification": "The current official invitation and its linked participation page or pages were read from ordinary native HTTPS 200 bodies on 2 December 2026. Visible invitation text, specific conditions and remaining form-access limits are distinguished. No response, account creation or contact was performed.",
+      "parliamentary": false,
+      "groups": [],
+      "participationLevel": "state",
+      "connections": [
+        {
+          "type": "twinkle",
+          "title": "Twinkle 05: Housing",
+          "url": "https://p4a.xyz/pages/twinkle-housing.html",
+          "reason": "The strategy directly concerns young people experiencing homelessness and the support needed to access stable housing."
+        }
+      ],
+      "priority": 1,
+      "sources": [
+        {
+          "url": "https://yoursayconversations.act.gov.au/youth-homelessness-strategy",
+          "title": "Official project invitation",
+          "access": "Ordinary native HTTPS 200 body directly read on 2 December 2026; no form submitted",
+          "supports": "Current invitation, participant cohorts, month-level timeline and project-specific publication conditions",
+          "checked": "2026-12-02"
+        },
+        {
+          "url": "https://yoursayconversations.act.gov.au/youth-homelessness-strategy/service-providers-submission-page",
+          "title": "Official participation page",
+          "access": "Ordinary native HTTPS 200 body directly read on 2 December 2026; no form submitted",
+          "supports": "Written/audio submission route for frontline service providers",
+          "checked": "2026-12-02"
+        },
+        {
+          "url": "https://yoursayconversations.act.gov.au/act-dfsv-strategy/survey-young-people-lived-experience-homelessness",
+          "title": "Official participation page",
+          "access": "Ordinary native HTTPS 200 body directly read on 2 December 2026; no form submitted",
+          "supports": "Project-linked lived-experience survey for ages 15 to 24; title corroborated despite different parent-path context",
+          "checked": "2026-12-02"
+        },
+        {
+          "url": "https://yoursayconversations.act.gov.au/youth-homelessness-strategy/youth-homelessness-in-person-feedback",
+          "title": "Official participation page",
+          "access": "Ordinary native HTTPS 200 body directly read on 2 December 2026; no form submitted",
+          "supports": "Email expression of interest for an in-person group, with no event date promised",
+          "checked": "2026-12-02"
+        },
+        {
+          "url": "https://yoursayconversations.act.gov.au/youth-homelessness-strategy/survey-people-who-support-young-people",
+          "title": "Official participation page",
+          "access": "Ordinary native HTTPS 200 body directly read on 2 December 2026; no form submitted",
+          "supports": "Separate survey for people supporting young people",
+          "checked": "2026-12-02"
+        }
+      ],
+      "relatedLinks": [
+        {
+          "url": "https://yoursayconversations.act.gov.au/youth-homelessness-strategy/service-providers-submission-page",
+          "title": "Official participation tool"
+        },
+        {
+          "url": "https://yoursayconversations.act.gov.au/act-dfsv-strategy/survey-young-people-lived-experience-homelessness",
+          "title": "Official participation tool"
+        },
+        {
+          "url": "https://yoursayconversations.act.gov.au/youth-homelessness-strategy/youth-homelessness-in-person-feedback",
+          "title": "Official participation tool"
+        },
+        {
+          "url": "https://yoursayconversations.act.gov.au/youth-homelessness-strategy/survey-people-who-support-young-people",
+          "title": "Official participation tool"
+        }
+      ],
+      "uncertaintyFields": [
+        "deadline",
+        "disclosure"
+      ],
+      "uncertaintyReason": "The exact closing day and tool-specific fields remain unverified. The lived-experience form is linked by this strategy but resides under an ACT domestic/family/sexual-violence parent path; use the named survey, not an inferred separate consultation. No group-discussion date or place is supplied."
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
