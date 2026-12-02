@@ -77869,6 +77869,44 @@
         "opens"
       ],
       "uncertaintyReason": "The opening date was not independently confirmed."
+    },
+    {
+      "id": "nsw-blacktown-pcli-environmental-review-2026",
+      "title": "Blacktown Pathways to Community Living environmental review",
+      "jurisdiction": "nsw",
+      "participationLevel": "state",
+      "kind": "government consultation",
+      "body": "Health Infrastructure NSW",
+      "place": "Blacktown, New South Wales",
+      "status": "open",
+      "purpose": "Comment on the environmental review and design for supported community residences and associated works at 44-48 Pank Parade, Blacktown.",
+      "method": "Use the Make a submission form on the official project page. The published form configuration does not require registration.",
+      "opens": "2026-11-12",
+      "deadline": {
+        "date": "2026-12-10",
+        "time": "23:59",
+        "timezone": null,
+        "precision": "date-time-zone-unconfirmed",
+        "note": "No timezone is printed by the reviewed invitation. No closing hour is assigned where the visible invitation gives a date only."
+      },
+      "eligibility": "Community members and stakeholders may provide feedback on the proposed residence.",
+      "disclosure": "Health Infrastructure may publish the submission, contributor name unless withholding is requested, and suburb. Email addresses are retained confidentially for notifications, clarification and subscribed updates.",
+      "sourceUrl": "https://www.nsw.gov.au/have-your-say/pathways-to-community-living-blacktown",
+      "checked": "2026-12-02",
+      "verification": "The specific official invitation and its current linked destination were read through ordinary Windows HTTPS with normal TLS/default headers on 2 December 2026. Only the described participation round is represented; no project approval, completed hearing, consent or broader catalogue coverage is inferred.",
+      "sources": [
+        {
+          "url": "https://www.nsw.gov.au/have-your-say/pathways-to-community-living-blacktown",
+          "title": "Official NSW Government invitation",
+          "access": "Ordinary native HTTPS 200, with final destination recorded in evidence",
+          "supports": "Purpose, responsible body, participation route, literal deadline and source-specific caveats"
+        }
+      ],
+      "parliamentary": false,
+      "groups": [],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": []
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
