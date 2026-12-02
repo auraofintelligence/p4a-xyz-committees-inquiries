@@ -77949,6 +77949,48 @@
         "disclosure"
       ],
       "uncertaintyReason": "The project-specific response publication conditions were not independently confirmed."
+    },
+    {
+      "id": "nsw-north-arm-road-rezoning-2026",
+      "title": "North Arm Road rezoning proposal",
+      "jurisdiction": "nsw",
+      "participationLevel": "state",
+      "kind": "government consultation",
+      "body": "NSW Reconstruction Authority",
+      "place": "North Arm near Murwillumbah, New South Wales",
+      "status": "open",
+      "purpose": "Comment on a rezoning proposal for 143 North Arm Road that could enable up to 230 residential lots and associated land uses.",
+      "method": "Use Submit your response online on the official project page. Submissions inform an independent planning assessment and the Reconstruction Authority's rezoning decision.",
+      "opens": null,
+      "deadline": {
+        "date": "2026-12-10",
+        "time": "23:55",
+        "timezone": null,
+        "precision": "date-time-zone-unconfirmed",
+        "note": "No timezone is printed by the reviewed invitation. No closing hour is assigned where the visible invitation gives a date only."
+      },
+      "eligibility": "Community members are invited to make submissions on the rezoning proposal.",
+      "disclosure": "The collection notice says personal information and submissions may be published in reports or other documents and used to assess the proposal. Avoid including personal information that should not be disclosed.",
+      "sourceUrl": "https://www.nsw.gov.au/have-your-say/north-arm-road-rezoning-proposal",
+      "checked": "2026-12-02",
+      "verification": "The specific official invitation and its current linked destination were read through ordinary Windows HTTPS with normal TLS/default headers on 2 December 2026. Only the described participation round is represented; no project approval, completed hearing, consent or broader catalogue coverage is inferred.",
+      "sources": [
+        {
+          "url": "https://www.nsw.gov.au/have-your-say/north-arm-road-rezoning-proposal",
+          "title": "Official NSW Government invitation",
+          "access": "Ordinary native HTTPS 200, with final destination recorded in evidence",
+          "supports": "Purpose, responsible body, participation route, literal deadline and source-specific caveats"
+        }
+      ],
+      "parliamentary": false,
+      "groups": [],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": [],
+      "uncertaintyFields": [
+        "opens"
+      ],
+      "uncertaintyReason": "The opening date was not independently confirmed. The literal closing time is 11:55 pm, not 11:59 pm."
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
