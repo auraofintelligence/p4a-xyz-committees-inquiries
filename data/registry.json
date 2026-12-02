@@ -151,7 +151,7 @@
       "body": "Redland City Council",
       "place": "Redland City, including Minjerribah",
       "kind": "Council consultation",
-      "status": "open",
+      "status": "closed",
       "purpose": "Tell Council which local services should receive priority in budget planning.",
       "method": "Complete the budget survey or Allocate $100 activity on Your Say. Council also lists pop-ups where residents can speak with staff and complete the survey.",
       "opens": "2026-10-27",
@@ -189,12 +189,19 @@
           "title": "Official Allocate $100 activity",
           "access": "directly read in a browser",
           "supports": "Open participation tool and extended cutoff of 11:59 pm on 29 November 2026"
+        },
+        {
+          "url": "https://yoursay.redland.qld.gov.au/your-say-budget",
+          "title": "Council invitation: verified contribution-round closure",
+          "access": "Direct native HTTP 200 on 2 December 2026",
+          "supports": "The specific Council project shows Survey closed, Closed - Allocate $100 and an active review stage after the 27 October to 29 November round.",
+          "checked": "2026-12-02"
         }
       ],
       "islandRelevance": "An available citywide route for island residents to raise service and access priorities; it is not an island-specific hearing.",
-      "checked": "2026-11-13",
+      "checked": "2026-12-02",
       "jurisdiction": "qld",
-      "verification": "Council's project page and both live participation tools reviewed on 13 November 2026. The project page identifies the extension and both tools show the new cutoff.",
+      "verification": "Closure-only review on 2 December 2026: The specific Council project shows Survey closed, Closed - Allocate $100 and an active review stage after the 27 October to 29 November round. Earlier invitation dates, methods, eligibility and publication caveats are retained as the history of this round.",
       "parliamentary": false,
       "groups": [
         "homelands"
@@ -218,7 +225,8 @@
           "url": "https://yoursay.redland.qld.gov.au/your-say-budget/allocate-100-dollars",
           "title": "Official Allocate $100 activity"
         }
-      ]
+      ],
+      "statusNote": "Both recorded budget activities are closed. Council is reviewing feedback and plans a summary in early 2027; no adopted 2027-2028 budget is implied."
     },
     {
       "id": "redland-animal-local-laws-2026",
