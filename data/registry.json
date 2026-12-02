@@ -78198,6 +78198,45 @@
         "disclosure"
       ],
       "uncertaintyReason": "The specific response tool was read, but its project-specific publication conditions were not independently confirmed."
+    },
+    {
+      "id": "qld-esmeralda-graphite-draft-eis-2026",
+      "title": "Esmeralda Graphite project draft environmental impact statement",
+      "jurisdiction": "qld",
+      "participationLevel": "state",
+      "kind": "government consultation",
+      "body": "Queensland Coordinator-General",
+      "place": "Queensland",
+      "status": "open",
+      "purpose": "Comment on the proposed graphite project, its environmental effects and the proposed ways of managing them, before the Coordinator-General evaluates the draft EIS.",
+      "method": "Read the draft EIS and use the linked Have your say form, email EsmeraldaGraphiteProject@coordinatorgeneral.qld.gov.au or follow the postal instructions. Duplicate responses through multiple methods count once.",
+      "deadline": {
+        "date": "2026-12-14",
+        "time": null,
+        "timezone": null,
+        "precision": "date",
+        "note": "The invitation prints this closing date without a timezone."
+      },
+      "eligibility": "Public submissions must identify each submitter and address, state grounds and supporting facts, and be signed unless lodged online or by email. They must arrive within the submission period.",
+      "disclosure": "Submissions and personal information may be shared with the proponent and government agencies. The notice permits approved AI processing. Public release of individual submissions was not established.",
+      "sourceUrl": "https://haveyoursay.coordinatorgeneral.qld.gov.au/cp/esmeralda-project-deis/",
+      "checked": "2026-12-02",
+      "verification": "The specific official invitation and listed supporting sources were read on 2 December 2026. Unverified tool or disclosure details are identified separately.",
+      "sources": [
+        {
+          "url": "https://haveyoursay.coordinatorgeneral.qld.gov.au/cp/esmeralda-project-deis/",
+          "title": "Official invitation or participation route",
+          "access": "Direct native HTTP 200 on 2 December 2026",
+          "supports": "Scope, contribution method, published dates and source-specific limits",
+          "checked": "2026-12-02"
+        }
+      ],
+      "parliamentary": false,
+      "groups": [],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": [],
+      "opens": "2026-11-05"
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
