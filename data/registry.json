@@ -77991,6 +77991,49 @@
         "opens"
       ],
       "uncertaintyReason": "The opening date was not independently confirmed. The literal closing time is 11:55 pm, not 11:59 pm."
+    },
+    {
+      "id": "nsw-harris-gates-grade-separation-ref-2026",
+      "title": "Harris Gates grade separation environmental review and concept design",
+      "jurisdiction": "nsw",
+      "participationLevel": "state",
+      "kind": "government consultation",
+      "body": "Transport for NSW",
+      "place": "Harris Gates near Illabo, New South Wales",
+      "status": "open",
+      "purpose": "Comment on the proposed road-over-rail bridge, concept design and Review of Environmental Factors for the Harris Gates level crossing.",
+      "method": "Use the formal online submission form, or the email/post routes on the official project page. Include an email or postal address to receive a formal response in the Submissions Report. A separate interactive map accepts location-based feedback.",
+      "opens": null,
+      "deadline": {
+        "date": "2026-12-11",
+        "time": null,
+        "timezone": null,
+        "precision": "date",
+        "note": "No timezone is printed by the reviewed invitation. No closing hour is assigned where the visible invitation gives a date only."
+      },
+      "eligibility": "Community members and stakeholders may contribute. Contact details are needed for input to be formally responded to in the Submissions Report.",
+      "disclosure": "Submissions may be public. Clearly request withholding of names or any part that should not be published; automatic email disclaimers are insufficient. Anonymous summaries may be used, legal disclosure may apply, and submissions must be provided to Parliament's Legislation Review Committee. Map-specific publication conditions were not separately confirmed.",
+      "sourceUrl": "https://www.nsw.gov.au/have-your-say/harris-gates-grade-separation",
+      "checked": "2026-12-02",
+      "verification": "The specific official invitation and its current linked destination were read through ordinary Windows HTTPS with normal TLS/default headers on 2 December 2026. Only the described participation round is represented; no project approval, completed hearing, consent or broader catalogue coverage is inferred.",
+      "sources": [
+        {
+          "url": "https://www.nsw.gov.au/have-your-say/harris-gates-grade-separation",
+          "title": "Official NSW Government invitation",
+          "access": "Ordinary native HTTPS 200, with final destination recorded in evidence",
+          "supports": "Purpose, responsible body, participation route, literal deadline and source-specific caveats"
+        }
+      ],
+      "parliamentary": false,
+      "groups": [],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": [],
+      "uncertaintyFields": [
+        "opens",
+        "disclosure"
+      ],
+      "uncertaintyReason": "The opening date and map-specific disclosure conditions were not confirmed. The main invitation gives 11 December without a closing hour or timezone."
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
