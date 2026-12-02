@@ -78279,6 +78279,59 @@
         "disclosure"
       ],
       "uncertaintyReason": "The invitation gives a closing date without a closing hour or timezone. Its advertised November webinar and community meetings are past events; no new meeting is inferred."
+    },
+    {
+      "id": "qld-georgina-diamantina-draft-water-plan-2026",
+      "title": "Draft Georgina and Diamantina water plan",
+      "jurisdiction": "qld",
+      "participationLevel": "state",
+      "kind": "government consultation",
+      "body": "Queensland Department of Local Government, Water and Volunteers",
+      "place": "Queensland",
+      "status": "open",
+      "purpose": "Comment on the proposed replacement water plan, water management protocol and water entitlement notice. Infrastructure approval issues are outside this review.",
+      "method": "Use the online submission form, email feedback or the completed PDF to NorthWPS@dlgwv.qld.gov.au, or follow the postal or telephone options on the invitation.",
+      "deadline": {
+        "date": "2026-12-16",
+        "time": "17:00",
+        "timezone": null,
+        "precision": "date-time-zone-unconfirmed",
+        "note": "The invitation prints this closing date and hour without a timezone."
+      },
+      "eligibility": "Anyone interested in water management in the plan area may respond. Contact details may be supplied for follow-up.",
+      "disclosure": "The linked online form requires JavaScript and its collection notice was not readable. Individual publication and confidentiality conditions remain unverified; no anonymity or confidentiality guarantee is made.",
+      "sourceUrl": "https://www.business.qld.gov.au/industries/mining-energy-water/water/catchments-planning/water-plan-areas/georgina-diamantina/review",
+      "checked": "2026-12-02",
+      "verification": "The specific official invitation and listed supporting sources were read on 2 December 2026. Unverified tool or disclosure details are identified separately.",
+      "sources": [
+        {
+          "url": "https://www.business.qld.gov.au/industries/mining-energy-water/water/catchments-planning/water-plan-areas/georgina-diamantina/review",
+          "title": "Official invitation or participation route",
+          "access": "Direct native HTTP 200 on 2 December 2026",
+          "supports": "Scope, contribution method, published dates and source-specific limits",
+          "checked": "2026-12-02"
+        },
+        {
+          "url": "https://www.business.qld.gov.au/industries/mining-energy-water/water/catchments-planning/water-plan-areas/georgina-diamantina/review/have-your-say",
+          "title": "Official invitation or participation route",
+          "access": "Direct native HTTP 200 on 2 December 2026",
+          "supports": "Scope, contribution method, published dates and source-specific limits",
+          "checked": "2026-12-02"
+        },
+        {
+          "url": "https://www.business.qld.gov.au/industries/mining-energy-water/water/catchments-planning/water-plan-areas/georgina-diamantina/review/have-your-say/submission-form",
+          "title": "Official invitation or participation route",
+          "access": "Direct native HTTP 200 on 2 December 2026",
+          "supports": "Scope, contribution method, published dates and source-specific limits",
+          "checked": "2026-12-02"
+        }
+      ],
+      "parliamentary": false,
+      "groups": [],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": [],
+      "submissionUrl": "https://www.business.qld.gov.au/industries/mining-energy-water/water/catchments-planning/water-plan-areas/georgina-diamantina/review/have-your-say/submission-form"
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
