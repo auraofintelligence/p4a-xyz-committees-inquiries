@@ -79517,6 +79517,69 @@
         "disclosure"
       ],
       "uncertaintyReason": "The current project invitation is verified. Exact cutoff and full survey/allocation controls remain unverified. A concluded embedded poll and earlier panel-only research are not treated as open calls."
+    },
+    {
+      "id": "act-budget-consultation-2027-28",
+      "title": "ACT 2027-28 Budget submissions",
+      "jurisdiction": "act",
+      "level": "state-territory",
+      "kind": "government consultation",
+      "status": "open",
+      "purpose": "Provide ideas about how the ACT Government can support the wellbeing of the Canberra community and set priorities across its core service and infrastructure responsibilities.",
+      "body": "ACT Government",
+      "place": "ACT",
+      "method": "Use the linked online budget submission form. If the form is difficult to use, email the submission to budgetconsultation@act.gov.au and state whether it may be made public or should be treated confidentially. Early engagement is encouraged; the page gives no fixed deadline.",
+      "deadline": {
+        "date": null,
+        "time": null,
+        "timezone": null,
+        "precision": "unknown",
+        "note": "The official invitation expressly provides no fixed deadline, while encouraging early engagement and formal submissions from late 2026. No date, hour or timezone is invented."
+      },
+      "eligibility": "Community input on ACT Government responsibilities is invited. This process is not a route to request short-term funding assistance or investment in a for-profit business. The earlier Community Priorities Survey was limited to YourSay Panel members and closed on 11 October; this record covers the separate formal submission route.",
+      "disclosure": "The project says input is published only with permission; confidential input is reviewed but not published on the budget website. The directorate can withhold unsuitable or unlawful material and does not generally provide individual replies. Online form-specific fields and consent controls were not fully readable in the ordinary body.",
+      "sourceUrl": "https://yoursayconversations.act.gov.au/act-2027-28-budget-consultation-process",
+      "checked": "2026-12-02",
+      "sourceDateChecked": "2026-12-02",
+      "verification": "The current official invitation and its linked participation page or pages were read from ordinary native HTTPS 200 bodies on 2 December 2026. Visible invitation text, specific conditions and remaining form-access limits are distinguished. No response, account creation or contact was performed.",
+      "parliamentary": false,
+      "groups": [],
+      "participationLevel": "state",
+      "connections": [
+        {
+          "type": "system",
+          "title": "Civic ledger",
+          "url": "https://p4a.xyz/pages/civic-ledger.html",
+          "reason": "This invitation accepts ACT services and infrastructure spending priorities. The linked Civic ledger explores making major public spending commitments visible beside competing care needs before decisions are signed."
+        }
+      ],
+      "priority": 2,
+      "sources": [
+        {
+          "url": "https://yoursayconversations.act.gov.au/act-2027-28-budget-consultation-process",
+          "title": "Official project invitation",
+          "access": "Ordinary native HTTPS 200 body directly read on 2 December 2026; no form submitted",
+          "supports": "Current open formal-submission invitation, no fixed deadline, exclusions, email alternative and publication choices",
+          "checked": "2026-12-02"
+        },
+        {
+          "url": "https://yoursayconversations.act.gov.au/act-2027-28-budget-consultation-process/2027-28-budget-submission-form",
+          "title": "Official participation page",
+          "access": "Ordinary native HTTPS 200 body directly read on 2 December 2026; no form submitted",
+          "supports": "Officially linked submission page; form controls are not fully readable in the ordinary body",
+          "checked": "2026-12-02"
+        }
+      ],
+      "relatedLinks": [
+        {
+          "url": "https://yoursayconversations.act.gov.au/act-2027-28-budget-consultation-process/2027-28-budget-submission-form",
+          "title": "Official participation tool"
+        }
+      ],
+      "uncertaintyFields": [
+        "disclosure"
+      ],
+      "uncertaintyReason": "The current written invitation is verified; full online form controls and collection fields remain unreadable. The earlier closed panel survey and invited peak-body roundtables are separate methods."
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
