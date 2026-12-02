@@ -6476,7 +6476,7 @@
       "purpose": "Bring diverse community views into project workshops and focus sessions.",
       "method": "Use the linked expression of interest form. Council selects a mix of people for each session, and invitees can accept or decline.",
       "eligibility": "Open to people over 15 who live or work in the city. Guardian consent is required for people under 18. Membership does not guarantee a place at every session.",
-      "disclosure": "The source says session results will be deidentified, analysed and shared publicly and with relevant Council staff. The EOI collects membership and demographic information.",
+      "disclosure": "The source says session results will be deidentified, analysed and shared publicly and with relevant Council staff. The EOI collects membership and demographic information. The specific EOI collection-use clause checked on 2 December 2026 says Council collects personal information for In Focus, may use provided contact details to contact you about this project, and will also use personal information to update Council customer information records and contact you about other Council functions.",
       "deadline": {
         "date": null,
         "time": null,
@@ -6485,14 +6485,35 @@
         "label": "Expressions of interest accepted at any time",
         "note": "Sessions are arranged as needed; no enrolment cutoff is stated."
       },
-      "sourceUrl": "https://yoursay.moretonbay.qld.gov.au/moreton-says-in-focus",
-      "verification": "Fresh official detail and current portal reviewed on 7 November 2026. No contribution, registration or contact was made.",
+      "sourceUrl": "https://yoursay.moretonbay.qld.gov.au/moreton-says-in-focus-1",
+      "verification": "Fresh official detail and current portal reviewed on 7 November 2026. No contribution, registration or contact was made. Official-link follow-up on 2 December 2026: the earlier primary URL returned native HTTP 404. The current Council hub directly links the replacement panel page, which returned native HTTPS 200, expressly recruits for the same continuing In Focus panel and allows expressions of interest at any time. Its linked expression-of-interest page also returned native 200 with a collection notice. The latest Moreton Says survey closure is a separate method and does not close this panel. The underlying 7 November review date, eligibility and selection limits are retained. The specific EOI collection-use clause was checked on 2 December and appended to disclosure; this is not a full privacy refresh. Full interactive response controls were not exercised.",
       "sources": [
         {
           "url": "https://yoursay.moretonbay.qld.gov.au/moreton-says-in-focus",
           "title": "Official participation invitation",
           "supports": "Purpose, contribution methods, eligibility, timing and stated collection conditions.",
           "access": "Fresh official page read"
+        },
+        {
+          "url": "https://yoursay.moretonbay.qld.gov.au/moreton-says-in-focus",
+          "title": "Historical panel URL: access follow-up",
+          "access": "Ordinary native HTTP 404 on 2 December 2026",
+          "supports": "The earlier 7 November source URL no longer resolves; retained as historical provenance",
+          "checked": "2026-12-02"
+        },
+        {
+          "url": "https://yoursay.moretonbay.qld.gov.au/moreton-says-in-focus-1",
+          "title": "Council-linked replacement panel invitation",
+          "access": "Ordinary native HTTPS 200 directly read on 2 December 2026; no expression of interest submitted",
+          "supports": "Same continuing panel, expressions of interest at any time, and official link to its response page",
+          "checked": "2026-12-02"
+        },
+        {
+          "url": "https://yoursay.moretonbay.qld.gov.au/moreton-says/moreton-says-focus-expression-interest-form",
+          "title": "Official continuing panel expression-of-interest page",
+          "access": "Ordinary native HTTPS 200 directly read on 2 December 2026; no expression of interest submitted",
+          "supports": "Specific public collection-use clause: In Focus purpose, possible project contact, customer information record updates and contact about other Council functions. Complete interactive response controls were not exercised.",
+          "checked": "2026-12-02"
         }
       ],
       "connections": [],
@@ -6502,7 +6523,14 @@
         "community"
       ],
       "groups": [],
-      "place": "City of Moreton Bay"
+      "place": "City of Moreton Bay",
+      "relatedLinks": [
+        {
+          "url": "https://yoursay.moretonbay.qld.gov.au/moreton-says/moreton-says-focus-expression-interest-form",
+          "title": "Official continuing In Focus panel expression of interest"
+        }
+      ],
+      "disclosureChecked": "2026-12-02"
     },
     {
       "id": "moreton-new-planning-scheme-statutory-2028",
