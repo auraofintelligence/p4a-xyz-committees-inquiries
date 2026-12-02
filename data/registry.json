@@ -5884,7 +5884,7 @@
       "councilId": "qld-council-1000",
       "kind": "council consultation",
       "body": "Brisbane City Council",
-      "status": "open",
+      "status": "closed",
       "purpose": "Suggest the activities, places and support that Brisbane young people need.",
       "method": "Complete the survey to suggest activities and locations for the program. An optional prize draw has separate terms.",
       "deadline": {
@@ -5898,7 +5898,7 @@
       "disclosure": "The portal privacy policy says screen names and public comments can be visible. Survey answers are not immediately public, but results and de-identified extracts may appear in reports. Full project-specific survey conditions remain unreviewed.",
       "sourceUrl": "https://yoursay.brisbane.qld.gov.au/young-bne-2027",
       "checked": "2026-11-07",
-      "verification": "The official current-engagement index and project invitation were directly read on 7 November 2026. Individual response forms were not completed.",
+      "verification": "Earlier invitation observation dated 7 November 2026: The official current-engagement index and project invitation were directly read on 7 November 2026. Individual response forms were not completed. Closure-only follow-up on 2 December 2026: the exact official project and linked survey-tab bodies both returned native HTTPS 200 and expressly say this community engagement has closed. They retain 22 November 2026 as the round closing date; no extension is advertised in these inspected bodies. The earlier 23:59 hour and null timezone are preserved as the 7 November observation, since the current closure text gives the date only. Earlier methods, eligibility and privacy caveats are retained as the history of this contribution round.",
       "connections": [],
       "priority": 0,
       "groups": [],
@@ -5921,11 +5921,27 @@
           "title": "Your City Your Say privacy policy",
           "supports": "Distinguishes public posts, survey responses and subsequent reporting.",
           "access": "Direct official policy reviewed"
+        },
+        {
+          "url": "https://yoursay.brisbane.qld.gov.au/young-bne-2027",
+          "title": "Official project closure notice",
+          "access": "Ordinary native HTTPS 200 directly read on 2 December 2026; no response or form submitted",
+          "supports": "Explicit closure of this feedback round and retained 22 November 2026 closing date; no extension advertised in the inspected body",
+          "checked": "2026-12-02"
+        },
+        {
+          "url": "https://yoursay.brisbane.qld.gov.au/young-bne-2027?tool=survey_tool&tool_id=survey",
+          "title": "Official linked survey tab: closure recheck",
+          "access": "Ordinary native HTTPS 200 directly read on 2 December 2026; no response or form submitted",
+          "supports": "Explicit closure of this feedback round and retained 22 November 2026 closing date; no extension advertised in the inspected body",
+          "checked": "2026-12-02"
         }
       ],
       "topics": [
         "community"
-      ]
+      ],
+      "statusChecked": "2026-12-02",
+      "statusNote": "The recorded feedback round is expressly closed. This does not establish completion, adoption or delivery of the wider project or program."
     },
     {
       "id": "brisbane-dawn-economy-2026",
