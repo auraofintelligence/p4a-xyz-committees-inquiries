@@ -2604,19 +2604,20 @@
       "body": "Standing Committee on Social Policy",
       "method": "Email (preferred) to LACommitteeSP@parliament.act.gov.au or post to the named committee, ACT Legislative Assembly, GPO Box 1020, Canberra ACT 2601.",
       "deadline": {
-        "date": "2026-12-02",
+        "date": "2027-01-08",
         "time": "17:00",
         "timezone": null,
-        "timezoneNote": "The page publishes 5pm but does not explicitly name a timezone. Canberra local time (Australia/Sydney, AEDT on this date) is an inference; confirm with the committee.",
-        "precision": "date-time-zone-unconfirmed"
+        "timezoneNote": "No timezone is explicitly printed; none is inferred.",
+        "precision": "date-time-zone-unconfirmed",
+        "note": "The current official invitation extends the earlier 2 December 2026 deadline to 5 pm on 8 January 2027 and welcomes requests for extension. No timezone is printed."
       },
       "eligibility": "Relevant evidence prepared for this committee and not published elsewhere. Include name and contact details. The page does not state a residence restriction.",
       "publicity": "Submissions may be published online; personal contact details are removed. Publication of names is not promised confidential.",
       "sourceUrl": "https://www.parliament.act.gov.au/parliamentary-business/in-committees/committees-11th-assembly/social-policy/Inquiry-into-the-Suicide-Prevention-Bill-2026",
       "sourceDateChecked": "2026-11-06",
-      "verification": "direct official page; Direct page states submissions open and separately specifies submissions close 5pm on the recorded date.",
+      "verification": "Scoped deadline-extension review on 2 December 2026: the fresh native 200 inquiry body states submissions remain open and close at 5 pm on 8 January 2027. The earlier 2 December cutoff is superseded. The invitation still welcomes extension requests; earlier unchanged eligibility, methods and publication conditions retain their original evidence.",
       "evidenceNote": "Direct page states submissions open and separately specifies submissions close 5pm on the recorded date.",
-      "checked": "2026-11-07",
+      "checked": "2026-12-02",
       "disclosure": "Submissions may be published online; personal contact details are removed. Publication of names is not promised confidential.",
       "parliamentary": true,
       "groups": [],
@@ -2637,6 +2638,13 @@
           "title": "Official inquiry or participation invitation",
           "access": "Primary source reviewed; any unresolved field is noted above",
           "supports": "Purpose, responsible body, participation route and source-specific conditions"
+        },
+        {
+          "url": "https://www.parliament.act.gov.au/parliamentary-business/in-committees/committees-11th-assembly/social-policy/Inquiry-into-the-Suicide-Prevention-Bill-2026",
+          "title": "Official invitation: verified extended deadline",
+          "access": "Ordinary native HTTPS 200 body directly read on 2 December 2026",
+          "supports": "Open submissions and extended 8 January 2027 5 pm cutoff without a timezone",
+          "checked": "2026-12-02"
         }
       ],
       "relatedLinks": [
@@ -2647,7 +2655,8 @@
           "after": " retrieves and cites legal text you have indexed. Check the current official legislation and the date that applies to your question."
         }
       ],
-      "committeeId": "act-committee-social-policy"
+      "committeeId": "act-committee-social-policy",
+      "statusChecked": "2026-12-02"
     },
     {
       "id": "act-operation-kingfisher",
