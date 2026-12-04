@@ -81310,6 +81310,55 @@
       "connections": [],
       "priority": 0,
       "relatedLinks": []
+    },
+    {
+      "id": "nsw-great-western-highway-closure-feedback-2026",
+      "title": "Great Western Highway Victoria Pass closure impacts",
+      "jurisdiction": "nsw",
+      "participationLevel": "state",
+      "kind": "government consultation",
+      "body": "NSW Reconstruction Authority and Transport for NSW",
+      "place": "Victoria Pass and affected communities, New South Wales",
+      "status": "ongoing",
+      "purpose": "Share how the Victoria Pass closure affects business, education, health, social connection, recreation, transport and freight.",
+      "method": "Use the short survey or the separate written/upload submission facility on the official project. Indicate whether you are willing to be contacted for clarification.",
+      "opens": null,
+      "deadline": {
+        "date": null,
+        "time": null,
+        "timezone": null,
+        "precision": "unknown",
+        "note": "The specific invitation accepts feedback at any time while Victoria Pass is closed. The catalogue lists 31 December, but a fixed project cutoff was not confirmed; no exact deadline is assigned."
+      },
+      "eligibility": "Residents, businesses, travellers and affected community members are invited.",
+      "disclosure": "The project collection notice says DCS and the responsible agency use supplied details and feedback for the consultation, may share them with DCS Data Analytics Centre and Customer Insights for cross-consultation analysis, and store that analysis securely in Australia. Participation is voluntary; access and correction rights are described. The notice includes the Reconstruction Authority, Transport and the Great Western Highway Community Coordination Taskforce as recipients using information to understand closure impacts.",
+      "sourceUrl": "https://www.nsw.gov.au/have-your-say/great-western-highway",
+      "checked": "2026-12-04",
+      "verification": "The named official invitation was read through ordinary native HTTPS on 4 December 2026 after enumeration of the public NSW finder. Only this contribution round is represented; no approval, final listing, operational road change, attendance or completed event is inferred. Literal dates, times and source conflicts are preserved.",
+      "sources": [
+        {
+          "url": "https://www.nsw.gov.au/have-your-say/great-western-highway",
+          "title": "Specific official NSW Government invitation",
+          "access": "Ordinary native HTTPS 200 on 4 December 2026",
+          "supports": "Named invitation, scope, method, eligibility and literal deadline or stated uncertainty"
+        },
+        {
+          "url": "https://www.haveyoursay.nsw.gov.au/gwhvictoriapass/survey",
+          "title": "Linked official response or department page",
+          "access": "Ordinary native HTTPS 200",
+          "supports": "Readable route and conditions only; access failure does not establish content"
+        }
+      ],
+      "parliamentary": false,
+      "groups": [],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": [],
+      "uncertaintyFields": [
+        "opens",
+        "deadline.date"
+      ],
+      "uncertaintyReason": "Unconfirmed fields are identified in the method, deadline and disclosure notes. Unprinted times/timezones and unread response-tool conditions are not inferred."
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
