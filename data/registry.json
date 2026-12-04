@@ -80356,6 +80356,63 @@
       "relatedLinks": [],
       "uncertaintyReason": "Only indexed official invitation text is available. Current acceptance, deadline and response-specific privacy conditions could not be directly verified.",
       "committeeId": "wa-committee-lcnt0000304a"
+    },
+    {
+      "id": "nsw-dapto-south-facing-ramps-ref-2026",
+      "title": "Dapto south-facing ramps: environmental review and concept design",
+      "jurisdiction": "nsw",
+      "participationLevel": "state",
+      "kind": "government consultation",
+      "body": "Transport for NSW",
+      "place": "Dapto, New South Wales",
+      "status": "open",
+      "purpose": "Comment on the Review of Environmental Factors and concept design for new south-facing M1 Princes Motorway ramps at Dapto.",
+      "method": "Complete the linked submission form, with optional document upload. The project also advertises a community session at Dapto Ribbonwood Centre on Saturday 5 December from 10 am to 1 pm. Earlier 2 and 3 December sessions are historical.",
+      "opens": "2026-11-30",
+      "deadline": {
+        "date": "2026-12-13",
+        "time": null,
+        "timezone": null,
+        "precision": "end-of-day",
+        "note": "The specific response form says midnight on Sunday 13 December. This is the end of the published closing day; no timezone is printed."
+      },
+      "eligibility": "Residents, businesses, commuters, community groups, freight interests and other interested people may respond.",
+      "disclosure": "The form requires acknowledgement that supplied personal information will be kept on Transport for NSW and contractor stakeholder databases under its privacy guidelines. Subscription to updates is a separate option. Complete publication/confidentiality handling was not independently confirmed.",
+      "sourceUrl": "https://www.nsw.gov.au/have-your-say/south-facing-ramps-at-dapto-ref",
+      "checked": "2026-12-04",
+      "verification": "The specific official invitation and linked public response page were read through ordinary native HTTPS on 4 December 2026. No response, registration, consent or contact occurred. The response form explicitly supplies the midnight deadline. The invitation supplies the 5 December session without a timezone.",
+      "sources": [
+        {
+          "url": "https://www.nsw.gov.au/have-your-say/south-facing-ramps-at-dapto-ref",
+          "title": "Official Dapto invitation",
+          "access": "Ordinary native HTTPS 200 on 4 December 2026",
+          "supports": "Purpose, public methods, dates and 5 December session"
+        },
+        {
+          "url": "https://caportal.com.au/tfnsw/dapto-ramps/make-a-submission",
+          "title": "Official linked submission form",
+          "access": "Ordinary native HTTPS 200 on 4 December 2026",
+          "supports": "Midnight 13 December deadline, upload option and stakeholder-database acknowledgement"
+        }
+      ],
+      "parliamentary": false,
+      "groups": [],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": [],
+      "event": {
+        "date": "2026-12-05",
+        "startTime": "10:00",
+        "endTime": "13:00",
+        "timezone": null,
+        "venue": "Dapto Ribbonwood Centre",
+        "note": "The invitation advertises this session. No registration, attendance or completed event is asserted."
+      },
+      "uncertaintyFields": [
+        "event.timezone",
+        "disclosure"
+      ],
+      "uncertaintyReason": "Only the specifically described invitation and readable conditions were checked. Unpublished timezone and unread form-specific conditions are not inferred."
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
