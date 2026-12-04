@@ -81272,6 +81272,44 @@
         "deadline.time"
       ],
       "uncertaintyReason": "Unconfirmed fields are identified in the method, deadline and disclosure notes. Unprinted times/timezones and unread response-tool conditions are not inferred."
+    },
+    {
+      "id": "nsw-ev-revenue-arrangements-regulation-2026",
+      "title": "Electric Vehicles Revenue Arrangements Regulation consultation",
+      "jurisdiction": "nsw",
+      "participationLevel": "state",
+      "kind": "government consultation",
+      "body": "NSW Treasury",
+      "place": "New South Wales",
+      "status": "open",
+      "purpose": "Comment on the draft regulation deferring practical operation of the electric-vehicle road-user charge for twelve months and the options in its Regulatory Impact Statement.",
+      "method": "Email written comments to staterevenuepolicy@treasury.nsw.gov.au. Identify the relevant regulation section when commenting on a specific matter.",
+      "opens": "2026-12-04",
+      "deadline": {
+        "date": "2026-12-25",
+        "time": "17:00",
+        "timezone": null,
+        "precision": "date-time-zone-unconfirmed",
+        "note": "The specific invitation prints a closing time without a timezone."
+      },
+      "eligibility": "Interested stakeholder groups, organisations and members of the community may comment on individual matters or the regulation as a whole.",
+      "disclosure": "The invitation says submissions will be published and may include personal information supplied in them. Clearly identify any part that should be treated as confidential.",
+      "sourceUrl": "https://www.nsw.gov.au/have-your-say/ev-revenue-arrangements-regulation",
+      "checked": "2026-12-04",
+      "verification": "The named official invitation was read through ordinary native HTTPS on 4 December 2026 after enumeration of the public NSW finder. Only this contribution round is represented; no approval, final listing, operational road change, attendance or completed event is inferred. Literal dates, times and source conflicts are preserved.",
+      "sources": [
+        {
+          "url": "https://www.nsw.gov.au/have-your-say/ev-revenue-arrangements-regulation",
+          "title": "Specific official NSW Government invitation",
+          "access": "Ordinary native HTTPS 200 on 4 December 2026",
+          "supports": "Named invitation, scope, method, eligibility and literal deadline or stated uncertainty"
+        }
+      ],
+      "parliamentary": false,
+      "groups": [],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": []
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
