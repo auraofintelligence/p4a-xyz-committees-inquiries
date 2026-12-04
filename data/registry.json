@@ -77421,9 +77421,9 @@
       "kind": "government consultation",
       "body": "Australian Treasury / Data Standards Body",
       "place": "Australia",
-      "status": "open",
+      "status": "closed",
       "purpose": "Comment on draft CDR standards aligning security with the FAPI 2.0 profile.",
-      "method": "Use the website submission route. Treasury recommends DOCX or RTF and accepts PDF; privacy-collection consent is required.",
+      "method": "The extended submission round is closed according to the current Treasury catalogue. The earlier website submission method is retained in the source history; check the official invitation for any future round.",
       "opens": null,
       "deadline": {
         "date": "2026-12-03",
@@ -77436,7 +77436,7 @@
       "disclosure": "Treasury guidelines allow publication of names and submissions; confidentiality needs reasons and separated contact details. Ministerial and FOI disclosure can apply. The response form collection statement was not read.",
       "sourceUrl": "https://consult.treasury.gov.au/c2026-815797",
       "checked": "2026-12-02",
-      "verification": "The matching retrieved invitation explicitly extends the original 26 November deadline to 3 December. The current native index agrees on 3 December. Opening dates differ: 29 October on the native index and 28 October on the retrieved invitation. Native consultation details return only the JavaScript shell. Matching retrieved material is distinguished from that native response.",
+      "verification": "The matching retrieved invitation explicitly extends the original 26 November deadline to 3 December. The current native index agrees on 3 December. Opening dates differ: 29 October on the native index and 28 October on the retrieved invitation. Native consultation details return only the JavaScript shell. Matching retrieved material is distinguished from that native response. Scoped 4 December closure check: the native Treasury catalogue explicitly labels this exact title Closed with 3 December as its extended cutoff. Native invitation HTML remains a JavaScript shell. The matching official retrieved invitation, crawled today, confirms the extension from 26 November to 3 December but retains a pending timeline and Make a submission link. That retrieved state does not override the current native catalogue closure; no later extension was found in the checked sources.",
       "sources": [
         {
           "url": "https://consult.treasury.gov.au/c2026-815797",
@@ -77455,6 +77455,12 @@
           "title": "Treasury submission guidelines",
           "access": "Ordinary native HTTPS 200 and retrieved copy two weeks old",
           "supports": "General publication, confidentiality and disclosure conditions"
+        },
+        {
+          "url": "https://treasury.gov.au/consultation",
+          "title": "Scoped 4 December explicit catalogue closure",
+          "access": "Ordinary native HTTPS 200 on 4 December 2026",
+          "supports": "Exact matching round marked Closed, extended cutoff 3 December"
         }
       ],
       "uncertaintyFields": [
@@ -77466,7 +77472,9 @@
       "groups": [],
       "connections": [],
       "priority": 0,
-      "relatedLinks": []
+      "relatedLinks": [],
+      "statusChecked": "2026-12-04",
+      "statusNote": "The fresh native Treasury catalogue explicitly labels this matching round Closed, with its extended 3 December 2026 deadline. The specific invitation and extension were rechecked; this is not closure inferred solely from the calendar."
     },
     {
       "id": "federal-educational-attainment-hearing-2026-12-03",
