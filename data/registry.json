@@ -80915,6 +80915,50 @@
         "disclosure"
       ],
       "uncertaintyReason": "Only the specifically described invitation and readable conditions were checked. Unpublished timezone and unread form-specific conditions are not inferred."
+    },
+    {
+      "id": "nsw-grafton-hospital-ref-addendum-2026",
+      "title": "Grafton Base Hospital additional-scope environmental review",
+      "jurisdiction": "nsw",
+      "participationLevel": "state",
+      "kind": "government consultation",
+      "body": "NSW Health Infrastructure",
+      "place": "Grafton, New South Wales",
+      "status": "open",
+      "purpose": "Comment on the REF addendum for additional Grafton Base Hospital scope, including maternity fit-out, another acute-services level, demolition and parking. The original approved project scope is excluded.",
+      "method": "Review the official project invitation and use its advertised feedback facility. A working response form and its specific collection notice were not independently established from the native body.",
+      "opens": null,
+      "deadline": {
+        "date": "2026-12-15",
+        "time": null,
+        "timezone": null,
+        "precision": "end-of-day",
+        "note": "The specific body says midnight on Tuesday 15 December. No timezone is printed."
+      },
+      "eligibility": "Community feedback is invited on the additional project scope; the invitation expressly excludes feedback on the original scope.",
+      "disclosure": "Publication, confidentiality and detailed response-tool collection conditions were not confirmed from the readable invitation. Check the official response notice before contributing.",
+      "sourceUrl": "https://www.nsw.gov.au/have-your-say/grafton-base-hospital-planning-addendum",
+      "checked": "2026-12-04",
+      "verification": "The named official invitation was read through ordinary native HTTPS on 4 December 2026 after enumeration of the public NSW finder. Only this contribution round is represented; no approval, final listing, operational road change, attendance or completed event is inferred. Literal dates, times and source conflicts are preserved.",
+      "sources": [
+        {
+          "url": "https://www.nsw.gov.au/have-your-say/grafton-base-hospital-planning-addendum",
+          "title": "Specific official NSW Government invitation",
+          "access": "Ordinary native HTTPS 200 on 4 December 2026",
+          "supports": "Named invitation, scope, method, eligibility and literal deadline or stated uncertainty"
+        }
+      ],
+      "parliamentary": false,
+      "groups": [],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": [],
+      "uncertaintyFields": [
+        "opens",
+        "method",
+        "disclosure"
+      ],
+      "uncertaintyReason": "Unconfirmed fields are identified in the method, deadline and disclosure notes. Unprinted times/timezones and unread response-tool conditions are not inferred."
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
