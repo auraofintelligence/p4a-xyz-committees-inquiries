@@ -81137,6 +81137,55 @@
         "opens"
       ],
       "uncertaintyReason": "Unconfirmed fields are identified in the method, deadline and disclosure notes. Unprinted times/timezones and unread response-tool conditions are not inferred."
+    },
+    {
+      "id": "nsw-newell-highway-flood-mitigation-ref-2026",
+      "title": "Newell Highway flood-mitigation environmental review",
+      "jurisdiction": "nsw",
+      "participationLevel": "state",
+      "kind": "government consultation",
+      "body": "Transport for NSW",
+      "place": "West Wyalong to Forbes, New South Wales",
+      "status": "open",
+      "purpose": "Comment on the REF and concept design for flood-mitigation works on the Newell Highway at Marsden.",
+      "method": "Use the formal online submission form, email or post. Include an email or postal address for a formal response in the Submissions Report. A distinct interactive map accepts location feedback.",
+      "opens": null,
+      "deadline": {
+        "date": "2026-12-18",
+        "time": null,
+        "timezone": null,
+        "precision": "date",
+        "note": "The specific invitation prints a date without a closing hour or timezone."
+      },
+      "eligibility": "Community members and interested stakeholders are invited; no narrower eligibility restriction was stated.",
+      "disclosure": "The specific submission page says submissions may be public, explicit withholding requests are needed, automatic email disclaimers are insufficient and legal or Parliamentary disclosure can apply. The main collection notice names Harris Gates rather than Newell, so it is not treated as reliable project-specific data-use guidance.",
+      "sourceUrl": "https://www.nsw.gov.au/have-your-say/newell-highway-flood-mitigation",
+      "checked": "2026-12-04",
+      "verification": "The named official invitation was read through ordinary native HTTPS on 4 December 2026 after enumeration of the public NSW finder. Only this contribution round is represented; no approval, final listing, operational road change, attendance or completed event is inferred. Literal dates, times and source conflicts are preserved.",
+      "sources": [
+        {
+          "url": "https://www.nsw.gov.au/have-your-say/newell-highway-flood-mitigation",
+          "title": "Specific official NSW Government invitation",
+          "access": "Ordinary native HTTPS 200 on 4 December 2026",
+          "supports": "Named invitation, scope, method, eligibility and literal deadline or stated uncertainty"
+        },
+        {
+          "url": "https://www.haveyoursay.nsw.gov.au/ww2f/submission",
+          "title": "Linked official response or department page",
+          "access": "Ordinary native HTTPS 200",
+          "supports": "Readable route and conditions only; access failure does not establish content"
+        }
+      ],
+      "parliamentary": false,
+      "groups": [],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": [],
+      "uncertaintyFields": [
+        "opens",
+        "disclosure"
+      ],
+      "uncertaintyReason": "Unconfirmed fields are identified in the method, deadline and disclosure notes. Unprinted times/timezones and unread response-tool conditions are not inferred."
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
