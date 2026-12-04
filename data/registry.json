@@ -81744,6 +81744,44 @@
         "opens"
       ],
       "uncertaintyReason": "Unconfirmed fields are identified in the method, deadline and disclosure notes. Unprinted times/timezones and unread response-tool conditions are not inferred."
+    },
+    {
+      "id": "nsw-snapper-harvest-strategy-2026",
+      "title": "Draft NSW Snapper harvest strategy",
+      "jurisdiction": "nsw",
+      "participationLevel": "state",
+      "kind": "government consultation",
+      "body": "NSW Department of Primary Industries and Regional Development",
+      "place": "New South Wales",
+      "status": "open",
+      "purpose": "Comment on the draft Snapper harvest strategy, management framework and sustainable stock management.",
+      "method": "Read the strategy and supporting material, then use the submission form on the project page. The invitation extends the original 18 October closing date to 15 February; further submissions may supplement or replace an earlier response.",
+      "opens": "2026-09-01",
+      "deadline": {
+        "date": "2027-02-15",
+        "time": null,
+        "timezone": null,
+        "precision": "date",
+        "note": "The specific invitation prints a date without a closing hour or timezone."
+      },
+      "eligibility": "Fishers and other interested stakeholders may provide feedback.",
+      "disclosure": "DCS and the Department of Primary Industries and Regional Development collect name, email, stakeholder connection and views for the strategy. Information may go to DCS analysis teams, with secure Australian storage and access/correction rights. Participation is voluntary but missing details may limit consideration or follow-up.",
+      "sourceUrl": "https://www.nsw.gov.au/have-your-say/nsw-snapper-harvest-strategy",
+      "checked": "2026-12-04",
+      "verification": "The named official invitation was read through ordinary native HTTPS on 4 December 2026 after enumeration of the public NSW finder. Only this contribution round is represented; no approval, final listing, operational road change, attendance or completed event is inferred. Literal dates, times and source conflicts are preserved.",
+      "sources": [
+        {
+          "url": "https://www.nsw.gov.au/have-your-say/nsw-snapper-harvest-strategy",
+          "title": "Specific official NSW Government invitation",
+          "access": "Ordinary native HTTPS 200 on 4 December 2026",
+          "supports": "Named invitation, scope, method, eligibility and literal deadline or stated uncertainty"
+        }
+      ],
+      "parliamentary": false,
+      "groups": [],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": []
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
