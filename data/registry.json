@@ -79114,7 +79114,7 @@
       "place": "West Melbourne, Victoria",
       "status": "open",
       "purpose": "Comment on Cleanaway's application to redevelop its Dynon Road waste transfer station at 391-395 Dynon Road, West Melbourne, for waste and resource recovery.",
-      "method": "Use Make a submission on the official Engage Victoria project. The form accepts comments and an attachment for a separate written submission; no account is required.",
+      "method": "Use Make a submission on the official Engage Victoria project. The form accepts comments and an attachment for a separate written submission; no account is required. A separate online information session is advertised for 15 December, 6 pm to 7 pm, with registration through EPA's linked Humanitix page. The session is separate from the 13 January written-submission deadline.",
       "opens": "2026-12-02",
       "deadline": {
         "date": "2027-01-13",
@@ -79127,7 +79127,7 @@
       "disclosure": "EPA removes names and contact details, provides de-identified submissions to the applicant for response and publishes them online. Personal information is retained to clarify submissions and provide assessment updates. The form requires acknowledgement that the submission is a public document and asks contributors not to disclose personal or sensitive information about themselves or others.",
       "sourceUrl": "https://engage.vic.gov.au/cleanaway-app054679",
       "checked": "2026-12-02",
-      "verification": "The official project, public forms list and exact form 6895 were read through ordinary native HTTPS on 2 December 2026. The form reports open=true and require_account=false. The project timeline opens the period on 2 December. A later online information session is announced but has no verified date or registration details.",
+      "verification": "The official project, public forms list and exact form 6895 were read through ordinary native HTTPS on 2 December 2026. The form reports open=true and require_account=false. The project timeline opens the period on 2 December. A later online information session is announced but has no verified date or registration details. Scoped 4 December information-session update: public EPA update 961, created and published on 4 December, now gives Tuesday 15 December, 6 pm to 7 pm, Microsoft Teams and the registration link. The earlier undated-session gap is superseded only for those session facts. The registration landing page is readable without registration and displays a distinct 5 pm to 6 pm AEST header; its description repeats 6 pm to 7 pm. No registration was attempted and no session timezone is manufactured.",
       "sources": [
         {
           "url": "https://engage.vic.gov.au/cleanaway-app054679",
@@ -79140,13 +79140,44 @@
           "title": "Official Cleanaway submission form 6895",
           "access": "Ordinary native HTTPS 200; public embedded form data read without entering data",
           "supports": "Open status, exact cutoff, no account, comment/upload route and collection notice"
+        },
+        {
+          "url": "https://engage.vic.gov.au/project/cleanaway-app054679/update/961",
+          "title": "EPA online information-session update, 4 December",
+          "access": "Ordinary native HTTPS 200; public embedded update data",
+          "supports": "15 December, literal 6 pm to 7 pm, Teams and official registration link"
+        },
+        {
+          "url": "https://events.humanitix.com/epa-information-session-for-cleanaway-dynon-road-waste-and-resource-recovery-centre-development-licence-application",
+          "title": "EPA-linked public session registration landing page",
+          "access": "Ordinary native HTTPS 200; read only, no registration",
+          "supports": "Registration destination and distinct 5 pm to 6 pm AEST header, with 6 pm to 7 pm in description"
         }
       ],
       "parliamentary": false,
       "groups": [],
       "connections": [],
       "priority": 0,
-      "relatedLinks": []
+      "relatedLinks": [
+        {
+          "title": "EPA information-session update",
+          "url": "https://engage.vic.gov.au/project/cleanaway-app054679/update/961"
+        },
+        {
+          "title": "Information-session registration",
+          "url": "https://events.humanitix.com/epa-information-session-for-cleanaway-dynon-road-waste-and-resource-recovery-centre-development-licence-application"
+        }
+      ],
+      "event": {
+        "date": "2026-12-15",
+        "startTime": "18:00",
+        "endTime": "19:00",
+        "timezone": null,
+        "venue": "Online via Microsoft Teams",
+        "label": "Cleanaway development licence information session",
+        "note": "The EPA update gives 6 pm to 7 pm without a timezone. The linked registration landing page displays 5 pm to 6 pm AEST and repeats 6 pm to 7 pm in its description. These source representations are retained separately; no unprinted timezone is assigned to the EPA session."
+      },
+      "eventChecked": "2026-12-04"
     },
     {
       "id": "federal-pwc-afp-goulburn-street-fitout-2026",
