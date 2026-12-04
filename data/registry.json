@@ -81820,6 +81820,48 @@
       "connections": [],
       "priority": 0,
       "relatedLinks": []
+    },
+    {
+      "id": "nsw-state-heritage-register-priority-ideas-2026",
+      "title": "State Heritage Register ideas: women and young people",
+      "jurisdiction": "nsw",
+      "participationLevel": "state",
+      "kind": "government consultation",
+      "body": "Heritage Council of NSW / Heritage NSW",
+      "place": "New South Wales",
+      "status": "open",
+      "purpose": "Suggest significant places or objects associated with women's contributions or the history of childhood and youth for possible State Heritage Register nomination.",
+      "method": "Complete the expression-of-interest form. An idea is considered for a possible later formal nomination; submitting an idea is not listing approval.",
+      "opens": null,
+      "deadline": {
+        "date": "2027-02-17",
+        "time": null,
+        "timezone": null,
+        "precision": "date",
+        "note": "The specific invitation prints a date without a closing hour or timezone."
+      },
+      "eligibility": "Anyone may suggest an item under either priority theme. Items normally need at least two State-significance criteria, or particular significance under one; unsure contributors are invited to submit ideas for consideration.",
+      "disclosure": "DCS and Heritage NSW collect names, contact details, connection to the item and opinions for heritage reporting. Information may also go to DCS Data Analytics Centre and Customer Insights for cross-consultation analysis and be stored securely in Australia. Participation is voluntary, but missing requested details may prevent inclusion. Access and correction rights are described; no blanket confidentiality promise is made. Missing requested information may prevent progression of an expression of interest.",
+      "sourceUrl": "https://www.nsw.gov.au/have-your-say/state-heritage-register-ideas",
+      "checked": "2026-12-04",
+      "verification": "The named official invitation was read through ordinary native HTTPS on 4 December 2026 after enumeration of the public NSW finder. Only this contribution round is represented; no approval, final listing, operational road change, attendance or completed event is inferred. Literal dates, times and source conflicts are preserved.",
+      "sources": [
+        {
+          "url": "https://www.nsw.gov.au/have-your-say/state-heritage-register-ideas",
+          "title": "Specific official NSW Government invitation",
+          "access": "Ordinary native HTTPS 200 on 4 December 2026",
+          "supports": "Named invitation, scope, method, eligibility and literal deadline or stated uncertainty"
+        }
+      ],
+      "parliamentary": false,
+      "groups": [],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": [],
+      "uncertaintyFields": [
+        "opens"
+      ],
+      "uncertaintyReason": "Unconfirmed fields are identified in the method, deadline and disclosure notes. Unprinted times/timezones and unread response-tool conditions are not inferred."
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
