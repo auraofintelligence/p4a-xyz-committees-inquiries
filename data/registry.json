@@ -81569,6 +81569,48 @@
         "opens"
       ],
       "uncertaintyReason": "Unconfirmed fields are identified in the method, deadline and disclosure notes. Unprinted times/timezones and unread response-tool conditions are not inferred."
+    },
+    {
+      "id": "nsw-lakemba-mosque-listing-2026",
+      "title": "Lakemba Mosque heritage listing",
+      "jurisdiction": "nsw",
+      "participationLevel": "state",
+      "kind": "government consultation",
+      "body": "Heritage Council of NSW / Heritage NSW",
+      "place": "Lakemba, New South Wales",
+      "status": "open",
+      "purpose": "Comment on the proposed State Heritage Register listing of Lakemba Mosque.",
+      "method": "Use Comment on listing on the official project page. The Heritage Council reviews feedback before any decision; this is a proposed listing or amendment, not final heritage status.",
+      "opens": null,
+      "deadline": {
+        "date": "2027-01-11",
+        "time": null,
+        "timezone": null,
+        "precision": "date",
+        "note": "The specific invitation prints a date without a closing hour or timezone."
+      },
+      "eligibility": "The public is invited to comment on the particular proposed listing or amendment.",
+      "disclosure": "DCS and Heritage NSW collect names, contact details, connection to the item and opinions for heritage reporting. Information may also go to DCS Data Analytics Centre and Customer Insights for cross-consultation analysis and be stored securely in Australia. Participation is voluntary, but missing requested details may prevent inclusion. Access and correction rights are described; no blanket confidentiality promise is made.",
+      "sourceUrl": "https://www.nsw.gov.au/have-your-say/lakemba-mosque-heritage-listing",
+      "checked": "2026-12-04",
+      "verification": "The named official invitation was read through ordinary native HTTPS on 4 December 2026 after enumeration of the public NSW finder. Only this contribution round is represented; no approval, final listing, operational road change, attendance or completed event is inferred. Literal dates, times and source conflicts are preserved.",
+      "sources": [
+        {
+          "url": "https://www.nsw.gov.au/have-your-say/lakemba-mosque-heritage-listing",
+          "title": "Specific official NSW Government invitation",
+          "access": "Ordinary native HTTPS 200 on 4 December 2026",
+          "supports": "Named invitation, scope, method, eligibility and literal deadline or stated uncertainty"
+        }
+      ],
+      "parliamentary": false,
+      "groups": [],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": [],
+      "uncertaintyFields": [
+        "opens"
+      ],
+      "uncertaintyReason": "Unconfirmed fields are identified in the method, deadline and disclosure notes. Unprinted times/timezones and unread response-tool conditions are not inferred."
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
