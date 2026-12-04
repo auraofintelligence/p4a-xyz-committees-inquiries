@@ -80847,6 +80847,74 @@
         "disclosure"
       ],
       "uncertaintyReason": "Only the specifically described invitation and readable conditions were checked. Unpublished timezone and unread form-specific conditions are not inferred."
+    },
+    {
+      "id": "nsw-sydney-desalination-prices-hearing-2026-12-15",
+      "title": "Sydney Desalination Plant price review: 15 December public hearing",
+      "jurisdiction": "nsw",
+      "participationLevel": "state",
+      "kind": "public hearing",
+      "body": "Independent Pricing and Regulatory Tribunal",
+      "place": "New South Wales",
+      "status": "upcoming",
+      "purpose": "Ask questions and comment on IPART's proposed approach to Sydney Desalination Plant prices.",
+      "method": "Register through IPART's linked event page for the Teams Webinar. The access link is delivered by email one day before the event. Speaking and questions are advertised, subject to the organiser's arrangements.",
+      "opens": null,
+      "deadline": {
+        "date": null,
+        "time": null,
+        "timezone": null,
+        "precision": "none",
+        "note": "No registration closing date or hour was confirmed. This is separate from the 8 December written-submission cutoff."
+      },
+      "eligibility": "Customers, stakeholders and community members are invited. Auslan interpreting and live captions can be requested; requests within three days depend on provider availability.",
+      "disclosure": "The event prohibits AI meeting bots, automated capture, recording, transcription and livestreaming by attendees. Registration includes agreement to these recording conditions. The linked IPART privacy policy and ticket-form collection terms were not separately reviewed.",
+      "sourceUrl": "https://www.ipart.nsw.gov.au/review/water-metro-pricing/sydney-desalination-prices-1-july-2027",
+      "checked": "2026-12-04",
+      "verification": "The specific official invitation and linked public response page were read through ordinary native HTTPS on 4 December 2026. No response, registration, consent or contact occurred. The NSW invitation gives 15 December from 11 am to 1 pm without a timezone. IPART's public registration page displays 10 am to noon AEST. These are retained as distinct source representations without assigning an unprinted timezone to the NSW invitation.",
+      "sources": [
+        {
+          "url": "https://www.ipart.nsw.gov.au/review/water-metro-pricing/sydney-desalination-prices-1-july-2027",
+          "title": "Official IPART review and public-hearing invitation",
+          "access": "Ordinary native HTTPS 200 on 4 December 2026",
+          "supports": "15 December hearing, questions and feedback purpose"
+        },
+        {
+          "url": "https://www.nsw.gov.au/have-your-say/sydney-desalination-plant-water-prices",
+          "title": "NSW hearing listing",
+          "access": "Ordinary native HTTPS 200 on 4 December 2026",
+          "supports": "Literal 11 am to 1 pm without timezone"
+        },
+        {
+          "url": "https://events.humanitix.com/ipart-public-hearing-sdp-price-review?h=UxYe7iqhOiWx3awLzZo1c7iHRfWsXGVRlX-Jr2SosW0&t=1792977103724",
+          "title": "IPART-linked registration landing page",
+          "access": "Ordinary native HTTPS 200 on 4 December 2026",
+          "supports": "10 am to noon AEST header, Teams access, accessibility and recording conditions"
+        }
+      ],
+      "parliamentary": false,
+      "groups": [],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": [
+        {
+          "title": "Public hearing registration",
+          "url": "https://events.humanitix.com/ipart-public-hearing-sdp-price-review?h=UxYe7iqhOiWx3awLzZo1c7iHRfWsXGVRlX-Jr2SosW0&t=1792977103724"
+        }
+      ],
+      "event": {
+        "date": "2026-12-15",
+        "startTime": "11:00",
+        "endTime": "13:00",
+        "timezone": null,
+        "venue": "Online via Teams Webinar",
+        "note": "NSW invitation: 11 am to 1 pm, no timezone. Linked organiser registration header: 10 am to noon AEST. No timezone conversion is silently applied."
+      },
+      "uncertaintyFields": [
+        "event.timezone",
+        "disclosure"
+      ],
+      "uncertaintyReason": "Only the specifically described invitation and readable conditions were checked. Unpublished timezone and unread form-specific conditions are not inferred."
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
