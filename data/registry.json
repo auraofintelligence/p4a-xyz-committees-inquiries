@@ -80458,6 +80458,51 @@
       "connections": [],
       "priority": 0,
       "relatedLinks": []
+    },
+    {
+      "id": "wa-clean-energy-link-east-stage-1-referral-2026",
+      "title": "Clean Energy Link East Stage 1 transmission referral assessment comments",
+      "jurisdiction": "wa",
+      "participationLevel": "state",
+      "kind": "government consultation",
+      "body": "Environmental Protection Authority, Western Australia",
+      "place": "Collie and West Arthur, Western Australia",
+      "status": "open",
+      "purpose": "Comment on whether the EPA should assess the proposed dual double-circuit 330 kV transmission lines between existing Shotts and Muja terminals and a new Cordering Terminal and, if so, the appropriate level of environmental assessment. This is an initial referral comment round.",
+      "method": "Use the linked online comment form. State whether further assessment and further public review are needed and give succinct reasons, no more than 500 words. The first page includes a required consent notice.",
+      "opens": "2026-11-30",
+      "deadline": {
+        "date": "2026-12-06",
+        "time": null,
+        "timezone": null,
+        "precision": "date",
+        "note": "The specific invitation and first response page give a closing date without a closing hour or timezone."
+      },
+      "eligibility": "The official invitation identifies the audience as the public. No additional age or residence restriction is stated on the reviewed invitation or first response page.",
+      "disclosure": "Comments or any part of a submission may be made public. Specifically request confidentiality for material such as name or contact details. A request does not guarantee exemption from disclosure, including under freedom of information law or for procedural fairness.",
+      "sourceUrl": "https://consultation.epa.wa.gov.au/seven-day-comment-on-referrals/clean-energy-link-east-stage-1/",
+      "submissionUrl": "https://consultation.epa.wa.gov.au/seven-day-comment-on-referrals/clean-energy-link-east-stage-1/consultation/intro/",
+      "checked": "2026-12-04",
+      "verification": "The specific official invitation and first response page returned native HTTPS 200 and were read on 4 December. The invitation is listed as open and prints its opening and closing dates. Later response pages were not advanced, and no response was sent. Referral documents and environmental merits were not independently reviewed.",
+      "sources": [
+        {
+          "url": "https://consultation.epa.wa.gov.au/seven-day-comment-on-referrals/clean-energy-link-east-stage-1/",
+          "title": "Official EPA referral comment invitation",
+          "access": "native HTTPS 200 directly read",
+          "supports": "Named referral, public audience, initial assessment scope and dates"
+        },
+        {
+          "url": "https://consultation.epa.wa.gov.au/seven-day-comment-on-referrals/clean-energy-link-east-stage-1/consultation/intro/",
+          "title": "Official first comment-form page",
+          "access": "native HTTPS 200 directly read; no response entered",
+          "supports": "Response route, 500-word guidance and confidentiality/disclosure notice"
+        }
+      ],
+      "parliamentary": false,
+      "groups": [],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": []
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
