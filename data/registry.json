@@ -81695,6 +81695,55 @@
         "opens"
       ],
       "uncertaintyReason": "Unconfirmed fields are identified in the method, deadline and disclosure notes. Unprinted times/timezones and unread response-tool conditions are not inferred."
+    },
+    {
+      "id": "nsw-pre-budget-submissions-2027-28",
+      "title": "2027-28 NSW Pre-Budget submissions",
+      "jurisdiction": "nsw",
+      "participationLevel": "state",
+      "kind": "government consultation",
+      "body": "NSW Treasury",
+      "place": "New South Wales",
+      "status": "open",
+      "purpose": "Share funding priorities, evidence and case studies for the NSW Budget and its public services and programs.",
+      "method": "Complete the targeted online questions and optionally upload supporting evidence. The collection notice says name, organisation and email are required for the system to accept a submission.",
+      "opens": null,
+      "deadline": {
+        "date": "2027-01-15",
+        "time": "23:59",
+        "timezone": null,
+        "precision": "date-time-zone-unconfirmed",
+        "note": "The specific invitation prints a closing time without a timezone."
+      },
+      "eligibility": "The public, including businesses, non-government organisations, interest groups and individuals, may contribute.",
+      "disclosure": "DCS collects contributor details and responses and shares them with NSW Treasury, DCS Data Analytics Centre and Customer Insights. NSW Treasury may share information with relevant Ministers and Ministerial Offices for Budget deliberations. The notice describes secure Australian storage and access/correction rights; it does not promise confidentiality.",
+      "sourceUrl": "https://www.nsw.gov.au/have-your-say/nsw-2027-28-pre-budget-submission",
+      "checked": "2026-12-04",
+      "verification": "The named official invitation was read through ordinary native HTTPS on 4 December 2026 after enumeration of the public NSW finder. Only this contribution round is represented; no approval, final listing, operational road change, attendance or completed event is inferred. Literal dates, times and source conflicts are preserved.",
+      "sources": [
+        {
+          "url": "https://www.nsw.gov.au/have-your-say/nsw-2027-28-pre-budget-submission",
+          "title": "Specific official NSW Government invitation",
+          "access": "Ordinary native HTTPS 200 on 4 December 2026",
+          "supports": "Named invitation, scope, method, eligibility and literal deadline or stated uncertainty"
+        }
+      ],
+      "parliamentary": false,
+      "groups": [],
+      "connections": [
+        {
+          "type": "system",
+          "title": "Civic ledger",
+          "url": "https://p4a.xyz/pages/civic-ledger.html",
+          "reason": "This invitation accepts NSW Budget funding priorities. The linked Civic ledger explores making major public spending commitments visible beside competing care needs before decisions are signed."
+        }
+      ],
+      "priority": 2,
+      "relatedLinks": [],
+      "uncertaintyFields": [
+        "opens"
+      ],
+      "uncertaintyReason": "Unconfirmed fields are identified in the method, deadline and disclosure notes. Unprinted times/timezones and unread response-tool conditions are not inferred."
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
