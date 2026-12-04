@@ -80959,6 +80959,50 @@
         "disclosure"
       ],
       "uncertaintyReason": "Unconfirmed fields are identified in the method, deadline and disclosure notes. Unprinted times/timezones and unread response-tool conditions are not inferred."
+    },
+    {
+      "id": "nsw-woollahra-station-activation-ref-2026",
+      "title": "Woollahra Station Activation environmental review",
+      "jurisdiction": "nsw",
+      "participationLevel": "state",
+      "kind": "government consultation",
+      "body": "Transport for NSW",
+      "place": "Woollahra, New South Wales",
+      "status": "open",
+      "purpose": "Comment on the REF for a new accessible station on the T4 Eastern Suburbs Line, including construction, access, traffic, heritage and environmental impacts.",
+      "method": "Use the official online submission form or the email/post routes on the project. Include an email or postal address for a formal response in the Submissions Report.",
+      "opens": "2026-12-03",
+      "deadline": {
+        "date": "2026-12-17",
+        "time": null,
+        "timezone": null,
+        "precision": "end-of-day",
+        "note": "The project body says midnight Thursday 17 December, without a timezone."
+      },
+      "eligibility": "Community members and interested stakeholders are invited; no narrower eligibility restriction was stated.",
+      "disclosure": "The specific submission page says submissions may be public, withholding requests must be explicit, automatic email disclaimers are insufficient, anonymous summaries may be used and legal/Parliamentary disclosure can apply. The project collection notice also permits sharing with technical specialists, project consultants and DCS analysis teams.",
+      "sourceUrl": "https://www.nsw.gov.au/have-your-say/woollahra-station-activation",
+      "checked": "2026-12-04",
+      "verification": "The named official invitation was read through ordinary native HTTPS on 4 December 2026 after enumeration of the public NSW finder. Only this contribution round is represented; no approval, final listing, operational road change, attendance or completed event is inferred. Literal dates, times and source conflicts are preserved.",
+      "sources": [
+        {
+          "url": "https://www.nsw.gov.au/have-your-say/woollahra-station-activation",
+          "title": "Specific official NSW Government invitation",
+          "access": "Ordinary native HTTPS 200 on 4 December 2026",
+          "supports": "Named invitation, scope, method, eligibility and literal deadline or stated uncertainty"
+        },
+        {
+          "url": "https://www.haveyoursay.nsw.gov.au/woollahra-station/submission",
+          "title": "Linked official response or department page",
+          "access": "Ordinary native HTTPS 200",
+          "supports": "Readable route and conditions only; access failure does not establish content"
+        }
+      ],
+      "parliamentary": false,
+      "groups": [],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": []
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
