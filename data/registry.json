@@ -81095,6 +81095,48 @@
       "connections": [],
       "priority": 0,
       "relatedLinks": []
+    },
+    {
+      "id": "nsw-picton-bypass-ref-2026",
+      "title": "Picton Bypass concept design and environmental review",
+      "jurisdiction": "nsw",
+      "participationLevel": "state",
+      "kind": "government consultation",
+      "body": "Transport for NSW",
+      "place": "Picton, New South Wales",
+      "status": "open",
+      "purpose": "Comment on the proposed Picton Bypass concept design and REF, including transport, environmental, property and community impacts.",
+      "method": "Use the submission facility on the project page, email or post to the project team; the invitation also refers to community information sessions.",
+      "opens": null,
+      "deadline": {
+        "date": "2026-12-18",
+        "time": "23:59",
+        "timezone": null,
+        "precision": "date-time-zone-unconfirmed",
+        "note": "The specific invitation prints a closing time without a timezone."
+      },
+      "eligibility": "Community members and interested stakeholders are invited; no narrower eligibility restriction was stated.",
+      "disclosure": "DCS and Transport use feedback for planning and consultation reporting. It may be reported in summary, aggregate or de-identified form. The notice says personal information will not be published without consent unless required by law, may be shared with DCS analysis teams and is stored securely in Australia.",
+      "sourceUrl": "https://www.nsw.gov.au/have-your-say/picton-bypass-0",
+      "checked": "2026-12-04",
+      "verification": "The named official invitation was read through ordinary native HTTPS on 4 December 2026 after enumeration of the public NSW finder. Only this contribution round is represented; no approval, final listing, operational road change, attendance or completed event is inferred. Literal dates, times and source conflicts are preserved.",
+      "sources": [
+        {
+          "url": "https://www.nsw.gov.au/have-your-say/picton-bypass-0",
+          "title": "Specific official NSW Government invitation",
+          "access": "Ordinary native HTTPS 200 on 4 December 2026",
+          "supports": "Named invitation, scope, method, eligibility and literal deadline or stated uncertainty"
+        }
+      ],
+      "parliamentary": false,
+      "groups": [],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": [],
+      "uncertaintyFields": [
+        "opens"
+      ],
+      "uncertaintyReason": "Unconfirmed fields are identified in the method, deadline and disclosure notes. Unprinted times/timezones and unread response-tool conditions are not inferred."
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
