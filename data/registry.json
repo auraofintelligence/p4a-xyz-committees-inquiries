@@ -76343,9 +76343,9 @@
       "kind": "government consultation",
       "body": "Environment Protection Authority Victoria",
       "place": "Altona, Victoria",
-      "status": "open",
+      "status": "closed",
       "purpose": "Comment on application APP051639 for onsite retention of asbestos-contaminated soil at the Altona site.",
-      "method": "Use the official Engage Victoria form or attach a written submission through it.",
+      "method": "The reviewed submission form is closed. The project page and earlier response method remain available as historical context; check EPA for any later invitation.",
       "opens": "2026-11-11",
       "deadline": {
         "date": "2026-12-03",
@@ -76358,7 +76358,7 @@
       "disclosure": "EPA says it removes names and contact details, refers the de-identified submission to the applicant for response and publishes it online. The form asks contributors to acknowledge that their submission is a public document.",
       "sourceUrl": "https://engage.vic.gov.au/project-diamond-altona-onsite-retention-of-asbestos-contaminated-soil",
       "checked": "2026-11-18",
-      "verification": "The primary invitation and supporting official sources listed here were checked on 18 November 2026.",
+      "verification": "The primary invitation and supporting official sources listed here were checked on 18 November 2026. Scoped 4 December closure check: exact official form 6886 was read natively and explicitly reports open=false, retaining date_end 2026-12-03T23:59:00 without a timezone. The open-filtered catalogue still lists the project; this stale project label does not establish current response acceptance.",
       "sources": [
         {
           "url": "https://engage.vic.gov.au/project-diamond-altona-onsite-retention-of-asbestos-contaminated-soil",
@@ -76371,13 +76371,21 @@
           "title": "Official submission form",
           "access": "directly read",
           "supports": "Feedback method, deadline evidence and disclosure"
+        },
+        {
+          "url": "https://engage.vic.gov.au/project/project-diamond-altona-onsite-retention-of-asbestos-contaminated-soil/survey/6886",
+          "title": "Exact official response-form state checked 4 December",
+          "access": "Ordinary native HTTPS 200; public embedded form data read without entering data",
+          "supports": "Form 6886 explicitly open=false; original cutoff retained"
         }
       ],
       "parliamentary": false,
       "groups": [],
       "connections": [],
       "priority": 0,
-      "relatedLinks": []
+      "relatedLinks": [],
+      "statusChecked": "2026-12-04",
+      "statusNote": "The exact official response form 6886 now reports open=false. The project catalogue still carries an Open label, so the form state is the explicit closure evidence."
     },
     {
       "id": "vic-epa-contaminated-groundwater-guidance-2026",
