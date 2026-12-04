@@ -81228,6 +81228,50 @@
         "disclosure"
       ],
       "uncertaintyReason": "Unconfirmed fields are identified in the method, deadline and disclosure notes. Unprinted times/timezones and unread response-tool conditions are not inferred."
+    },
+    {
+      "id": "nsw-camerons-corner-flood-resilience-ref-2026",
+      "title": "Cameron's Corner flood-resilience environmental review",
+      "jurisdiction": "nsw",
+      "participationLevel": "state",
+      "kind": "government consultation",
+      "body": "Transport for NSW",
+      "place": "Raleigh, New South Wales",
+      "status": "open",
+      "purpose": "Comment on the Cameron's Corner Waterfall Way flood-resilience REF, drainage, road-level, pavement and safety works.",
+      "method": "Use the submission form on the official project. The collection notice says a name and email address are required to submit online.",
+      "opens": null,
+      "deadline": {
+        "date": null,
+        "time": null,
+        "timezone": null,
+        "precision": "unknown",
+        "note": "The specific invitation asks for feedback by 11:59 pm Tuesday 15 December, while the current government catalogue lists 25 December. No single confirmed cutoff is asserted; verify the current form before responding."
+      },
+      "eligibility": "Community members and interested stakeholders are invited; no narrower eligibility restriction was stated.",
+      "disclosure": "DCS and Transport may use comments in summary, aggregated or de-identified reports, share information with DCS analysis teams and contact contributors to clarify submissions. Personal information is not published without consent unless required by law.",
+      "sourceUrl": "https://www.nsw.gov.au/have-your-say/camerons-corner",
+      "checked": "2026-12-04",
+      "verification": "The named official invitation was read through ordinary native HTTPS on 4 December 2026 after enumeration of the public NSW finder. Only this contribution round is represented; no approval, final listing, operational road change, attendance or completed event is inferred. Literal dates, times and source conflicts are preserved. The specific body says 15 December at 11:59 pm while the catalogue says 25 December; neither is silently replaced by a guessed common deadline.",
+      "sources": [
+        {
+          "url": "https://www.nsw.gov.au/have-your-say/camerons-corner",
+          "title": "Specific official NSW Government invitation",
+          "access": "Ordinary native HTTPS 200 on 4 December 2026",
+          "supports": "Named invitation, scope, method, eligibility and literal deadline or stated uncertainty"
+        }
+      ],
+      "parliamentary": false,
+      "groups": [],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": [],
+      "uncertaintyFields": [
+        "opens",
+        "deadline.date",
+        "deadline.time"
+      ],
+      "uncertaintyReason": "Unconfirmed fields are identified in the method, deadline and disclosure notes. Unprinted times/timezones and unread response-tool conditions are not inferred."
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
