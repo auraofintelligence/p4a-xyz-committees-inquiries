@@ -81003,6 +81003,54 @@
       "connections": [],
       "priority": 0,
       "relatedLinks": []
+    },
+    {
+      "id": "nsw-nesa-years11-12-draft-syllabuses-2026",
+      "title": "Years 11-12 draft syllabuses consultation",
+      "jurisdiction": "nsw",
+      "participationLevel": "state",
+      "kind": "government consultation",
+      "body": "NSW Education Standards Authority",
+      "place": "New South Wales",
+      "status": "open",
+      "purpose": "Comment on the eleven published draft syllabuses across HSIE, PDHPE, Science and TAS as part of NSW Curriculum Reform.",
+      "method": "Follow the current NESA syllabus-consultation page to the individual online surveys for the draft syllabuses on which you wish to comment.",
+      "opens": "2026-10-26",
+      "deadline": {
+        "date": "2026-12-18",
+        "time": null,
+        "timezone": null,
+        "precision": "date",
+        "note": "The specific invitation prints a date without a closing hour or timezone."
+      },
+      "eligibility": "All stakeholders are invited to comment on the listed draft syllabuses.",
+      "disclosure": "Publication, confidentiality and detailed response-tool collection conditions were not confirmed from the readable invitation. Check the official response notice before contributing.",
+      "sourceUrl": "https://www.nsw.gov.au/have-your-say/11-12-draft-syllabuses",
+      "checked": "2026-12-04",
+      "verification": "The named official invitation was read through ordinary native HTTPS on 4 December 2026 after enumeration of the public NSW finder. Only this contribution round is represented; no approval, final listing, operational road change, attendance or completed event is inferred. Literal dates, times and source conflicts are preserved.",
+      "sources": [
+        {
+          "url": "https://www.nsw.gov.au/have-your-say/11-12-draft-syllabuses",
+          "title": "Specific official NSW Government invitation",
+          "access": "Ordinary native HTTPS 200 on 4 December 2026",
+          "supports": "Named invitation, scope, method, eligibility and literal deadline or stated uncertainty"
+        },
+        {
+          "url": "https://www.nsw.gov.au/education-and-training/nesa/news/syllabus-consultations",
+          "title": "Linked official response or department page",
+          "access": "Ordinary native HTTPS 200",
+          "supports": "Readable route and conditions only; access failure does not establish content"
+        }
+      ],
+      "parliamentary": false,
+      "groups": [],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": [],
+      "uncertaintyFields": [
+        "disclosure"
+      ],
+      "uncertaintyReason": "Unconfirmed fields are identified in the method, deadline and disclosure notes. Unprinted times/timezones and unread response-tool conditions are not inferred."
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
