@@ -80548,6 +80548,48 @@
       "connections": [],
       "priority": 0,
       "relatedLinks": []
+    },
+    {
+      "id": "qld-liquor-other-legislation-8624",
+      "title": "Liquor and Other Legislation Amendment Bill 2026",
+      "jurisdiction": "qld",
+      "participationLevel": "state",
+      "kind": "parliamentary bill inquiry",
+      "body": "Justice, Integrity and Community Safety Committee, Queensland Parliament",
+      "place": "QLD",
+      "status": "open",
+      "purpose": "Comment on nightlife trading-hour permits, significant-event hours, liquor-price advertising and other liquor/gaming licensing changes.",
+      "method": "Use the inquiry page's online-submission link. Include full name, organisational authority if applicable, and at least two of email, mailing address or daytime phone.",
+      "opens": null,
+      "deadline": {
+        "date": "2026-12-07",
+        "time": "17:00",
+        "timezone": null,
+        "precision": "date-time-zone-unconfirmed",
+        "note": "The invitation prints 5 pm; no timezone."
+      },
+      "eligibility": "All interested parties are invited.",
+      "disclosure": "Name and submission may be published. Request name-withheld or confidential treatment; the committee decides.",
+      "sourceUrl": "https://www.parliament.qld.gov.au/Work-of-Committees/Committees/Committee-Details?cid=275&id=8624",
+      "sourceDateChecked": "2026-12-04",
+      "checked": "2026-12-04",
+      "verification": "Complete official retrieved body, labelled crawled today, read on 4 December. Native clients returned 403. The submission tool was not tested; no opening date inferred.",
+      "proceedings": "Public briefing and hearing advertised for 7 January 2027; hours and attendance arrangements unverified.",
+      "sources": [
+        {
+          "url": "https://www.parliament.qld.gov.au/Work-of-Committees/Committees/Committee-Details?cid=275&id=8624",
+          "title": "Official Liquor Bill inquiry invitation",
+          "access": "Official retrieved body read; native HTTPS 403",
+          "supports": "Call, cutoff, online route, eligibility, disclosure and separate proceedings",
+          "checked": "2026-12-04"
+        }
+      ],
+      "parliamentary": true,
+      "committeeId": "qld-committee-275",
+      "groups": [],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": []
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
