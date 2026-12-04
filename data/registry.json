@@ -77484,9 +77484,9 @@
       "kind": "parliamentary hearing observation",
       "body": "House of Representatives Standing Committee on Education",
       "place": "Australia",
-      "status": "upcoming",
+      "status": "closed",
       "purpose": "Observe the committee's public hearing on factors influencing educational attainment, student engagement, participation and achievement.",
-      "method": "Listen to the advertised live audio-only broadcast through the Australian Parliament website or its YouTube channel. Consult the official program before attending in person; the announcement is not an invitation to give evidence.",
+      "method": "The advertised 3 December live-broadcast window is past. This stable record preserves the original program and broadcast announcement; consult the committee for any later hearing.",
       "opens": null,
       "deadline": {
         "date": null,
@@ -77498,7 +77498,7 @@
       "disclosure": "The committee announces a live audio-only broadcast through Parliament and YouTube. Witness admission, speaking arrangements and evidence-publication conditions were not separately reviewed.",
       "sourceUrl": "https://www.aph.gov.au/About_Parliament/House_of_Representatives/About_the_House_News/Media_Releases/Supporting_schools_and_learning_Public_hearing_on_educational_attainment",
       "checked": "2026-12-02",
-      "verification": "The signed House of Representatives release published on 2 December was read through ordinary native HTTPS and its retrieved copy, corroborating the official RSS announcement. It gives the session date, literal hours, venue and audio-only broadcast. The APH program page remains access-blocked.",
+      "verification": "The signed House of Representatives release published on 2 December was read through ordinary native HTTPS and its retrieved copy, corroborating the official RSS announcement. It gives the session date, literal hours, venue and audio-only broadcast. The APH program page remains access-blocked. Scoped 4 December observation-window check: the signed House release was freshly retrieved natively and still advertises 3 December, 10 am to 4 pm. The linked APH announcement remains native 403. The current House media feed retains the same announcement, while today's House hearing feed has no items. No rescheduling was found in these checked sources; absence from the feed is not evidence that a hearing occurred.",
       "event": {
         "date": "2026-12-03",
         "startTime": "10:00",
@@ -77525,6 +77525,12 @@
           "title": "Signed House of Representatives public-hearing release",
           "access": "Ordinary native HTTPS 200 and retrieved copy crawled today",
           "supports": "3 December, 10 am to 4 pm, Committee Room 1R4 and audio-only broadcast"
+        },
+        {
+          "url": "https://newshub.medianet.com.au/2026/12/supporting-schools-and-learning-public-hearing-on-educational-attainment/184945/",
+          "title": "Scoped 4 December reading of signed House release",
+          "access": "Ordinary native HTTPS 200 on 4 December 2026",
+          "supports": "Original advertised window remains 3 December; no later program asserted"
         }
       ],
       "uncertaintyFields": [
@@ -77537,7 +77543,9 @@
       "connections": [],
       "priority": 0,
       "relatedLinks": [],
-      "committeeId": "federal-house-24186"
+      "committeeId": "federal-house-24186",
+      "statusChecked": "2026-12-04",
+      "statusNote": "The advertised 3 December observation window has elapsed. Fresh reading of the signed committee release retains that date; no completed hearing, attendance, transcript or inquiry closure is asserted."
     },
     {
       "id": "redland-victoria-point-reserve-access-parking-2026",
