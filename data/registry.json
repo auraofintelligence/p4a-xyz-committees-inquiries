@@ -80731,6 +80731,60 @@
         }
       ],
       "committeeId": "act-committee-integrity-commission-and-statutory-office-holders"
+    },
+    {
+      "id": "nsw-sydney-desalination-prices-written-2026",
+      "title": "Sydney Desalination Plant price review: written submissions",
+      "jurisdiction": "nsw",
+      "participationLevel": "state",
+      "kind": "government consultation",
+      "body": "Independent Pricing and Regulatory Tribunal",
+      "place": "New South Wales",
+      "status": "open",
+      "purpose": "Comment on the Issues Paper and Sydney Desalination Plant pricing proposal for prices applying from 1 July 2027.",
+      "method": "Use the official IPART submission route. The 8 December deadline applies to other stakeholders; the separate deadline for Sydney Desalination Plant itself was 24 November. The public hearing on 15 December is a different participation method.",
+      "opens": null,
+      "deadline": {
+        "date": "2026-12-08",
+        "time": null,
+        "timezone": null,
+        "precision": "date",
+        "note": "No closing hour or timezone is printed."
+      },
+      "eligibility": "Customers and interested stakeholders are invited to comment on the Issues Paper and the published pricing proposal.",
+      "disclosure": "The linked IPART page opens an OpenForms response tool. Its detailed collection statement and publication/confidentiality options were not readable in the inspected wrapper; check those conditions before responding.",
+      "sourceUrl": "https://www.ipart.nsw.gov.au/review/water-metro-pricing/sydney-desalination-prices-1-july-2027",
+      "checked": "2026-12-04",
+      "verification": "The specific official invitation and linked public response page were read through ordinary native HTTPS on 4 December 2026. No response, registration, consent or contact occurred. Both the current IPART review body and NSW invitation explicitly give 8 December for stakeholder written submissions. The 15 December catalogue date belongs to a separately advertised public hearing.",
+      "sources": [
+        {
+          "url": "https://www.ipart.nsw.gov.au/review/water-metro-pricing/sydney-desalination-prices-1-july-2027",
+          "title": "Official IPART price-review invitation",
+          "access": "Ordinary native HTTPS 200 on 4 December 2026",
+          "supports": "Written deadline, scope, audience and separate hearing date"
+        },
+        {
+          "url": "https://www.nsw.gov.au/have-your-say/sydney-desalination-plant-water-prices",
+          "title": "NSW Government referral invitation",
+          "access": "Ordinary native HTTPS 200 on 4 December 2026",
+          "supports": "8 December written deadline and 15 December hearing"
+        },
+        {
+          "url": "https://www.ipart.nsw.gov.au/Home/Reviews/Lodge-a-submission?openforms_id=922debf9-0915-463b-bee1-55ae0c82f644&timeline_id=20645&cta_type=have_your_say",
+          "title": "Official submission-route wrapper",
+          "access": "Ordinary native HTTPS 200 on 4 December 2026",
+          "supports": "Public link to OpenForms; detailed form notice unverified"
+        }
+      ],
+      "parliamentary": false,
+      "groups": [],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": [],
+      "uncertaintyFields": [
+        "disclosure"
+      ],
+      "uncertaintyReason": "Only the specifically described invitation and readable conditions were checked. Unpublished timezone and unread form-specific conditions are not inferred."
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
