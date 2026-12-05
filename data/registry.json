@@ -82317,6 +82317,60 @@
       "connections": [],
       "priority": 0,
       "relatedLinks": []
+    },
+    {
+      "id": "nt-aerodrome-flood-resilience-study-2026",
+      "title": "NT aerodrome flood resilience study feedback",
+      "jurisdiction": "nt",
+      "participationLevel": "state",
+      "kind": "government consultation",
+      "body": "Northern Territory Department of Logistics and Infrastructure",
+      "place": "Northern Territory",
+      "status": "open",
+      "purpose": "Share local knowledge, insights and data about flooding impacts at 68 NT aerodromes to inform a planning study and priorities for future flood-resilience infrastructure. The invitation states that no implementation funding is currently committed.",
+      "method": "Use the official project page's Have Your Say interactive-map link to drop a pin and comment about flooding and aerodrome use. The project lists a contact for assistance; the map controls were not operable in the read-only text response.",
+      "opens": "2026-10-19",
+      "deadline": {
+        "date": "2026-12-18",
+        "time": null,
+        "timezone": null,
+        "precision": "date",
+        "note": "The invitation prints a closing date without an hour or timezone."
+      },
+      "eligibility": "The department seeks local knowledge from people and communities who use or know the aerodromes. No specific residency, age or organisation-only restriction is printed in the invitation.",
+      "disclosure": "The project says study responses will be treated confidentially and reported with de-identification wherever possible, but comments and chosen usernames placed on the interactive map are publicly readable. Do not include personal or restricted cultural information. The project says disclosure of traditional knowledge does not transfer ownership and publication or secondary use of ICIP/cultural information requires prior approval. The portal privacy policy also covers engagement and usage data.",
+      "sourceUrl": "https://haveyoursay.nt.gov.au/aerodrome-flood-resilience-study",
+      "sourceDateChecked": "2026-12-04",
+      "checked": "2026-12-04",
+      "verification": "Fresh official project and public response-page bodies were read on 4 December 2026 using ordinary HTTPS. No response was entered or submitted. The check verifies the invitation and displayed participation conditions, not end-to-end form operation. The primary page was last updated 2 December 2026. Native public HTML exposes the map title/permalink and linked map tab, but the functional map and any later collection screens were not inspected.",
+      "sources": [
+        {
+          "url": "https://haveyoursay.nt.gov.au/aerodrome-flood-resilience-study",
+          "title": "Official aerodrome study invitation",
+          "access": "Ordinary native HTTPS 200 body directly read on 4 December 2026",
+          "supports": "19 October to 18 December consultation, purpose, map method and specific confidentiality/cultural-information conditions",
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://haveyoursay.nt.gov.au/aerodrome-flood-resilience-study?tool=map#tool_tab",
+          "title": "Official linked map tab",
+          "access": "Ordinary native HTTPS 200 body directly read on 4 December 2026",
+          "supports": "Public link and embedded map title/permalink; interactive controls not rendered",
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://haveyoursay.nt.gov.au/privacy",
+          "title": "NT portal privacy policy",
+          "access": "Ordinary native HTTPS 200 body directly read on 4 December 2026",
+          "supports": "Profile, engagement and usage data collection and analysis",
+          "checked": "2026-12-04"
+        }
+      ],
+      "parliamentary": false,
+      "groups": [],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": []
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
