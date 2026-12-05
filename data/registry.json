@@ -703,7 +703,7 @@
       "body": "Minjerribah Wildlife Veterinary and Conservation Foundation (organiser)",
       "place": "Ganaba, 100 East Coast Road, Goompi / Dunwich, Minjerribah",
       "kind": "Community training; not an inquiry",
-      "status": "upcoming",
+      "status": "unverified",
       "purpose": "Learn practical skills for local reptile and frog rescue and rehabilitation.",
       "method": "Reserve a free place through the organiser's course listing; current seat availability was not verified.",
       "event": {
@@ -729,12 +729,19 @@
           "title": "Official inquiry or participation invitation",
           "access": "Primary source reviewed; any unresolved field is noted above",
           "supports": "Purpose, responsible body, participation route and source-specific conditions"
+        },
+        {
+          "url": "https://www.mwvcf.org.au/",
+          "title": "Organiser homepage current-status follow-up",
+          "access": "Ordinary native HTTPS 200 on 4 December 2026",
+          "supports": "Training described as available soon; current invitation, reschedule and booking not verified",
+          "checked": "2026-12-04"
         }
       ],
       "sourceLimit": "The overview was readable; the linked individual product page returned a cache miss. Do not claim seats are still available.",
       "checked": "2026-11-06",
       "jurisdiction": "qld",
-      "verification": "Direct primary-source page reviewed; The overview was readable; the linked individual product page returned a cache miss. Do not claim seats are still available.",
+      "verification": "Direct primary-source page reviewed; The overview was readable; the linked individual product page returned a cache miss. Do not claim seats are still available. Scoped current-status attempt on 4 December 2026: the native 200 organiser homepage has no current 14 November course invitation and says training will be available soon. This does not verify that the earlier event occurred, was cancelled, or was rescheduled. The original 6 November check, advertised event and conditions are retained as historical evidence.",
       "parliamentary": false,
       "groups": [
         "homelands"
@@ -743,7 +750,9 @@
       "connections": [],
       "priority": 0,
       "statusNote": "Event: 2026-11-14; 09:00–16:00. Times are published, but no explicit timezone is shown. Queensland local AEST is an inference.",
-      "relatedLinks": []
+      "relatedLinks": [],
+      "statusChecked": "2026-12-04",
+      "uncertaintyReason": "The earlier advertised 14 November window has elapsed. The current organiser homepage says training will be available soon but gives no current invitation, reschedule or booking for this course. Occurrence and cancellation remain unverified."
     },
     {
       "id": "redland-visitor-experience-feedback",
