@@ -82470,6 +82470,69 @@
           "title": "Official Beetaloo EP117 comment form"
         }
       ]
+    },
+    {
+      "id": "nt-sill80-ilmenite-mining-licence-comments-2026",
+      "title": "SILL80 Ilmenite Project licence comments",
+      "jurisdiction": "nt",
+      "participationLevel": "state",
+      "kind": "government consultation",
+      "body": "Northern Territory Department of Lands, Planning and Environment, Mining Division",
+      "place": "Northern Territory",
+      "status": "open",
+      "purpose": "Comment on the advertised tailored-condition environmental mining licence application for SILL80 Ilmenite Project by Australian Ilmenite Resources Pty Ltd.",
+      "method": "Read the linked application document, then use the named official public comment form. If the form is inaccessible, the invitation accepts email comments to Mineralinfo.DLPE@nt.gov.au or post to Executive Director Mining, Mining Division, Department of Lands, Planning and Environment, PO Box 3675, Darwin NT 0801 before the closing date.",
+      "opens": "2026-11-30",
+      "deadline": {
+        "date": "2027-01-14",
+        "time": null,
+        "timezone": null,
+        "precision": "date",
+        "note": "The invitation prints a closing date without an hour or timezone."
+      },
+      "eligibility": "Public comments are invited. The application must be read before commenting; no age, residency or organisation-only restriction is printed.",
+      "disclosure": "The invitation says information in public submissions will be published unless confidentiality is requested. The form requires a given name, offers a name/contact-details confidentiality checkbox and warns that submissions may still be disclosed under the Information Act 2002 or as required by law. The displayed form accepts comments and an optional attachment up to 5 MB. No guarantee of confidentiality is inferred.",
+      "sourceUrl": "https://haveyoursay.nt.gov.au/mining-applications-under-assessment",
+      "sourceDateChecked": "2026-12-04",
+      "checked": "2026-12-04",
+      "verification": "Fresh official project and public response-page bodies were read on 4 December 2026 using ordinary HTTPS. No response was entered or submitted. The check verifies the invitation and displayed participation conditions, not end-to-end form operation. The exact project row in the exhibition table supplies the opening and closing dates; the named current response form verifies the separate invitation. The application download route returned an HTML download notice, so its technical PDF contents were not read.",
+      "sources": [
+        {
+          "url": "https://haveyoursay.nt.gov.au/mining-applications-under-assessment",
+          "title": "Official mining applications invitation and exhibition table",
+          "access": "Ordinary native HTTPS 200 body directly read on 4 December 2026",
+          "supports": "Exact named project/operator, exhibition dates and public comment methods",
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://haveyoursay.nt.gov.au/mining-applications-under-assessment/surveys/title31111111111111211111211111111121111",
+          "title": "Official named licence comment form",
+          "access": "Ordinary native HTTPS 200 body directly read on 4 December 2026",
+          "supports": "Named current form and publication/confidentiality conditions",
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://haveyoursay.nt.gov.au/97376/widgets/455328/documents/336669",
+          "title": "Official application document route",
+          "access": "Ordinary native HTTPS 200 HTML download notice read on 4 December 2026; response was not PDF bytes",
+          "supports": "Named document download notice; PDF contents not retrieved",
+          "checked": "2026-12-04"
+        }
+      ],
+      "parliamentary": false,
+      "groups": [],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": [
+        {
+          "url": "https://haveyoursay.nt.gov.au/mining-applications-under-assessment/surveys/title31111111111111211111211111111121111",
+          "title": "Official project comment form"
+        },
+        {
+          "url": "https://haveyoursay.nt.gov.au/97376/widgets/455328/documents/336669",
+          "title": "Application document download"
+        }
+      ]
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
