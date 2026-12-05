@@ -82533,6 +82533,55 @@
           "title": "Application document download"
         }
       ]
+    },
+    {
+      "id": "qld-annual-report-2025-26-feedback-survey",
+      "title": "Queensland annual report 2025-26 feedback survey",
+      "jurisdiction": "qld",
+      "participationLevel": "state",
+      "kind": "government feedback survey",
+      "body": "Queensland Government",
+      "place": "QLD",
+      "status": "open",
+      "purpose": "Help improve Queensland Government annual reports so readers can use them effectively.",
+      "method": "Use the official online survey. It requires JavaScript; question fields and operation did not render in the reviewed HTML.",
+      "opens": null,
+      "deadline": {
+        "date": null,
+        "time": null,
+        "timezone": null,
+        "precision": "month",
+        "label": "June 2027",
+        "note": "The current official listing prints June 2027 only. No exact day, hour or timezone is inferred."
+      },
+      "eligibility": "Annual-report readers are invited. Additional survey requirements remain unverified.",
+      "disclosure": "Comments are voluntary and may be published or transmitted outside Australia, subject to moderation. Names/contact details will not be published; sharing requires consent. The notice limits use to this consultation.",
+      "sourceUrl": "https://www.qld.gov.au/government/engage/have-your-say/annual-report-202526-feedback-survey",
+      "callUrl": "https://www.qld.gov.au/government/engage/have-your-say/have-your-say-asset-listing-version/newsthing/annual-report-2025-26-feedback-survey",
+      "sourceDateChecked": "2026-12-04",
+      "checked": "2026-12-04",
+      "verification": "The current listing, linked invitation and privacy notice returned ordinary PowerShell HTTPS 200 on 4 December. Only a loading shell exposes the survey controls; no response was entered.",
+      "sources": [
+        {
+          "url": "https://www.qld.gov.au/government/engage/have-your-say/have-your-say-asset-listing-version/newsthing/annual-report-2025-26-feedback-survey",
+          "title": "Official current survey listing",
+          "access": "Native PowerShell HTTPS 200 directly read",
+          "supports": "Separate 2025-26 round and month-only close",
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.qld.gov.au/government/engage/have-your-say/annual-report-202526-feedback-survey",
+          "title": "Official annual-report survey invitation",
+          "access": "Native PowerShell HTTPS 200 directly read",
+          "supports": "Purpose, JavaScript requirement and publication/privacy conditions",
+          "checked": "2026-12-04"
+        }
+      ],
+      "parliamentary": false,
+      "groups": [],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": []
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
