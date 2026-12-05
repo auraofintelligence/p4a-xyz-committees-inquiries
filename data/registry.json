@@ -82371,6 +82371,53 @@
       "connections": [],
       "priority": 0,
       "relatedLinks": []
+    },
+    {
+      "id": "nt-red-tape-portal-continuing-feedback",
+      "title": "Northern Territory Red Tape Portal feedback",
+      "jurisdiction": "nt",
+      "participationLevel": "state",
+      "kind": "continuing government feedback route",
+      "body": "Northern Territory Department of Treasury and Finance",
+      "place": "Northern Territory",
+      "status": "ongoing",
+      "purpose": "Report complex, duplicated, outdated or difficult government regulations, requirements, forms and processes, including costs, delays and suggestions for improvement.",
+      "method": "Use the official Complete a submission form. Its first screen displays the collection notice and requires consent before continuing. The invitation says a submission generally takes about ten minutes; later form screens and submission were not tested.",
+      "opens": null,
+      "deadline": {
+        "date": null,
+        "time": null,
+        "timezone": null,
+        "precision": "none",
+        "note": "No fixed closing date is printed; this is a continuing feedback route."
+      },
+      "eligibility": "Anyone identifying an issue or an opportunity to improve government requirements or processes may contribute, including individuals, businesses, industry associations and community or advocacy organisations.",
+      "disclosure": "The form permits anonymous feedback. Treasury and Finance collects personal information to record, assess and investigate the submission and may refer it to the appropriate agency. Without contact details it cannot seek clarification or provide updates. The notice says other disclosure requires consent or legal authority. Every submission is reviewed, but the project does not promise an individual response.",
+      "sourceUrl": "https://haveyoursay.nt.gov.au/ntredtapeportal",
+      "sourceDateChecked": "2026-12-04",
+      "checked": "2026-12-04",
+      "verification": "Fresh official project and public response-page bodies were read on 4 December 2026 using ordinary HTTPS. No response was entered or submitted. The check verifies the invitation and displayed participation conditions, not end-to-end form operation.",
+      "sources": [
+        {
+          "url": "https://haveyoursay.nt.gov.au/ntredtapeportal",
+          "title": "Official Red Tape Portal invitation",
+          "access": "Ordinary native HTTPS 200 body directly read on 4 December 2026",
+          "supports": "Continuing purpose, eligible contributors, review/referral and response limits",
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://haveyoursay.nt.gov.au/ntredtapeportal/surveys/what-type-of-red-tape-issue-are-you-being-reporting",
+          "title": "Official Red Tape submission form",
+          "access": "Ordinary native HTTPS 200 body directly read on 4 December 2026",
+          "supports": "Required collection-notice consent and anonymous/contact/disclosure conditions",
+          "checked": "2026-12-04"
+        }
+      ],
+      "parliamentary": false,
+      "groups": [],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": []
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
