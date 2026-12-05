@@ -82142,6 +82142,51 @@
       "connections": [],
       "priority": 0,
       "relatedLinks": []
+    },
+    {
+      "id": "wa-cooljarloo-osprey-additional-information-2026",
+      "title": "Cooljarloo Osprey expansion additional-information review",
+      "jurisdiction": "wa",
+      "participationLevel": "state",
+      "kind": "government consultation",
+      "body": "Environmental Protection Authority, Western Australia",
+      "place": "Near Cataby, Shire of Dandaragan, Western Australia",
+      "status": "open",
+      "purpose": "Make a public submission on the Cooljarloo Mineral Sands Project Osprey Expansion environmental review. This separate round is labelled Additional Information and concerns expansion through the Osprey satellite pit.",
+      "method": "Use the linked online submission form, which permits Word or PDF attachments under 8 MB. Alternatively post to the EPA Chair, Locked Bag 10, Joondalup DC WA 6919, or deliver to EPA, Prime House, 8 Davidson Terrace, Joondalup WA 6027.",
+      "opens": "2026-11-30",
+      "deadline": {
+        "date": "2027-01-11",
+        "time": null,
+        "timezone": null,
+        "precision": "date",
+        "note": "The invitation requires public submissions to be received by 11 January 2027. No closing hour or timezone is printed."
+      },
+      "eligibility": "The invitation identifies the audience as the public. No additional age or residence restriction appears on the reviewed invitation or first response page.",
+      "disclosure": "The first response-page consent says comments will be provided to the proponent for a response. Specifically request confidentiality for any material including name or contact details. A request does not automatically prevent disclosure under freedom of information law, for procedural fairness or under other applicable law.",
+      "sourceUrl": "https://consultation.epa.wa.gov.au/open-for-submissions/cooljarloo-mineral-sands-osprey-add-info/",
+      "submissionUrl": "https://consultation.epa.wa.gov.au/open-for-submissions/cooljarloo-mineral-sands-osprey-add-info/consultation/intro/",
+      "checked": "2026-12-04",
+      "verification": "The specific additional-information invitation and first submission page returned native HTTPS 200 and were read on 4 December. The public finder lists this open round separately from referral comment rounds. Only the first response page was read, no response was sent, and the underlying environmental review documents were not substantively audited.",
+      "sources": [
+        {
+          "url": "https://consultation.epa.wa.gov.au/open-for-submissions/cooljarloo-mineral-sands-osprey-add-info/",
+          "title": "Official EPA Osprey Expansion additional-information invitation",
+          "access": "native HTTPS 200 directly read",
+          "supports": "Specific round, scope, public audience, dates and online/post/delivery methods"
+        },
+        {
+          "url": "https://consultation.epa.wa.gov.au/open-for-submissions/cooljarloo-mineral-sands-osprey-add-info/consultation/intro/",
+          "title": "Official first submission-form page",
+          "access": "native HTTPS 200 directly read; no response entered",
+          "supports": "Optional Word/PDF attachments under 8 MB, proponent disclosure and confidentiality limits"
+        }
+      ],
+      "parliamentary": false,
+      "groups": [],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": []
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
