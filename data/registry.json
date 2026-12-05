@@ -82053,6 +82053,50 @@
         "disclosure"
       ],
       "uncertaintyReason": "Unconfirmed fields are identified in the method, deadline and disclosure notes. Unprinted times/timezones and unread response-tool conditions are not inferred."
+    },
+    {
+      "id": "nsw-local-area-pedestrian-planning-trial-2026",
+      "title": "Local Area Pedestrian Planning trial and comment",
+      "jurisdiction": "nsw",
+      "participationLevel": "state",
+      "kind": "government consultation",
+      "body": "Transport for NSW",
+      "place": "New South Wales",
+      "status": "open",
+      "purpose": "Test and comment on the Local Area Pedestrian Planning Interim Practice Note, its walking principles, methodology and practical application.",
+      "method": "Review and test the Practice Note, then use the project's feedback route. The invitation encourages practitioner contact with the Active Transport team; the detailed response-tool operation was not independently confirmed.",
+      "opens": null,
+      "deadline": {
+        "date": null,
+        "time": null,
+        "timezone": null,
+        "precision": "unknown",
+        "note": "The specific invitation gives a twelve-month trial-and-comment period until August 2027. The catalogue has 20 August, but an exact day or hour was not confirmed in the specific body."
+      },
+      "eligibility": "Councils, practitioners and other stakeholders are encouraged to review and test the guidance.",
+      "disclosure": "The project collection notice says DCS and the responsible agency use supplied details and feedback for the consultation, may share them with DCS Data Analytics Centre and Customer Insights for cross-consultation analysis, and store that analysis securely in Australia. Participation is voluntary; access and correction rights are described. Feedback may be reported in summary or de-identified form and the specific notice says personal information will not be published.",
+      "sourceUrl": "https://www.nsw.gov.au/have-your-say/local-area-pedestrian-planning",
+      "checked": "2026-12-04",
+      "verification": "The named official invitation was read through ordinary native HTTPS on 4 December 2026 after enumeration of the public NSW finder. Only this contribution round is represented; no approval, final listing, operational road change, attendance or completed event is inferred. Literal dates, times and source conflicts are preserved.",
+      "sources": [
+        {
+          "url": "https://www.nsw.gov.au/have-your-say/local-area-pedestrian-planning",
+          "title": "Specific official NSW Government invitation",
+          "access": "Ordinary native HTTPS 200 on 4 December 2026",
+          "supports": "Named invitation, scope, method, eligibility and literal deadline or stated uncertainty"
+        }
+      ],
+      "parliamentary": false,
+      "groups": [],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": [],
+      "uncertaintyFields": [
+        "opens",
+        "deadline.date",
+        "method"
+      ],
+      "uncertaintyReason": "Unconfirmed fields are identified in the method, deadline and disclosure notes. Unprinted times/timezones and unread response-tool conditions are not inferred."
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
