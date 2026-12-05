@@ -82187,6 +82187,58 @@
       "connections": [],
       "priority": 0,
       "relatedLinks": []
+    },
+    {
+      "id": "sa-davies-road-subdivision-native-vegetation-2026",
+      "title": "Davies Road subdivision native-vegetation clearance comments",
+      "jurisdiction": "sa",
+      "participationLevel": "state",
+      "kind": "government consultation",
+      "body": "Native Vegetation Council, South Australia",
+      "place": "Pelican Lagoon, Kangaroo Island, South Australia",
+      "status": "open",
+      "purpose": "Provide local knowledge and views on the native-vegetation clearance application listed as Davies Road - Subdivision, for consideration by the Native Vegetation Council. The linked report concerns Lot 5 Davies Road, Pelican Lagoon.",
+      "method": "Identify the application in the linked official submission template. Email the completed form to nvc@sa.gov.au or post to Native Vegetation Branch, GPO Box 1047, Adelaide SA 5001. Late submissions may not be considered.",
+      "opens": null,
+      "deadline": {
+        "date": "2026-12-31",
+        "time": null,
+        "timezone": null,
+        "precision": "date",
+        "note": "The current open-consultation table gives this date without a closing hour or timezone. No opening date is derived from the general 28-day process."
+      },
+      "eligibility": "Any person can make a written representation about the clearance application. The specific application is listed in the current open-consultation table.",
+      "disclosure": "The Council receives the full submission including contributor details. The hub says contributors can request anonymity if copies are requested. The template says some or all of a submission may be supplied to the applicant or public on request while personal information is withheld. These statements do not promise that the submission itself is confidential.",
+      "sourceUrl": "https://www.environment.sa.gov.au/topics/native-vegetation/have-your-say-and-report-concerns/native-vegetation-consultations",
+      "callUrl": "https://cdn.environment.sa.gov.au/environment/docs/DEW_Native-Vegetation-Consultations_Davies-Road-Subdivision.pdf",
+      "guidanceUrl": "https://cdn.environment.sa.gov.au/environment/docs/Native-vegetation-submission-form.docx",
+      "checked": "2026-12-04",
+      "verification": "The current official open-consultation table returned native HTTPS 200 on 4 December and lists this named application due 31 December. The official DOCX submission template was freshly read in memory. The linked application PDF was text-extracted to distinguish the site and round; no visual layout verification or assessment of environmental merits is claimed. The retrieved web-reader table, labelled crawled today, omits both Davies Road entries; the native table supplies the current evidence.",
+      "sources": [
+        {
+          "url": "https://www.environment.sa.gov.au/topics/native-vegetation/have-your-say-and-report-concerns/native-vegetation-consultations",
+          "title": "Official current native-vegetation consultation table",
+          "access": "native HTTPS 200 directly read",
+          "supports": "Separate named open application, date-only deadline and general method/anonymity instructions"
+        },
+        {
+          "url": "https://cdn.environment.sa.gov.au/environment/docs/Native-vegetation-submission-form.docx",
+          "title": "Official native-vegetation submission template",
+          "access": "native HTTPS 200; DOCX text read in memory",
+          "supports": "Any-person written representation, email/post route and disclosure notice"
+        },
+        {
+          "url": "https://cdn.environment.sa.gov.au/environment/docs/DEW_Native-Vegetation-Consultations_Davies-Road-Subdivision.pdf",
+          "title": "Specific Davies Road subdivision application report",
+          "access": "native HTTPS 200; PDF text extracted only",
+          "supports": "Distinguishes the named application and Lot 5 site; no visual or environmental-merits review"
+        }
+      ],
+      "parliamentary": false,
+      "groups": [],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": []
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
