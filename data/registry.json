@@ -81904,6 +81904,48 @@
         "disclosure"
       ],
       "uncertaintyReason": "Unconfirmed fields are identified in the method, deadline and disclosure notes. Unprinted times/timezones and unread response-tool conditions are not inferred."
+    },
+    {
+      "id": "nsw-clarence-river-water-sharing-plan-2026",
+      "title": "Draft Clarence River Water Sharing Plan",
+      "jurisdiction": "nsw",
+      "participationLevel": "state",
+      "kind": "government consultation",
+      "body": "NSW Department of Climate Change, Energy, the Environment and Water",
+      "place": "Clarence River catchment, New South Wales",
+      "status": "open",
+      "purpose": "Comment on the draft replacement plan and water-sharing rules for Clarence River unregulated and alluvial water sources.",
+      "method": "Email water.enquiries@dcceew.nsw.gov.au or post comments to the plan team at Locked Bag 5022, Parramatta NSW 2124. The listed November/early-December information sessions are historical and are not promoted here as upcoming.",
+      "opens": "2026-11-11",
+      "deadline": {
+        "date": "2027-03-05",
+        "time": "17:00",
+        "timezone": null,
+        "precision": "date-time-zone-unconfirmed",
+        "note": "The specific invitation prints a closing time without a timezone."
+      },
+      "eligibility": "Local communities, water users, interest groups, businesses and other interested parties are invited.",
+      "disclosure": "Publication, confidentiality and detailed response-tool collection conditions were not confirmed from the readable invitation. Check the official response notice before contributing.",
+      "sourceUrl": "https://www.nsw.gov.au/have-your-say/draft-clarence-river-water-sharing-plan",
+      "checked": "2026-12-04",
+      "verification": "The named official invitation was read through ordinary native HTTPS on 4 December 2026 after enumeration of the public NSW finder. Only this contribution round is represented; no approval, final listing, operational road change, attendance or completed event is inferred. Literal dates, times and source conflicts are preserved.",
+      "sources": [
+        {
+          "url": "https://www.nsw.gov.au/have-your-say/draft-clarence-river-water-sharing-plan",
+          "title": "Specific official NSW Government invitation",
+          "access": "Ordinary native HTTPS 200 on 4 December 2026",
+          "supports": "Named invitation, scope, method, eligibility and literal deadline or stated uncertainty"
+        }
+      ],
+      "parliamentary": false,
+      "groups": [],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": [],
+      "uncertaintyFields": [
+        "disclosure"
+      ],
+      "uncertaintyReason": "Unconfirmed fields are identified in the method, deadline and disclosure notes. Unprinted times/timezones and unread response-tool conditions are not inferred."
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
