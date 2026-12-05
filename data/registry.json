@@ -78139,18 +78139,18 @@
       },
       "event": {
         "date": "2026-12-09",
-        "startTime": null,
-        "endTime": null,
+        "startTime": "09:30",
+        "endTime": "17:00",
         "timezone": null,
         "venue": "Prince Edward Island Room, ACT Legislative Assembly",
-        "note": "The official schedule is subject to change. The inquiry and hearing index advertise this date with the witness schedule and hours to be announced. No time is inferred."
+        "note": "The official v3 program prints 9:30 am to 5:00 pm without a timezone. The schedule is subject to change."
       },
       "eligibility": "The public may observe the advertised hearing or its webcast. Witness participation is arranged by the committee.",
       "disclosure": "The hearing is publicly streamed. Recordings and transcripts may be published; observation is distinct from providing private evidence.",
       "sourceUrl": "https://www.parliament.act.gov.au/parliamentary-business/in-committees/public-hearings-schedule",
       "sourceDateChecked": "2026-12-02",
       "checked": "2026-12-02",
-      "verification": "Fresh ordinary native 200 hearing index and inquiry bodies were read on 2 December 2026. The hearing is scheduled, not evidence that proceedings have occurred.",
+      "verification": "Fresh ordinary native 200 hearing index and inquiry bodies were read on 2 December 2026. The hearing is scheduled, not evidence that proceedings have occurred. Specific session update on 4 December 2026: native 200 hearing index, inquiry page and newly linked v3 program confirm 9:30 am to 5:00 pm. The one-page program was extracted and visually inspected. The 2 December observation that hours were to be announced is historical; no timezone is inferred. The inquiry still expressly closes the separate written-submission round on 22 November.",
       "parliamentary": true,
       "groups": [],
       "participationLevel": "state",
@@ -78178,15 +78178,41 @@
           "access": "Ordinary native HTTPS 200 body directly read on 2 December 2026",
           "supports": "Public observation and attendance arrangements",
           "checked": "2026-12-02"
+        },
+        {
+          "url": "https://www.parliament.act.gov.au/parliamentary-business/in-committees/public-hearings-schedule",
+          "title": "Official hearing schedule rechecked on 4 December",
+          "access": "Ordinary native HTTPS 200 directly read on 4 December 2026",
+          "supports": "Newly published session hours",
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.parliament.act.gov.au/parliamentary-business/in-committees/committees-11th-assembly/economics,-industry-and-recreation/Inquiry-into-Gambling-Amendment-Bills",
+          "title": "Official inquiry rechecked on 4 December",
+          "access": "Ordinary native HTTPS 200 directly read on 4 December 2026",
+          "supports": "9 December session hours and separate closed written round",
+          "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.parliament.act.gov.au/__data/assets/pdf_file/0011/3174455/EIR-Public-Hearing-Schedule-Inquiry-into-Gambling-Amendment-Bills-9-December-2026-v3.pdf",
+          "title": "Official 9 December v3 public hearing program",
+          "access": "Ordinary native HTTPS 200 directly read on 4 December 2026; one-page program extracted and visually inspected",
+          "supports": "9:30 am start, 5:00 pm advertised finish and room",
+          "checked": "2026-12-04"
         }
       ],
       "relatedLinks": [
         {
           "url": "https://www.parliament.act.gov.au/parliamentary-business/in-committees/committees-11th-assembly/economics,-industry-and-recreation/Inquiry-into-Gambling-Amendment-Bills",
           "title": "Inquiry details and later proceedings"
+        },
+        {
+          "url": "https://www.parliament.act.gov.au/__data/assets/pdf_file/0011/3174455/EIR-Public-Hearing-Schedule-Inquiry-into-Gambling-Amendment-Bills-9-December-2026-v3.pdf",
+          "title": "Public hearing program v3"
         }
       ],
-      "committeeId": "act-committee-economics-2c-industry-and-recreation"
+      "committeeId": "act-committee-economics-2c-industry-and-recreation",
+      "eventChecked": "2026-12-04"
     },
     {
       "id": "nsw-waternsw-health-mou-review-2026",
