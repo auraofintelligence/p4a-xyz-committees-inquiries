@@ -78456,7 +78456,7 @@
       "kind": "government consultation",
       "body": "Transport for NSW",
       "place": "Coniston, New South Wales",
-      "status": "open",
+      "status": "closed",
       "purpose": "Comment on proposed lifts, accessible paths, platform and station facilities, parking, interchange, lighting and wayfinding improvements.",
       "method": "Complete the survey on the official project page, or use the published phone/email feedback routes there.",
       "opens": null,
@@ -78471,13 +78471,19 @@
       "disclosure": "Transport may use feedback in aggregated or de-identified reports. Personal information is not published without consent or a legal requirement. Contact details may be used to clarify feedback, and information may be shared with NSW Customer Service teams for analysis.",
       "sourceUrl": "https://www.nsw.gov.au/have-your-say/coniston-station-accessibility-upgrade",
       "checked": "2026-12-02",
-      "verification": "The specific official invitation and its current linked destination were read through ordinary Windows HTTPS with normal TLS/default headers on 2 December 2026. Only the described participation round is represented; no project approval, completed hearing, consent or broader catalogue coverage is inferred.",
+      "verification": "The specific official invitation and its current linked destination were read through ordinary Windows HTTPS with normal TLS/default headers on 2 December 2026. Only the described participation round is represented; no project approval, completed hearing, consent or broader catalogue coverage is inferred. Scoped 16 December status check: the exact official destination returned native HTTPS 200. The specific project explicitly says consultation is closed and feedback is being reviewed. It describes the 30 November to 13 December concept-design feedback period as past.",
       "sources": [
         {
           "url": "https://www.nsw.gov.au/have-your-say/coniston-station-accessibility-upgrade",
           "title": "Official NSW Government invitation",
           "access": "Ordinary native HTTPS 200, with final destination recorded in evidence",
           "supports": "Purpose, responsible body, participation route, literal deadline and source-specific caveats"
+        },
+        {
+          "url": "https://www.haveyoursay.nsw.gov.au/coniston-station",
+          "title": "Specific official contribution-round closure",
+          "access": "Ordinary native HTTPS 200 on 16 December 2026",
+          "supports": "The specific project explicitly says consultation is closed and feedback is being reviewed. It describes the 30 November to 13 December concept-design feedback period as past."
         }
       ],
       "parliamentary": false,
@@ -78488,7 +78494,9 @@
       "uncertaintyFields": [
         "opens"
       ],
-      "uncertaintyReason": "The opening date was not independently confirmed."
+      "uncertaintyReason": "The opening date was not independently confirmed.",
+      "statusChecked": "2026-12-16",
+      "statusNote": "The specific project explicitly says consultation is closed and feedback is being reviewed. It describes the 30 November to 13 December concept-design feedback period as past."
     },
     {
       "id": "nsw-motorsport-self-regulation-strategy-2026",
