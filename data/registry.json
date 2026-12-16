@@ -82830,6 +82830,68 @@
       "priority": 0,
       "relatedLinks": [],
       "submissionUrl": "https://consultation.epa.wa.gov.au/open-for-submissions/kwinana-reciprocating-engine-facility-per/consultation/intro/"
+    },
+    {
+      "id": "wa-gsi-verification-grc202601-2026",
+      "title": "Gas information verification and reconciliation rule change GRC_2026_01",
+      "jurisdiction": "wa",
+      "participationLevel": "state",
+      "kind": "government consultation",
+      "body": "Western Australian Coordinator of Energy, Energy Policy WA",
+      "place": "Western Australia",
+      "status": "open",
+      "purpose": "Comment on proposed changes to independent verification, physical gas reconciliation, forecast integrity and accountability under the Gas Services Information Rules. This is the first submission period.",
+      "method": "Complete the official GSI Rule Change Submission form and email it to energymarkets@deed.wa.gov.au. The rule-change process also permits post to Energy Policy WA, Attn Director Wholesale Markets, Locked Bag 100, East Perth WA 6892.",
+      "opens": "2026-12-15",
+      "deadline": {
+        "date": "2027-02-12",
+        "time": "17:00",
+        "timezone": "AWST",
+        "precision": "date-time",
+        "note": "The specific official call explicitly states 5 pm AWST. The extended summer-holiday submission period is already incorporated in this cutoff."
+      },
+      "eligibility": "The notice invites interested stakeholders. No additional residence or organisational restriction is stated in the reviewed notice or submission form.",
+      "disclosure": "Project-specific publication and confidentiality rules were not established in the reviewed notice, process page or submission form. The form requests contributor contact details; confirm disclosure arrangements before providing sensitive information.",
+      "sourceUrl": "https://www.wa.gov.au/government/document-collections/rule-change-grc202601",
+      "checked": "2026-12-16",
+      "verification": "The specific official page and relevant notice/form text were read on 16 December 2026. Native HTTPS 200 supplies the current first-round invitation and exact AWST deadline. PDF text was extracted without visual-layout assurance; no submission was sent. Future report or second-round milestones are not treated as current invitations.",
+      "sources": [
+        {
+          "url": "https://www.wa.gov.au/government/document-collections/rule-change-grc202601",
+          "title": "Specific current Energy Policy WA invitation",
+          "access": "native HTTPS 200 directly read on 16 December 2026",
+          "supports": "Open first submission period and explicit AWST cutoff"
+        },
+        {
+          "url": "https://www.wa.gov.au/system/files/2026-12/grc_2026_01-rule-change-notice-and-proposal.pdf.pdf",
+          "title": "Official proposal and call for submissions",
+          "access": "native HTTPS 200; relevant PDF text extracted in memory on 16 December 2026",
+          "supports": "Proposal purpose, submission method and stated eligibility/disclosure conditions"
+        },
+        {
+          "url": "https://www.wa.gov.au/government/document-collections/rule-change-process",
+          "title": "Official rule-change process",
+          "access": "native HTTPS 200 directly read on 16 December 2026",
+          "supports": "Interested stakeholder participation and email/post lodgement"
+        },
+        {
+          "url": "https://www.wa.gov.au/system/files/2025-07/gsi_rule_change_submission_form.docx",
+          "title": "GSI submission form",
+          "access": "native HTTPS 200; DOCX text read in memory on 16 December 2026",
+          "supports": "Form fields and email/post routes"
+        }
+      ],
+      "parliamentary": false,
+      "groups": [],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": [],
+      "callUrl": "https://www.wa.gov.au/system/files/2026-12/grc_2026_01-rule-change-notice-and-proposal.pdf.pdf",
+      "guidanceUrl": "https://www.wa.gov.au/government/document-collections/rule-change-process",
+      "uncertaintyFields": [
+        "disclosure"
+      ],
+      "uncertaintyReason": "The invitation, method and deadline are verified. Project-specific publication and confidentiality conditions remain unconfirmed."
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
