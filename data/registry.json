@@ -78145,7 +78145,7 @@
       "kind": "government consultation",
       "body": "Health Infrastructure NSW",
       "place": "North Rothbury, New South Wales",
-      "status": "open",
+      "status": "unverified",
       "purpose": "Comment on the Review of Environmental Factors and design for the proposed ambulance station at 10 Winepress Road, North Rothbury.",
       "method": "Use the Make a submission form on the official project page. The published form configuration does not require registration.",
       "opens": "2026-11-06",
@@ -78160,7 +78160,7 @@
       "disclosure": "Health Infrastructure may publish the submission, contributor name unless withholding is requested, and suburb. Email addresses are retained confidentially for notifications, clarification and subscribed updates.",
       "sourceUrl": "https://www.nsw.gov.au/have-your-say/north-rothbury-ambulance-station",
       "checked": "2026-12-02",
-      "verification": "The specific official invitation and its current linked destination were read through ordinary Windows HTTPS with normal TLS/default headers on 2 December 2026. Only the described participation round is represented; no project approval, completed hearing, consent or broader catalogue coverage is inferred.",
+      "verification": "The specific official invitation and its current linked destination were read through ordinary Windows HTTPS with normal TLS/default headers on 2 December 2026. Only the described participation round is represented; no project approval, completed hearing, consent or broader catalogue coverage is inferred. Scoped 16 December current-acceptance check: The native 200 specific project retains the 5 December 11:59 pm public-exhibition cutoff. Its embedded response configuration still has active status beside the elapsed end date, so current acceptance or a later extension is not confirmed.",
       "sources": [
         {
           "url": "https://www.nsw.gov.au/have-your-say/north-rothbury-ambulance-station",
@@ -78173,7 +78173,13 @@
       "groups": [],
       "connections": [],
       "priority": 0,
-      "relatedLinks": []
+      "relatedLinks": [],
+      "statusChecked": "2026-12-16",
+      "statusNote": "The native 200 specific project retains the 5 December 11:59 pm public-exhibition cutoff. Its embedded response configuration still has active status beside the elapsed end date, so current acceptance or a later extension is not confirmed.",
+      "uncertaintyFields": [
+        "status"
+      ],
+      "uncertaintyReason": "The native 200 specific project retains the 5 December 11:59 pm public-exhibition cutoff. Its embedded response configuration still has active status beside the elapsed end date, so current acceptance or a later extension is not confirmed."
     },
     {
       "id": "wa-balcatta-youth-susd-development-2026",
