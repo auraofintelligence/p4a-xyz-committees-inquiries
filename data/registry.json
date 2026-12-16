@@ -76392,28 +76392,34 @@
       "kind": "government consultation",
       "body": "South Australian Mental Health Commissioner",
       "place": "South Australia",
-      "status": "open",
+      "status": "closed",
       "purpose": "Give feedback on priorities for the Mental Health Commissioner’s next term.",
       "method": "Complete the survey linked by the official YourSAy invitation and submit on the final page.",
       "opens": null,
       "deadline": {
-        "date": null,
+        "date": "2026-11-30",
         "time": null,
         "timezone": null,
-        "precision": "unknown",
-        "note": "The accessible official invitation does not publish a deadline."
+        "precision": "date",
+        "note": "The current specific project date panel supplies 30 November 2026 without a closing hour or timezone. This replaces the previously unknown cutoff."
       },
       "eligibility": "Community members and stakeholders are invited to contribute.",
       "disclosure": "The invitation asks people to leave out names, contact details, clinical records and other identifying information. Individual-response publication terms were not stated.",
       "sourceUrl": "https://yoursay.sa.gov.au/south-australian-mental-health-commissioner-survey-next-term",
-      "checked": "2026-11-18",
-      "verification": "The primary invitation and supporting official sources listed here were checked on 18 November 2026.",
+      "checked": "2026-12-16",
+      "verification": "The primary invitation and supporting official sources listed here were checked on 18 November 2026. Scoped 16 December 2026 native HTTPS 200 check (previous record check 2026-11-18): The specific native project supplies a 30 November cutoff and now marks Open as complete and Under Review as active, expressly stating that contributions are closed for evaluation and review. This closes the survey contribution round without asserting a final Commissioner appointment or policy outcome.",
       "sources": [
         {
           "url": "https://yoursay.sa.gov.au/south-australian-mental-health-commissioner-survey-next-term",
           "title": "Official YourSAy survey invitation",
           "access": "directly read",
           "supports": "Scope, contributors, survey instructions and privacy guidance"
+        },
+        {
+          "url": "https://yoursay.sa.gov.au/south-australian-mental-health-commissioner-survey-next-term",
+          "title": "Specific official contribution-round closure",
+          "access": "native HTTPS 200 directly read on 16 December 2026",
+          "supports": "The specific native project supplies a 30 November cutoff and now marks Open as complete and Under Review as active, expressly stating that contributions are closed for evaluation and review. This closes the survey contribution round without asserting a final Commissioner appointment or policy outcome."
         }
       ],
       "parliamentary": false,
@@ -76421,10 +76427,7 @@
       "connections": [],
       "priority": 0,
       "relatedLinks": [],
-      "uncertaintyFields": [
-        "deadline"
-      ],
-      "uncertaintyReason": "The invitation is current. A closing date or time was not verified."
+      "statusNote": "The specific native project supplies a 30 November cutoff and now marks Open as complete and Under Review as active, expressly stating that contributions are closed for evaluation and review. This closes the survey contribution round without asserting a final Commissioner appointment or policy outcome."
     },
     {
       "id": "qld-the-wave-rail-environment-report-2026",
