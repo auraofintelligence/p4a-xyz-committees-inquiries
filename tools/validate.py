@@ -12,6 +12,31 @@ import xml.etree.ElementTree as ET
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/'_site'
 
+class ArtifactPaths:
+    """Cache path metadata only for one validation of a fixed artifact tree."""
+    def __init__(self,root):
+        self._resolved={};self._directories={};self._files={}
+        self._root=root
+
+    @property
+    def root(self):
+        return self.resolve(self._root)
+
+    def resolve(self,path):
+        key=str(path)
+        if key not in self._resolved:self._resolved[key]=path.resolve()
+        return self._resolved[key]
+
+    def is_dir(self,path):
+        key=str(path)
+        if key not in self._directories:self._directories[key]=path.is_dir()
+        return self._directories[key]
+
+    def is_file(self,path):
+        key=str(path)
+        if key not in self._files:self._files[key]=path.is_file()
+        return self._files[key]
+
 class Page(HTMLParser):
     def __init__(self):
         super().__init__(convert_charrefs=True);self.links=[];self.ids=[];self.h1=0;self.records=[];self.title=False
@@ -66,14 +91,14 @@ class Page(HTMLParser):
                 break
 
 
-def validate_navigation(parsed,pages,committees,records):
+def validate_navigation(parsed,pages,committees,records,paths):
     """Check that task and parliament switches keep a visitor in one scope."""
     def destination(page,link):
         target=urlsplit(link['href'])
         assert not target.scheme and not target.netloc,(page,'Section navigation leaves this P4A section')
-        result=(pages[page].parent/unquote(target.path)).resolve()
-        assert result.is_relative_to(OUT.resolve()),(page,link['href'])
-        if result.is_dir():result/='index.html'
+        result=paths.resolve(pages[page].parent/unquote(target.path))
+        assert result.is_relative_to(paths.root),(page,link['href'])
+        if paths.is_dir(result):result/='index.html'
         return result.relative_to(OUT).as_posix()
     jurisdictions=('federal','qld','nsw','vic','wa','sa','tas','act','nt')
     participation={'federal':'australia/index.html','qld':'queensland/index.html',**{j:'states/'+j+'/index.html' for j in jurisdictions if j not in ('federal','qld')}}
@@ -160,6 +185,7 @@ def source_check_date(value, today, label):
 
 
 def validate():
+    paths=ArtifactPaths(OUT)
     data=json.loads((ROOT/'data/registry.json').read_text(encoding='utf-8'))
     checked=date.fromisoformat(data['checked']);records=data['records'];ids=set()
     today = datetime.now(timezone(timedelta(hours=10))).date()
@@ -265,15 +291,15 @@ def validate():
                 if u.scheme in ('https','http'):external.add(target)
                 continue
             local_links+=1
-            dest=(pages[name].parent/unquote(u.path)).resolve() if u.path else pages[name]
-            assert dest.is_relative_to(OUT.resolve()),(name,target)
-            if dest.is_dir():dest=dest/'index.html'
-            if not dest.is_file():broken.append((name,target));continue
+            dest=paths.resolve(pages[name].parent/unquote(u.path)) if u.path else pages[name]
+            assert dest.is_relative_to(paths.root),(name,target)
+            if paths.is_dir(dest):dest=dest/'index.html'
+            if not paths.is_file(dest):broken.append((name,target));continue
             if u.fragment and dest.suffix=='.html':
                 dest_name=dest.relative_to(OUT).as_posix()
                 if unquote(u.fragment) not in parsed[dest_name].ids:broken.append((name,target))
     assert not broken,broken[:10]
-    validate_navigation(parsed,pages,committees,records)
+    validate_navigation(parsed,pages,committees,records,paths)
     validate_calendars(parsed)
     project_audits=json.loads((ROOT/'data/council-project-audits.json').read_text(encoding='utf8'))['audits']
     assert len({a['councilId'] for a in project_audits})==len(project_audits),'Duplicate project audit'
