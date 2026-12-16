@@ -83104,6 +83104,61 @@
         "detailCoverage"
       ],
       "uncertaintyReason": "The primary invitation and its stated amendment scope are verified; linked planning attachments were not fully reviewed."
+    },
+    {
+      "id": "act-hate-crime-vilification-bill-2026",
+      "title": "Inquiry into Hate Crime and Vilification Legislation Amendment Bill 2026",
+      "jurisdiction": "act",
+      "participationLevel": "state",
+      "kind": "parliamentary inquiry",
+      "parliamentary": true,
+      "groups": [],
+      "body": "Standing Committee on Legal Affairs",
+      "committeeId": "act-committee-legal-affairs",
+      "place": "Australian Capital Territory",
+      "status": "open",
+      "purpose": "Examine the provisions and proposed amendments in the Hate Crime and Vilification Legislation Amendment Bill 2026.",
+      "method": "Email LACommitteeLegal@parliament.act.gov.au (preferred), or post to the named committee, ACT Legislative Assembly, GPO Box 1020, Canberra ACT 2601. Address the specific inquiry terms.",
+      "opens": "2026-12-09",
+      "deadline": {
+        "date": "2027-01-29",
+        "time": "17:00",
+        "timezone": null,
+        "precision": "date-time-zone-unconfirmed",
+        "note": "The specific invitation states 5 pm on 29 January 2027 without a timezone. Reporting dates are separate."
+      },
+      "eligibility": "Any person or organisation may provide relevant evidence prepared for the committee and not published elsewhere. Include name and contact details. Anonymous submissions are not accepted; withholding a name or confidentiality may be requested.",
+      "disclosure": "The specific invitation says submissions may be published with contact details removed. Shared Assembly guidance says accepted submissions and names normally become public, while withholding or confidentiality may be requested for committee consideration. Do not share a submission before the committee accepts and authorises publication.",
+      "sourceUrl": "https://www.parliament.act.gov.au/parliamentary-business/in-committees/committees-11th-assembly/legal-affairs/hate-crime-and-vilification-legislation-amendment-bill-2026",
+      "checked": "2026-12-16",
+      "verification": "The exact official invitation was read from a successful ordinary PowerShell native HTTPS 200 body on 16 December 2026. The linked submission guide was separately read native 200. The linked terms PDF was downloaded native 200 and visually inspected. The primary page gives a 1 April 2027 reporting date while its terms PDF prints 1 April 2026. This report-date conflict does not change the separately stated 29 January 2027 contribution deadline.",
+      "sources": [
+        {
+          "url": "https://www.parliament.act.gov.au/parliamentary-business/in-committees/committees-11th-assembly/legal-affairs/hate-crime-and-vilification-legislation-amendment-bill-2026",
+          "title": "Specific official inquiry invitation",
+          "access": "Ordinary PowerShell native HTTPS 200 on 16 December 2026",
+          "supports": "Terms, responsible committee, explicit open invitation, email/post route, 5 pm 29 January cutoff and publication conditions"
+        },
+        {
+          "url": "https://www.parliament.act.gov.au/get-involved/guides/submissions",
+          "title": "Assembly submission guidance",
+          "access": "Ordinary PowerShell native HTTPS 200 on 16 December 2026",
+          "supports": "Eligibility, contact details, committee acceptance, publication and confidentiality requests"
+        },
+        {
+          "url": "https://www.parliament.act.gov.au/__data/assets/pdf_file/0006/3177627/TOR-Hate-Crime-and-Vilification-Amendment-Bill-2026.pdf",
+          "title": "Specific inquiry terms of reference",
+          "access": "Ordinary PowerShell native HTTPS 200 on 16 December 2026; all relevant pages visually inspected",
+          "supports": "Scope of the Bill inquiry; inconsistent reporting year retained separately"
+        }
+      ],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": [],
+      "uncertaintyFields": [
+        "reportingDate"
+      ],
+      "uncertaintyReason": "The primary page gives a 1 April 2027 reporting date while its terms PDF prints 1 April 2026. This report-date conflict does not change the separately stated 29 January 2027 contribution deadline."
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
