@@ -295,8 +295,9 @@
         "date": null,
         "time": null,
         "timezone": null,
-        "precision": "not-published",
-        "note": "No closing date verified on the inspected page."
+        "precision": "period",
+        "label": "September 2026 to early 2027",
+        "note": "The current project timeline gives this preliminary-feedback period. No exact closing day, hour or timezone is published. The separate statutory consultation is proposed for mid to late 2028."
       },
       "eligibility": "Landowners, residents, businesses, community groups, industry representatives and other stakeholders are invited.",
       "disclosure": "The linked form has its own collection notice; individual publication and confidentiality conditions were not verified. Do not assume a private submission.",
@@ -307,12 +308,19 @@
           "title": "Official inquiry or participation invitation",
           "access": "Primary source reviewed; any unresolved field is noted above",
           "supports": "Purpose, responsible body, participation route and source-specific conditions"
+        },
+        {
+          "url": "https://yoursay.redland.qld.gov.au/redlands-coast-city-plan-1",
+          "title": "Official City Plan project timeline",
+          "access": "Direct native PowerShell HTTPS 200 body read on 16 December 2026",
+          "supports": "Preliminary-feedback period September 2026 to early 2027 and separate proposed statutory consultation mid to late 2028; no precise cutoff.",
+          "checked": "2026-12-16"
         }
       ],
       "islandRelevance": "A current citywide planning route for island concerns. Keep this separate from the concluded Minjerribah Major Amendment 03/21.",
       "checked": "2026-11-06",
       "jurisdiction": "qld",
-      "verification": "Direct primary-source page reviewed",
+      "verification": "Scoped timing review on 16 December 2026: native HTTPS 200 project body retains the preliminary-feedback invitation and now gives September 2026 to early 2027, with separate statutory consultation proposed for mid to late 2028. The linked response form and its collection notice were not refreshed. Previous verification: Direct primary-source page reviewed",
       "parliamentary": false,
       "groups": [
         "homelands"
@@ -340,7 +348,8 @@
           "before": "To work out which laws and public responsibilities touch your circumstances, begin with ",
           "after": " and carry that context into your research."
         }
-      ]
+      ],
+      "scopedReviewChecked": "2026-12-16"
     },
     {
       "id": "redland-council-public-participation",
