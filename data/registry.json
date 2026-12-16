@@ -76237,13 +76237,13 @@
         "time": "23:59",
         "timezone": null,
         "precision": "date-time-zone-unconfirmed",
-        "note": "PlanSA gives 11:59 pm without naming a timezone in the reviewed notice."
+        "note": "PlanSA gives 11:59 pm without naming a timezone in the reviewed notice. The current YourSAy body and Key Dates panel both give 1 February 2027; an active lifecycle sentence instead prints 1 February 2026 after a 1 November 2026 opening. This contradictory year is retained explicitly. The linked PlanSA page returned native 403 during this scoped check."
       },
       "eligibility": "The project invites community members, businesses, industry and government to respond.",
       "disclosure": "The project says published submissions identify contributors and organisations. Personal addresses, email addresses and phone numbers are redacted.",
       "sourceUrl": "https://yoursay.sa.gov.au/innerwest",
-      "checked": "2026-11-18",
-      "verification": "The primary invitation and supporting official sources listed here were checked on 18 November 2026.",
+      "checked": "2026-12-16",
+      "verification": "The primary invitation and supporting official sources listed here were checked on 18 November 2026. Scoped 16 December 2026 check (previous record check 2026-11-18): The specific native YourSAy invitation returned HTTPS 200 and retains open status, methods and disclosure. Its body and Key Dates confirm the retained 1 February 2027 11:59 pm deadline, without timezone, while the active lifecycle sentence prints 2026. That internal source inconsistency is recorded without inventing a new deadline or treating the invitation as closed. Linked PlanSA access is native HTTP 403.",
       "sources": [
         {
           "url": "https://yoursay.sa.gov.au/innerwest",
@@ -76256,6 +76256,12 @@
           "title": "Official PlanSA amendment page",
           "access": "directly read",
           "supports": "Deadline and direct submission route"
+        },
+        {
+          "url": "https://yoursay.sa.gov.au/innerwest",
+          "title": "Current Inner West invitation and conflicting lifecycle sentence",
+          "access": "native HTTPS 200 directly read on 16 December 2026",
+          "supports": "Retained 2027 cutoff, active invitation and explicit internal year inconsistency"
         }
       ],
       "parliamentary": false,
