@@ -84682,6 +84682,50 @@
       "relatedLinks": [],
       "callUrl": "https://cdn.environment.sa.gov.au/environment/docs/DEW_2026-Consultations_Bungama-Infrastructure_PirieBlocksBessNativeVegetationClearanceDataReport-16013539.pdf",
       "guidanceUrl": "https://cdn.environment.sa.gov.au/environment/docs/Native-vegetation-submission-form.docx"
+    },
+    {
+      "id": "sa-north-adelaide-golf-community-amenities-2026",
+      "title": "North Adelaide Public Golf Course community amenity and Park Lands feedback",
+      "jurisdiction": "sa",
+      "participationLevel": "state",
+      "kind": "government consultation",
+      "body": "South Australian Government, Department of the Premier and Cabinet",
+      "place": "North Adelaide, South Australia",
+      "status": "open",
+      "purpose": "Comment on proposed community amenity enhancements and Park Lands improvements associated with the North Adelaide Public Golf Course redevelopment, including park access and shared-use paths.",
+      "method": "Use the survey on the official YourSAy project page. The invitation says only YourSAy feedback will be received and limits participation to one survey per person or organisation.",
+      "opens": "2026-12-16",
+      "deadline": {
+        "date": "2027-01-13",
+        "time": "23:59",
+        "timezone": null,
+        "precision": "date-time-zone-unconfirmed",
+        "note": "The invitation gives 11:59 pm Wednesday 13 January 2027 without naming a timezone."
+      },
+      "eligibility": "The invitation seeks wider-community feedback and permits one response per person or organisation. No additional age or residence restriction appears in the reviewed invitation. General YourSAy terms state interactive users register and under-18 users need parental consent; the exact survey requirements were not tested.",
+      "disclosure": "The project invitation does not provide a separate survey-specific publication/confidentiality notice. General YourSAy privacy terms cover account and response data, public screen names, policy use, and possible overseas technical support access. Do not assume a survey response is confidential.",
+      "sourceUrl": "https://yoursay.sa.gov.au/north-adelaide-public-golf-course-redevelopment-project",
+      "submissionUrl": "https://yoursay.sa.gov.au/north-adelaide-public-golf-course-redevelopment-project",
+      "checked": "2026-12-16",
+      "verification": "The specific official YourSAy invitation returned native HTTPS 200 and was read on 16 December 2026. Its current lifecycle marks Open as active, and opening/closing dates are printed on the specific page. The native YourSAy home links this call among six initially visible current cards. Embedded response-tool fields and any tool-specific privacy notice were not fully rendered or tested, and no account was created or response sent. The homepage Show more state was not enumerated.",
+      "sources": [
+        {
+          "url": "https://yoursay.sa.gov.au/north-adelaide-public-golf-course-redevelopment-project",
+          "title": "Specific official YourSAy invitation",
+          "access": "native HTTPS 200 directly read on 16 December 2026",
+          "supports": "Scope, active open stage, dates, methods and stated disclosure conditions"
+        }
+      ],
+      "parliamentary": false,
+      "groups": [],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": [],
+      "uncertaintyFields": [
+        "response tool",
+        "disclosure"
+      ],
+      "uncertaintyReason": "The specific invitation and its open contribution period are verified. The dynamic response tool and any additional tool-specific conditions were not fully reviewed."
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
