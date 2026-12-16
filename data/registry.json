@@ -75255,10 +75255,10 @@
         "note": "The Commission publishes the date without an hour or timezone."
       },
       "eligibility": "The Commission invites people living in Alice Springs, including both longtime and recent residents.",
-      "disclosure": "The announcement explains how feedback will inform regional planning. It does not specify whether individual responses will be published.",
+      "disclosure": "The exact online survey says Metropolis Research will combine answers with other households, keep them confidential and identify no individual person or household in reports. The displayed survey says it does not ask for identifying or financial information. These are the online tool notice conditions; exact mailed-questionnaire terms were not reviewed.",
       "sourceUrl": "https://haveyoursay.nt.gov.au/alice-springs-regional-land-use-review/news_feed/alice-springs-residents-invited-to-share-what-matters-most-for-the-future",
-      "checked": "2026-12-02",
-      "verification": "Closure-only review on 2 December 2026: the original official news item retains 30 November, and its directly linked native 200 survey tool explicitly says the survey has concluded. This establishes closure of this contribution round, not completion of the land-use review.",
+      "checked": "2026-12-16",
+      "verification": "Closure-only review on 2 December 2026: the original official news item retains 30 November, and its directly linked native 200 survey tool explicitly says the survey has concluded. This establishes closure of this contribution round, not completion of the land-use review. Scoped method and disclosure review on 16 December 2026: the exact native HTTPS 200 online tool still expressly says concluded and its displayed privacy notice supplies the conditions now recorded. The later native HTTPS 200 notice offers limited outstanding mailed returns and a future discussion, recorded separately. No general survey reopening is inferred.",
       "sources": [
         {
           "url": "https://haveyoursay.nt.gov.au/alice-springs-regional-land-use-review/news_feed/alice-springs-residents-invited-to-share-what-matters-most-for-the-future",
@@ -75272,6 +75272,20 @@
           "access": "Ordinary native HTTPS 200 body directly read on 2 December 2026",
           "supports": "Explicit survey-concluded status after the advertised 30 November round",
           "checked": "2026-12-02"
+        },
+        {
+          "url": "https://haveyoursay.nt.gov.au/alice-springs-regional-land-use-review/surveys/alice-springs-liveability-survey",
+          "title": "Exact online survey: continued closure and privacy notice",
+          "access": "Native PowerShell HTTPS 200 body read on 16 December 2026",
+          "supports": "Continued concluded state and specific confidentiality, combined reporting and identification statements.",
+          "checked": "2026-12-16"
+        },
+        {
+          "url": "https://haveyoursay.nt.gov.au/alice-springs-regional-land-use-review/news_feed/thank-you-alice-springs",
+          "title": "Later notice: distinct mailed-return and future discussion methods",
+          "access": "Native PowerShell HTTPS 200 body read on 16 December 2026",
+          "supports": "Separates outstanding mailed returns and future discussion from the closed online round.",
+          "checked": "2026-12-16"
         }
       ],
       "parliamentary": false,
@@ -75280,7 +75294,7 @@
       "priority": 0,
       "relatedLinks": [],
       "statusChecked": "2026-12-02",
-      "statusNote": "The specific survey tool explicitly reports closure; no extension or completion of the wider review is inferred."
+      "statusNote": "The general public online survey remains expressly concluded. A later official notice separately asks original mailed-survey recipients to return outstanding questionnaires as soon as possible and announces an early 2027 Emerging Ideas discussion. Neither reopens this online round."
     },
     {
       "id": "nt-remote-rent-consultation-2026",
