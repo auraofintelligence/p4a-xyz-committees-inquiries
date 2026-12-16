@@ -76278,22 +76278,22 @@
       "kind": "government consultation",
       "body": "South Australian Fire and Emergency Services Commission",
       "place": "South Australia",
-      "status": "open",
+      "status": "closed",
       "purpose": "Help identify actions to recruit, retain, recognise and support emergency services volunteers and reduce barriers to volunteering.",
       "method": "Members of the community can use the YourSAy survey. Current emergency services volunteers have a dedicated survey via their volunteer agency portal.",
       "opens": null,
       "deadline": {
-        "date": null,
-        "time": null,
+        "date": "2026-12-14",
+        "time": "17:00",
         "timezone": null,
-        "precision": "unknown",
-        "note": "The invitation and Q&A do not publish a cutoff. The linked public survey could not be read directly."
+        "precision": "date-time-zone-unconfirmed",
+        "note": "The current specific project date panel supplies 14 December at 5 pm without a named timezone. This replaces the previously unknown cutoff."
       },
       "eligibility": "South Australian community members who do not currently volunteer for CFS, SES or Volunteer Marine Rescue can use the public survey. Former volunteers may respond. Current volunteers should use their agency’s survey.",
       "disclosure": "The official Q&A says the consultation reports overall themes and uses attributed comments only with consent. The survey has its own privacy terms.",
       "sourceUrl": "https://yoursay.sa.gov.au/emergency-services-sector-volunteer-sustainability-strategy",
-      "checked": "2026-11-18",
-      "verification": "The primary invitation and supporting official sources listed here were checked on 18 November 2026.",
+      "checked": "2026-12-16",
+      "verification": "The primary invitation and supporting official sources listed here were checked on 18 November 2026. Scoped 16 December 2026 native HTTPS 200 check (previous record check 2026-11-18): The specific native project supplies a 14 December 5 pm cutoff and now marks Open as complete and Under Review as active, expressly stating that contributions are closed. The community round is archived; the separate current-volunteer portal method is not treated as reopened.",
       "sources": [
         {
           "url": "https://yoursay.sa.gov.au/emergency-services-sector-volunteer-sustainability-strategy",
@@ -76306,6 +76306,12 @@
           "title": "Official consultation questions and answers",
           "access": "directly read",
           "supports": "Eligibility and reporting terms"
+        },
+        {
+          "url": "https://yoursay.sa.gov.au/emergency-services-sector-volunteer-sustainability-strategy",
+          "title": "Specific official contribution-round closure",
+          "access": "native HTTPS 200 directly read on 16 December 2026",
+          "supports": "The specific native project supplies a 14 December 5 pm cutoff and now marks Open as complete and Under Review as active, expressly stating that contributions are closed. The community round is archived; the separate current-volunteer portal method is not treated as reopened."
         }
       ],
       "parliamentary": false,
@@ -76314,10 +76320,9 @@
       "priority": 0,
       "relatedLinks": [],
       "uncertaintyFields": [
-        "deadline",
         "method"
       ],
-      "uncertaintyReason": "The official public invitation and survey link were read. Access to the linked survey and the closing date could not be independently confirmed."
+      "statusNote": "The specific native project supplies a 14 December 5 pm cutoff and now marks Open as complete and Under Review as active, expressly stating that contributions are closed. The community round is archived; the separate current-volunteer portal method is not treated as reopened."
     },
     {
       "id": "sa-green-adelaide-water-activities-policy-2026",
