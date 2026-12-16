@@ -75054,7 +75054,7 @@
       "kind": "government consultation",
       "body": "Maritime Safety Queensland, Department of Transport and Main Roads",
       "place": "Bowen, Queensland",
-      "status": "open",
+      "status": "closed",
       "purpose": "Comment on how the harbour is used, which outcomes matter most, and priorities for planning, design and investigation.",
       "method": "Read the draft and complete the online survey, or send a written submission by email to BHSP@msq.qld.gov.au or by post using the address on the invitation. Drop-in sessions offer information, questions and survey assistance.",
       "opens": "2026-11-16",
@@ -75069,7 +75069,7 @@
       "disclosure": "TMR uses information to inform the project and may contact contributors. Its portal says personal information is only shared with consent or where law permits or requires it. A summary is planned. Publication of individual submissions was not confirmed.",
       "sourceUrl": "https://www.yoursay-projects.tmr.qld.gov.au/BowenStateBoatHarbourMasterPlan",
       "checked": "2026-11-18",
-      "verification": "The primary invitation and supporting official sources listed here were checked on 18 November 2026.",
+      "verification": "Closure-only review on 16 December 2026: The specific invitation says feedback closed on 8 December 2026 and that Maritime Safety Queensland is considering the feedback. Earlier dates, methods, eligibility and disclosure conditions are retained as historical invitation facts. Previous verification: The primary invitation and supporting official sources listed here were checked on 18 November 2026.",
       "sources": [
         {
           "url": "https://www.yoursay-projects.tmr.qld.gov.au/BowenStateBoatHarbourMasterPlan",
@@ -75082,6 +75082,13 @@
           "title": "Queensland Government launch announcement",
           "access": "directly read",
           "supports": "Opening date and public invitation"
+        },
+        {
+          "url": "https://www.yoursay-projects.tmr.qld.gov.au/BowenStateBoatHarbourMasterPlan",
+          "title": "Official project: scoped contribution-round closure",
+          "access": "Direct native PowerShell HTTPS 200 body read on 16 December 2026",
+          "supports": "The specific invitation says feedback closed on 8 December 2026 and that Maritime Safety Queensland is considering the feedback.",
+          "checked": "2026-12-16"
         }
       ],
       "parliamentary": false,
@@ -75099,7 +75106,8 @@
           "label": "10 am to noon, Bowen Neighbourhood Centre, 34–40 Gregory Street, Bowen."
         }
       ],
-      "statusNote": "The dates and times of drop-in sessions are listed separately from the closing deadline. The invitation advises checking the project page before travelling."
+      "statusNote": "The draft Master Plan feedback round is closed. A final plan is expected in early to mid-2027; its adoption is not asserted.",
+      "statusChecked": "2026-12-16"
     },
     {
       "id": "wa-gas-access-funding-regulations-2026",
