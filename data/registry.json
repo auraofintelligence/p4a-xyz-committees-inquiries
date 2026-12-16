@@ -5901,7 +5901,7 @@
       "councilId": "qld-council-1000",
       "kind": "council consultation",
       "body": "Brisbane City Council",
-      "status": "open",
+      "status": "closed",
       "purpose": "Contribute travel experiences and bus-network ideas for proposed Metro corridors, including the eastern corridor to Capalaba.",
       "method": "Complete the official survey linked from the Metro project page.",
       "deadline": {
@@ -5915,7 +5915,7 @@
       "disclosure": "Project-specific collection and publication conditions have not been fully reviewed. Check the notice before contributing; public idea posts may have different visibility from survey responses.",
       "sourceUrl": "https://metro.brisbane.qld.gov.au/brisbane-metro-expansions",
       "checked": "2026-11-07",
-      "verification": "The official current-engagement index and project invitation were directly read on 7 November 2026. Individual response forms were not completed.",
+      "verification": "Closure-only review on 16 December 2026: The specific Council invitation expressly says the citywide survey is now closed and thanks contributors. The business case remains in development. Earlier dates, methods, eligibility and disclosure conditions are retained as historical invitation facts. Previous verification: The official current-engagement index and project invitation were directly read on 7 November 2026. Individual response forms were not completed.",
       "connections": [],
       "priority": 0,
       "groups": [],
@@ -5932,11 +5932,20 @@
           "title": "Your City Your Say current engagement opportunities",
           "supports": "Listed as a current engagement opportunity.",
           "access": "Direct official homepage public page data and browser reviewed"
+        },
+        {
+          "url": "https://metro.brisbane.qld.gov.au/brisbane-metro-expansions",
+          "title": "Official project: scoped contribution-round closure",
+          "access": "Direct native PowerShell HTTPS 200 body read on 16 December 2026",
+          "supports": "The specific Council invitation expressly says the citywide survey is now closed and thanks contributors. The business case remains in development.",
+          "checked": "2026-12-16"
         }
       ],
       "topics": [
         "infrastructure"
-      ]
+      ],
+      "statusNote": "The recorded business-case survey round is closed. Corridor delivery remains subject to the business case, funding and approvals.",
+      "statusChecked": "2026-12-16"
     },
     {
       "id": "brisbane-young-bne-2027-2026",
