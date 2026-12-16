@@ -83591,6 +83591,49 @@
         "disclosure"
       ],
       "uncertaintyReason": "The specific current invitation is confirmed; current response-tool privacy and confidentiality conditions remain incompletely reviewed."
+    },
+    {
+      "id": "nsw-lismore-railway-underbridges-heritage-removal-2026",
+      "title": "Lismore Railway Underbridges heritage-listing removal",
+      "jurisdiction": "nsw",
+      "participationLevel": "state",
+      "kind": "government consultation",
+      "body": "Heritage Council of NSW / Heritage NSW",
+      "place": "Lismore, New South Wales",
+      "status": "open",
+      "purpose": "Comment on the proposed removal of Lismore Railway Underbridges from the State Heritage Register because the item may no longer meet State-significance criteria.",
+      "method": "Use the Comment on listing survey on the official project. This is consultation on a proposal, not an approved listing change.",
+      "opens": null,
+      "deadline": {
+        "date": "2027-02-05",
+        "time": "23:59",
+        "timezone": null,
+        "precision": "date-time-zone-unconfirmed",
+        "note": "The specific invitation prints a closing hour without a timezone."
+      },
+      "eligibility": "Community members and other interested stakeholders may comment.",
+      "disclosure": "DCS and Heritage NSW collect name, email or phone, connection to the item and views for heritage reporting. Information may be shared with DCS analytics teams for cross-consultation analysis and stored securely in Australia. Participation is voluntary; missing requested details may prevent inclusion. Access and correction rights are described. Individual-response publication conditions were not expressly confirmed.",
+      "sourceUrl": "https://www.haveyoursay.nsw.gov.au/lismore-railway-underbridge",
+      "checked": "2026-12-16",
+      "verification": "The specific official invitation and described public collection notice were read through ordinary native HTTPS 200 on 16 December 2026. Publicly embedded page data was read where the platform uses JavaScript. No response, registration, agreement, contact or account creation occurred. Only this contribution round is represented; no decision or completed event is inferred.",
+      "sources": [
+        {
+          "url": "https://www.haveyoursay.nsw.gov.au/lismore-railway-underbridge",
+          "title": "Specific official participation invitation",
+          "access": "Ordinary native HTTPS 200 on 16 December 2026",
+          "supports": "Scope, responsible body, current invitation, method, literal closing date and readable conditions"
+        }
+      ],
+      "parliamentary": false,
+      "groups": [],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": [],
+      "uncertaintyFields": [
+        "opens",
+        "disclosure"
+      ],
+      "uncertaintyReason": "The exact opening date and individual-response publication conditions were not confirmed from the specific readable project. No timezone is printed."
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
