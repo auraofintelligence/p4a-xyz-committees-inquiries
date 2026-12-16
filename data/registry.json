@@ -78602,7 +78602,7 @@
       "kind": "government consultation",
       "body": "Transport for NSW",
       "place": "Hastings River, Port Macquarie, New South Wales",
-      "status": "open",
+      "status": "closed",
       "purpose": "Comment on the environmental review for a proposed ten-year routine maintenance dredging program and sand placement at North Shore Beach.",
       "method": "Use Provide your feedback on the official project page to open the linked response tool.",
       "opens": "2026-11-23",
@@ -78617,13 +78617,19 @@
       "disclosure": "The project-specific conditions for publishing individual responses or contributor details were not confirmed. Review the official collection notice before providing personal information.",
       "sourceUrl": "https://www.nsw.gov.au/have-your-say/port-macquarie-maintenance-dredging",
       "checked": "2026-12-02",
-      "verification": "The specific official invitation and its current linked destination were read through ordinary Windows HTTPS with normal TLS/default headers on 2 December 2026. Only the described participation round is represented; no project approval, completed hearing, consent or broader catalogue coverage is inferred.",
+      "verification": "The specific official invitation and its current linked destination were read through ordinary Windows HTTPS with normal TLS/default headers on 2 December 2026. Only the described participation round is represented; no project approval, completed hearing, consent or broader catalogue coverage is inferred. Scoped 16 December status check: the exact official destination returned native HTTPS 200. The specific project explicitly says consultation is closed and feedback is being reviewed. The retained 5 pm 14 December cutoff remains unchanged.",
       "sources": [
         {
           "url": "https://www.nsw.gov.au/have-your-say/port-macquarie-maintenance-dredging",
           "title": "Official NSW Government invitation",
           "access": "Ordinary native HTTPS 200, with final destination recorded in evidence",
           "supports": "Purpose, responsible body, participation route, literal deadline and source-specific caveats"
+        },
+        {
+          "url": "https://www.haveyoursay.nsw.gov.au/port-macquarie-hastings-river-dredging",
+          "title": "Specific official contribution-round closure",
+          "access": "Ordinary native HTTPS 200 on 16 December 2026",
+          "supports": "The specific project explicitly says consultation is closed and feedback is being reviewed. The retained 5 pm 14 December cutoff remains unchanged."
         }
       ],
       "parliamentary": false,
@@ -78634,7 +78640,9 @@
       "uncertaintyFields": [
         "disclosure"
       ],
-      "uncertaintyReason": "The specific response tool was read, but its project-specific publication conditions were not independently confirmed."
+      "uncertaintyReason": "The specific response tool was read, but its project-specific publication conditions were not independently confirmed.",
+      "statusChecked": "2026-12-16",
+      "statusNote": "The specific project explicitly says consultation is closed and feedback is being reviewed. The retained 5 pm 14 December cutoff remains unchanged."
     },
     {
       "id": "qld-esmeralda-graphite-draft-eis-2026",
