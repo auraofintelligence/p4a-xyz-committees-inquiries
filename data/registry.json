@@ -82892,6 +82892,63 @@
         "disclosure"
       ],
       "uncertaintyReason": "The invitation, method and deadline are verified. Project-specific publication and confidentiality conditions remain unconfirmed."
+    },
+    {
+      "id": "act-controlled-activity-orders-hearing-2027-02-11",
+      "title": "ACT Use of controlled activity orders public hearing",
+      "jurisdiction": "act",
+      "participationLevel": "state",
+      "kind": "parliamentary public hearing",
+      "parliamentary": true,
+      "groups": [],
+      "status": "upcoming",
+      "body": "Standing Committee on Environment and Planning",
+      "committeeId": "act-committee-epc",
+      "place": "Australian Capital Territory",
+      "purpose": "Observe the advertised hearing about the use of controlled activity orders. A hearing listing does not reopen a written-submission round.",
+      "method": "Watch the Assembly public webcast using the official hearing schedule, or attend for public observation under the Assembly visitor guide. Giving evidence requires committee arrangements; this is not an unrestricted speaking invitation.",
+      "deadline": {
+        "date": null,
+        "time": null,
+        "timezone": null,
+        "precision": "none"
+      },
+      "event": {
+        "date": "2027-02-11",
+        "startTime": null,
+        "endTime": null,
+        "timezone": null,
+        "venue": "Prince Edward Island Room, ACT Legislative Assembly",
+        "note": "The official public-hearing index gives this date and common venue, with the detailed programme TBA. No session hour or timezone is printed; the schedule is subject to change."
+      },
+      "eligibility": "Public hearings are open for observation. Witness participation is arranged by the committee. In-person visitors provide reception details and undergo security screening.",
+      "disclosure": "The hearing is publicly streamed; recordings and transcripts may be published. Observation is separate from giving private evidence. Reception collects visitor details for in-person access.",
+      "sourceUrl": "https://www.parliament.act.gov.au/parliamentary-business/in-committees/public-hearings-schedule",
+      "checked": "2026-12-16",
+      "verification": "The official public-hearing index was read from a successful ordinary PowerShell native HTTPS 200 body on 16 December 2026. The Assembly attendance guide was separately reread native 200. Only the advertised observation opportunity is represented.",
+      "sources": [
+        {
+          "url": "https://www.parliament.act.gov.au/parliamentary-business/in-committees/public-hearings-schedule",
+          "title": "Official ACT public-hearing schedule",
+          "access": "Ordinary PowerShell native HTTPS 200 on 16 December 2026",
+          "supports": "Future hearing date, named committee, Prince Edward Island Room, public streaming and TBA programme"
+        },
+        {
+          "url": "https://www.parliament.act.gov.au/visit-and-learn/visit/attend-a-public-hearing",
+          "title": "Assembly hearing attendance and visitor guide",
+          "access": "Ordinary PowerShell native HTTPS 200 on 16 December 2026; redirects to Visit guidance",
+          "supports": "Open public observation, webcast alternative, reception details and screening"
+        }
+      ],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": [],
+      "uncertaintyFields": [
+        "event.startTime",
+        "event.endTime",
+        "event.timezone"
+      ],
+      "uncertaintyReason": "The detailed programme is TBA. No hours or timezone are inferred."
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
