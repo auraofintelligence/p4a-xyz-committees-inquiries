@@ -83486,6 +83486,69 @@
         "disclosure"
       ],
       "uncertaintyReason": "The exact opening date and individual-response publication conditions were not confirmed from the specific readable project. No timezone is printed."
+    },
+    {
+      "participationLevel": "state",
+      "checked": "2026-12-16",
+      "parliamentary": false,
+      "groups": [],
+      "priority": 0,
+      "connections": [],
+      "relatedLinks": [
+        {
+          "title": "Officially linked hearing registration",
+          "url": "https://events.teams.microsoft.com/event/0b23ff79-c476-4399-b5ee-14090c40a937@1ef97a68-e8ab-44ed-a16d-b579fe2d7cd8?source=copyLinkOneEventsShareDialog"
+        }
+      ],
+      "opens": null,
+      "deadline": {
+        "date": null,
+        "time": null,
+        "timezone": null,
+        "precision": "none",
+        "note": "No registration cutoff is confirmed. This hearing is separate from the 18 February written-submission cutoff."
+      },
+      "id": "nsw-hunter-water-licence-hearing-2027-02-08",
+      "title": "Hunter Water operating licence: 8 February public hearing",
+      "jurisdiction": "nsw",
+      "kind": "public hearing",
+      "body": "Independent Pricing and Regulatory Tribunal",
+      "place": "New South Wales",
+      "status": "upcoming",
+      "purpose": "Provide feedback to IPART on draft recommendations for Hunter Water next operating licence.",
+      "method": "Register through the Teams event linked from the official IPART review. The official review and NSW invitation advertise the online public hearing; the registration destination returned only a JavaScript loading shell in this check.",
+      "eligibility": "Hunter Water customers, communities, industry participants, government agencies and other interested stakeholders are invited, subject to organiser arrangements.",
+      "disclosure": "The specific registration form, personal-information collection notice, recording rules and speaking arrangements were not confirmed from the readable sources. Check the organiser before registering.",
+      "sourceUrl": "https://www.ipart.nsw.gov.au/review/water/hunter-water-operating-licence-review-2026-27",
+      "event": {
+        "date": "2027-02-08",
+        "startTime": "10:00",
+        "endTime": "12:00",
+        "timezone": null,
+        "venue": "Online",
+        "note": "The specific NSW Government invitation prints 10 am to noon without a timezone. The IPART review independently confirms 8 February and links registration. No attendance or speaking entitlement is assumed."
+      },
+      "verification": "The specific IPART review and NSW Government invitation were read native HTTPS 200 on 16 December 2026. The linked Teams registration destination returned a native 200 JavaScript loading shell and was unreadable in the web reader.",
+      "sources": [
+        {
+          "url": "https://www.ipart.nsw.gov.au/review/water/hunter-water-operating-licence-review-2026-27",
+          "title": "Official IPART public-hearing invitation",
+          "access": "Ordinary native HTTPS 200 on 16 December 2026",
+          "supports": "Public hearing on 8 February 2027 and registration route"
+        },
+        {
+          "url": "https://www.nsw.gov.au/have-your-say/hunter-water-operating-licence-review-2027",
+          "title": "NSW Government hearing invitation",
+          "access": "Ordinary native HTTPS 200 on 16 December 2026",
+          "supports": "Literal 10 am to noon, online venue, no timezone printed"
+        }
+      ],
+      "uncertaintyFields": [
+        "event.timezone",
+        "disclosure",
+        "method"
+      ],
+      "uncertaintyReason": "Registration destination is a JavaScript shell. Unprinted timezone, form conditions, recording and speaking arrangements are not inferred."
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
