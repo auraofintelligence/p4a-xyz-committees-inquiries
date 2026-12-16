@@ -84896,6 +84896,57 @@
       "additionalSources": [
         "https://engage.vic.gov.au/project/victorian-default-offer-and-midday-power-saver-review/survey/6889"
       ]
+    },
+    {
+      "participationLevel": "state",
+      "checked": "2026-12-16",
+      "parliamentary": false,
+      "groups": [],
+      "priority": 1,
+      "connections": [
+        {
+          "url": "https://p4a.xyz/pages/twinkle-housing.html",
+          "title": "Twinkle 05: Housing",
+          "type": "twinkle",
+          "reason": "The route collects direct evidence of housing-system experiences to inform changes."
+        }
+      ],
+      "relatedLinks": [],
+      "opens": null,
+      "deadline": {
+        "date": null,
+        "time": null,
+        "timezone": null,
+        "precision": "not-published",
+        "note": "The public invitation has no stated closing date. An embedded technical form end date in 2030 is not promoted to an announced policy cutoff."
+      },
+      "id": "vic-renting-commissioner-stories",
+      "title": "Commissioner for Residential Tenancies: renting experiences",
+      "jurisdiction": "vic",
+      "kind": "standing feedback route",
+      "body": "Commissioner for Residential Tenancies, Victoria",
+      "place": "Victoria",
+      "status": "ongoing",
+      "purpose": "Share Victorian private-rental experiences and community issues to inform public awareness and systemic advocacy.",
+      "method": "Complete the official Tell us your renting story form. Form 433 reports open=true and require_account=false. The Commissioner cannot resolve individual disputes, give legal advice, represent renters or handle government-service complaints; referrals require consent.",
+      "eligibility": "People with personal or community experiences of renting a home in Victoria are invited.",
+      "disclosure": "The Commissioner treats stories confidentially and does not identify contributors to others. Information is not disclosed without consent except when required by law. Avoid identifying details in free text. Without personal details, the office cannot contact the contributor or identify the story for access, correction or technical assistance.",
+      "sourceUrl": "https://engage.vic.gov.au/rentingcommissioner",
+      "verification": "Native HTTPS 200 project page and its publicly embedded exact response-form state and collection notice were read on 16 December 2026. The ongoing invitation has no public closing date in the invitation body. No response or agreement was made.",
+      "sources": [
+        {
+          "url": "https://engage.vic.gov.au/rentingcommissioner",
+          "title": "Official continuing feedback invitation",
+          "access": "Ordinary native HTTPS 200 on 16 December 2026",
+          "supports": "Purpose, audience, ongoing invitation and limits"
+        },
+        {
+          "url": "https://engage.vic.gov.au/project/rentingcommissioner/survey/433",
+          "title": "Exact official response form and collection notice",
+          "access": "Public embedded form state read from native 200 project on 16 December 2026; no response",
+          "supports": "Open form, no account requirement, handling conditions and method limits"
+        }
+      ]
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
