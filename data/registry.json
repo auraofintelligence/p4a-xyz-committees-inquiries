@@ -76848,7 +76848,7 @@
       "kind": "government consultation",
       "body": "South Australian Department for Housing and Urban Development, Office of the Surveyor-General",
       "place": "South Australia",
-      "status": "unverified",
+      "status": "closed",
       "purpose": "Comment on the proposed South Beach suburb name and boundary realignment at the former Port Stanvac refinery site in Lonsdale.",
       "method": "Use the short survey on the official project page, email DHUD.PlaceNames@sa.gov.au, or post a written submission to Office of the Surveyor-General, GPO Box 1815, Adelaide SA 5001.",
       "opens": "2026-10-22",
@@ -76862,8 +76862,8 @@
       "eligibility": "Community feedback is invited on the proposed suburb naming and boundary realignment under the Geographical Names Act 1991. The scope is limited to naming and boundaries.",
       "disclosure": "The Surveyor-General will consider feedback and provide an engagement report to the Minister for Planning. YourSAy privacy terms apply to online contributions, which may be public with a screen name. The project notice does not specify whether individual emailed or posted submissions will be published.",
       "sourceUrl": "https://yoursay.sa.gov.au/reviewing-lonsdale-boundary-and-creating-new-suburb-south-beach",
-      "checked": "2026-11-20",
-      "verification": "The official YourSAy project page, live survey wrapper and agency naming-proposal list were directly read on 20 November 2026. The project timeline shows the later review stage as incomplete.",
+      "checked": "2026-12-16",
+      "verification": "The official YourSAy project page, live survey wrapper and agency naming-proposal list were directly read on 20 November 2026. The project timeline shows the later review stage as incomplete. Scoped 16 December 2026 native HTTPS 200 check (previous record check 2026-11-20): The specific native project now marks Open as a completed stage and Under Review as the active stage, expressly stating that contributions are closed for evaluation and review. The 23 November 11:59 pm cutoff is retained with timezone unconfirmed; no final naming or boundary decision is inferred.",
       "sources": [
         {
           "url": "https://yoursay.sa.gov.au/reviewing-lonsdale-boundary-and-creating-new-suburb-south-beach",
@@ -76876,6 +76876,12 @@
           "title": "South Australian current naming proposals",
           "access": "directly read",
           "supports": "Notice of intent dated 22 October and closing date of 23 November 2026"
+        },
+        {
+          "url": "https://yoursay.sa.gov.au/reviewing-lonsdale-boundary-and-creating-new-suburb-south-beach",
+          "title": "Specific official contribution-round closure",
+          "access": "native HTTPS 200 directly read on 16 December 2026",
+          "supports": "The specific native project now marks Open as a completed stage and Under Review as the active stage, expressly stating that contributions are closed for evaluation and review. The 23 November 11:59 pm cutoff is retained with timezone unconfirmed; no final naming or boundary decision is inferred."
         }
       ],
       "parliamentary": false,
@@ -76884,8 +76890,7 @@
       "priority": 0,
       "relatedLinks": [],
       "statusChecked": "2026-12-02",
-      "uncertaintyReason": "The recorded response deadline has elapsed, but a current closure or extension was not verified. The accessible official page retains invitation wording and native origin access returned 403.",
-      "statusNote": "Acceptance rechecked 2 December 2026. The published 2026-11-23 response deadline has passed. An official retrieved copy labelled last week still retains invitation wording; ordinary native HTTPS returned 403. This record is uncertain pending current closure, extension or late-acceptance evidence. It does not declare that the inquiry or process ended. Earlier purpose, method, privacy and source-review dates are retained."
+      "statusNote": "The specific native project now marks Open as a completed stage and Under Review as the active stage, expressly stating that contributions are closed for evaluation and review. The 23 November 11:59 pm cutoff is retained with timezone unconfirmed; no final naming or boundary decision is inferred."
     },
     {
       "id": "nsw-advo-sdapo-law-reforms-review-2026",
