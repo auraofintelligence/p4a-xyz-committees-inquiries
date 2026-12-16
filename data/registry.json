@@ -82862,11 +82862,11 @@
         "note": "The invitation prints a closing date without an hour or timezone."
       },
       "eligibility": "Public comments are invited. The application must be read before commenting; no age, residency or organisation-only restriction is printed.",
-      "disclosure": "The invitation says information in public submissions will be published unless confidentiality is requested. The form requires a given name, offers a name/contact-details confidentiality checkbox and warns that submissions may still be disclosed under the Information Act 2002 or as required by law. The displayed form accepts comments and an optional attachment up to 5 MB. No guarantee of confidentiality is inferred.",
+      "disclosure": "The invitation says public submissions will be published unless confidentiality is requested. The exact form requires given and family names, a location with valid postcode, stakeholder type, email, interest area and comments; an attachment up to 5 MB is optional. A checkbox requests name/contact privacy, but the department warns disclosure may still occur under the Information Act 2002 or as required by law. Confidentiality is not guaranteed.",
       "sourceUrl": "https://haveyoursay.nt.gov.au/mining-applications-under-assessment",
       "sourceDateChecked": "2026-12-04",
-      "checked": "2026-12-04",
-      "verification": "Fresh official project and public response-page bodies were read on 4 December 2026 using ordinary HTTPS. No response was entered or submitted. The check verifies the invitation and displayed participation conditions, not end-to-end form operation. The exact project row in the exhibition table supplies the opening and closing dates; the named current response form verifies the separate invitation. The application download route returned an HTML download notice, so its technical PDF contents were not read.",
+      "checked": "2026-12-16",
+      "verification": "Fresh official project and public response-page bodies were read on 4 December 2026 using ordinary HTTPS. No response was entered or submitted. The check verifies the invitation and displayed participation conditions, not end-to-end form operation. The exact project row in the exhibition table supplies the opening and closing dates; the named current response form verifies the separate invitation. The application download route returned an HTML download notice, so its technical PDF contents were not read. Scoped response-field review on 16 December 2026: the exact native HTTPS 200 SILL80 form displays the required identification, location, email, stakeholder and interest fields now recorded above. Its named project row retains the 14 January 2027 deadline. No response was entered; technical application contents and end-to-end operation were not reviewed.",
       "sources": [
         {
           "url": "https://haveyoursay.nt.gov.au/mining-applications-under-assessment",
@@ -82888,6 +82888,13 @@
           "access": "Ordinary native HTTPS 200 HTML download notice read on 4 December 2026; response was not PDF bytes",
           "supports": "Named document download notice; PDF contents not retrieved",
           "checked": "2026-12-04"
+        },
+        {
+          "url": "https://haveyoursay.nt.gov.au/mining-applications-under-assessment/surveys/title31111111111111211111211111111121111",
+          "title": "Exact SILL80 form: required-field and disclosure review",
+          "access": "Native PowerShell HTTPS 200 body read on 16 December 2026",
+          "supports": "Required identification, location, stakeholder, email, interest and comment fields; optional attachment and qualified privacy checkbox.",
+          "checked": "2026-12-16"
         }
       ],
       "parliamentary": false,
