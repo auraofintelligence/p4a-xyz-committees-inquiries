@@ -78981,7 +78981,7 @@
       "kind": "government consultation",
       "body": "Queensland Coordinator-General",
       "place": "Queensland",
-      "status": "open",
+      "status": "closed",
       "purpose": "Comment on the proposed graphite project, its environmental effects and the proposed ways of managing them, before the Coordinator-General evaluates the draft EIS.",
       "method": "Read the draft EIS and use the linked Have your say form, email EsmeraldaGraphiteProject@coordinatorgeneral.qld.gov.au or follow the postal instructions. Duplicate responses through multiple methods count once.",
       "deadline": {
@@ -78994,8 +78994,8 @@
       "eligibility": "Public submissions must identify each submitter and address, state grounds and supporting facts, and be signed unless lodged online or by email. They must arrive within the submission period.",
       "disclosure": "Submissions and personal information may be shared with the proponent and government agencies. The notice permits approved AI processing. Public release of individual submissions was not established.",
       "sourceUrl": "https://haveyoursay.coordinatorgeneral.qld.gov.au/cp/esmeralda-project-deis/",
-      "checked": "2026-12-02",
-      "verification": "The specific official invitation and listed supporting sources were read on 2 December 2026. Unverified tool or disclosure details are identified separately.",
+      "checked": "2026-12-16",
+      "verification": "Closure-only review on 16 December 2026: The specific Citizen Space invitation expressly labels the round Closed 14 Dec 2026. The Queensland government hub also lists it among recently closed calls. Earlier dates, methods, eligibility and disclosure conditions are retained as historical invitation facts. Previous verification: The specific official invitation and listed supporting sources were read on 2 December 2026. Unverified tool or disclosure details are identified separately.",
       "sources": [
         {
           "url": "https://haveyoursay.coordinatorgeneral.qld.gov.au/cp/esmeralda-project-deis/",
@@ -79003,6 +79003,13 @@
           "access": "Direct native HTTP 200 on 2 December 2026",
           "supports": "Scope, contribution method, published dates and source-specific limits",
           "checked": "2026-12-02"
+        },
+        {
+          "url": "https://haveyoursay.coordinatorgeneral.qld.gov.au/cp/esmeralda-project-deis/",
+          "title": "Official project: scoped contribution-round closure",
+          "access": "Direct native PowerShell HTTPS 200 body read on 16 December 2026",
+          "supports": "The specific Citizen Space invitation expressly labels the round Closed 14 Dec 2026. The Queensland government hub also lists it among recently closed calls.",
+          "checked": "2026-12-16"
         }
       ],
       "parliamentary": false,
@@ -79010,7 +79017,8 @@
       "connections": [],
       "priority": 0,
       "relatedLinks": [],
-      "opens": "2026-11-05"
+      "opens": "2026-11-05",
+      "statusNote": "The draft EIS contribution round is closed. No final evaluation or project approval is implied."
     },
     {
       "id": "nsw-macleay-water-sharing-plan-2026",
