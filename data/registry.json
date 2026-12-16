@@ -77289,7 +77289,7 @@
       "kind": "government consultation",
       "body": "Western Australian Environmental Protection Authority",
       "place": "Western Australia",
-      "status": "open",
+      "status": "closed",
       "purpose": "Comment on the Environmental Review Document for the proposed Bonney Downs Wind Farm and associated infrastructure near Nullagine.",
       "method": "Use the online submission form, with optional Word or PDF attachments. Alternatively post to Chair, Environmental Protection Authority, Locked Bag 10, Joondalup DC WA 6919, or deliver to Environmental Protection Authority, Prime House, 8 Davidson Terrace, Joondalup WA 6027.",
       "opens": "2026-11-12",
@@ -77303,8 +77303,8 @@
       "eligibility": "Public submissions are invited on the released Environmental Review Document and its assessment of likely environmental effects and management.",
       "disclosure": "The form says comments will be provided to the proponent for a response. Specifically request confidentiality for any part that needs it. Such requests remain subject to freedom-of-information, procedural-fairness and other legal disclosure requirements.",
       "sourceUrl": "https://consultation.epa.wa.gov.au/open-for-submissions/bonney-downs-wind-per/",
-      "checked": "2026-11-20",
-      "verification": "The official EPA invitation and initial online submission form were directly read on 20 November 2026.",
+      "checked": "2026-12-16",
+      "verification": "The official EPA invitation and initial online submission form were directly read on 20 November 2026. Scoped 16 December 2026 check (previous record check 2026-11-20): The specific native EPA invitation now explicitly says Closed 2026-12-09. Its retained dates and source URL identify this same round; no later extension or renewed invitation was found on the specific page. Closure concerns public comments only and does not establish an assessment or approval outcome.",
       "sources": [
         {
           "url": "https://consultation.epa.wa.gov.au/open-for-submissions/bonney-downs-wind-per/",
@@ -77317,13 +77317,20 @@
           "title": "Official environmental review submission form",
           "access": "directly read",
           "supports": "Online contribution, attachments and confidentiality conditions"
+        },
+        {
+          "url": "https://consultation.epa.wa.gov.au/open-for-submissions/bonney-downs-wind-per/",
+          "title": "Specific EPA invitation closure",
+          "access": "native HTTPS 200 directly read on 16 December 2026",
+          "supports": "Explicit named-round Closed label and retained dates"
         }
       ],
       "parliamentary": false,
       "groups": [],
       "connections": [],
       "priority": 0,
-      "relatedLinks": []
+      "relatedLinks": [],
+      "statusNote": "The specific native EPA invitation now explicitly says Closed 2026-12-09. Its retained dates and source URL identify this same round; no later extension or renewed invitation was found on the specific page. Closure concerns public comments only and does not establish an assessment or approval outcome."
     },
     {
       "id": "wa-capability-class-2-exposure-draft-2026",
