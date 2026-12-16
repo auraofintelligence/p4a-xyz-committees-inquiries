@@ -84955,6 +84955,51 @@
           "supports": "Open form, no account requirement, handling conditions and method limits"
         }
       ]
+    },
+    {
+      "id": "wa-benchmark-reserve-capacity-prices-cepc202601-2026",
+      "title": "Benchmark Reserve Capacity Prices procedure change CEPC_2026_01",
+      "jurisdiction": "wa",
+      "participationLevel": "state",
+      "kind": "government consultation",
+      "body": "Western Australian Coordinator of Energy, Energy Policy WA",
+      "place": "Western Australia",
+      "status": "open",
+      "purpose": "Comment on the proposed new WEM procedure for determining Benchmark Reserve Capacity Prices, reflecting the change of benchmark technology and revised references and cost-estimation requirements.",
+      "method": "Complete the submission form in Appendix A of the official proposal and email it to energymarkets@deed.wa.gov.au. Address support, objections or suggested revisions, the State Electricity Objective, implementation effects and timing.",
+      "opens": "2026-12-07",
+      "deadline": {
+        "date": "2027-01-21",
+        "time": "17:00",
+        "timezone": "AWST",
+        "precision": "date-time",
+        "note": "The specific official call explicitly states 5 pm AWST. The extended summer-holiday submission period is already incorporated in this cutoff. The call says the period cannot be extended further because of the BRCP determination deadline."
+      },
+      "eligibility": "The proposal invites interested stakeholders and Appendix A states any person may make a submission by completing the procedure-change submission form.",
+      "disclosure": "The official call says submissions will be publicly available on energy.wa.gov.au unless requested otherwise. The form requests name, phone, email, organisation and address; no automatic confidentiality guarantee is stated.",
+      "sourceUrl": "https://www.wa.gov.au/government/document-collections/cepc202601",
+      "checked": "2026-12-16",
+      "verification": "The specific official page and relevant notice/form text were read on 16 December 2026. Native HTTPS 200 supplies the current first-round invitation and exact AWST deadline. PDF text was extracted without visual-layout assurance; no submission was sent. Future report or second-round milestones are not treated as current invitations.",
+      "sources": [
+        {
+          "url": "https://www.wa.gov.au/government/document-collections/cepc202601",
+          "title": "Specific current Energy Policy WA invitation",
+          "access": "native HTTPS 200 directly read on 16 December 2026",
+          "supports": "Open first submission period and explicit AWST cutoff"
+        },
+        {
+          "url": "https://www.wa.gov.au/system/files/2026-12/cepc_2026_01_procedure_change_proposal.pdf",
+          "title": "Official proposal and call for submissions",
+          "access": "native HTTPS 200; relevant PDF text extracted in memory on 16 December 2026",
+          "supports": "Proposal purpose, submission method and stated eligibility/disclosure conditions"
+        }
+      ],
+      "parliamentary": false,
+      "groups": [],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": [],
+      "callUrl": "https://www.wa.gov.au/system/files/2026-12/cepc_2026_01_procedure_change_proposal.pdf"
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
