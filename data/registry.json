@@ -84561,6 +84561,49 @@
         "response tool"
       ],
       "uncertaintyReason": "The specific invitation and its open contribution period are verified. The dynamic response tool and any additional tool-specific conditions were not fully reviewed."
+    },
+    {
+      "id": "sa-anti-vilification-discrimination-review-2026",
+      "title": "South Australian anti-vilification and anti-discrimination law review",
+      "jurisdiction": "sa",
+      "participationLevel": "state",
+      "kind": "government consultation",
+      "body": "Attorney-General's Department, South Australia",
+      "place": "South Australia",
+      "status": "open",
+      "purpose": "Provide views on the effectiveness of South Australian anti-vilification and anti-discrimination laws and discussion-paper options to strengthen protections, following the domestic, family and sexual violence Royal Commission recommendation.",
+      "method": "Read the official discussion paper and provide feedback in the online project form or email a submission or written feedback to LLPsubmissions@sa.gov.au.",
+      "opens": "2026-11-20",
+      "deadline": {
+        "date": "2027-02-28",
+        "time": null,
+        "timezone": null,
+        "precision": "date",
+        "note": "The specific invitation date panel supplies 28 February 2027 without a closing hour or timezone."
+      },
+      "eligibility": "The public invitation states no additional age or residence restriction. General YourSAy interactive-account requirements apply to the online tool; it was not tested.",
+      "disclosure": "Submissions, including name and address, may be made public. To request otherwise mark the submission Confidential - Not for Publication and explain why. Confidential material remains subject to freedom of information law; confidentiality is not guaranteed.",
+      "sourceUrl": "https://yoursay.sa.gov.au/review-SA-anti-vilification-and-anti-discrimination-laws",
+      "submissionUrl": "https://yoursay.sa.gov.au/review-SA-anti-vilification-and-anti-discrimination-laws",
+      "checked": "2026-12-16",
+      "verification": "The specific official YourSAy invitation returned native HTTPS 200 and was read on 16 December 2026. Its current lifecycle marks Open as active, and opening/closing dates are printed on the specific page. The native YourSAy home links this call among six initially visible current cards. Embedded response-tool fields and any tool-specific privacy notice were not fully rendered or tested, and no account was created or response sent. The homepage Show more state was not enumerated.",
+      "sources": [
+        {
+          "url": "https://yoursay.sa.gov.au/review-SA-anti-vilification-and-anti-discrimination-laws",
+          "title": "Specific official YourSAy invitation",
+          "access": "native HTTPS 200 directly read on 16 December 2026",
+          "supports": "Scope, active open stage, dates, methods and stated disclosure conditions"
+        }
+      ],
+      "parliamentary": false,
+      "groups": [],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": [],
+      "uncertaintyFields": [
+        "response tool"
+      ],
+      "uncertaintyReason": "The specific invitation and its open contribution period are verified. The dynamic response tool and any additional tool-specific conditions were not fully reviewed."
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
