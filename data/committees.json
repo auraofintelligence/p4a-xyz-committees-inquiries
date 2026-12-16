@@ -764,14 +764,42 @@
       "house": "Joint",
       "type": "joint standing committee",
       "checked": "2026-11-07",
-      "status": "listed in current committee directory",
+      "status": "Listed in the 7 November directory; current naming and inquiry association unverified",
       "purpose": "",
-      "verification": "Directly listed in the live official current committee directory reviewed live on 7 November 2026. This establishes current directory inclusion, not an open submission invitation.",
+      "verification": "Directly listed in the live official current committee directory reviewed live on 7 November 2026. This establishes current directory inclusion, not an open submission invitation. Scoped naming and access check, 16 December 2026: ordinary native PowerShell reads of the official House media and joint-inquiry RSS feeds use Joint Standing Committee on Foreign Affairs and Trade. This repeats the shorter currentName already retained beside the longer directory label; it does not establish a new committee or a verified replacement name. Both retained exact committee-name sources and the two Pacific inquiry details returned native HTTP 403. Current naming authority, committee structure and inquiry association therefore remain unverified in this check. The last verified names and 7 November source date are preserved. Feed referrals do not establish an open public invitation.",
       "inquiries": [],
       "currentName": "Joint Standing Committee on Foreign Affairs and Trade",
       "currentNameSource": "https://www.aph.gov.au/Parliamentary_Business/Committees/Joint/Foreign_Affairs_Defence_and_Trade/",
       "directoryLabel": "Foreign Affairs, Defence and Trade",
-      "participationNote": "See separately verified inquiry and participation records. No public submission invitation is inferred from the committee listing."
+      "participationNote": "See separately verified inquiry and participation records. No public submission invitation is inferred from the committee listing.",
+      "statusChecked": "2026-12-16",
+      "uncertaintyReason": "The official feeds repeat a shorter committee label than the retained directory name. Exact committee-name and inquiry sources are blocked, so no renaming, new body or inquiry association is inferred.",
+      "sources": [
+        {
+          "url": "https://www.aph.gov.au/house/rss/media_releases",
+          "title": "Official House committee media-release RSS",
+          "access": "Ordinary PowerShell native HTTPS 200 on 16 December 2026",
+          "supports": "Fresh shorter committee-name label in referral descriptions only; no accepting-invitation claim"
+        },
+        {
+          "url": "https://www.aph.gov.au/house/rss/joint_inquiries",
+          "title": "Official joint-inquiry RSS",
+          "access": "Ordinary PowerShell native HTTPS 200 on 16 December 2026",
+          "supports": "Fresh shorter committee-name label beside two inquiry referrals; association with this retained directory entry remains unverified"
+        },
+        {
+          "url": "https://www.aph.gov.au/search/url/Committee/68_0_",
+          "title": "Retained official directory entry source",
+          "access": "Ordinary PowerShell native HTTPS 403 on 16 December 2026",
+          "supports": "Current exact-source verification is blocked; last verified record is retained"
+        },
+        {
+          "url": "https://www.aph.gov.au/Parliamentary_Business/Committees/Joint/Foreign_Affairs_Defence_and_Trade/",
+          "title": "Retained source for the shorter currentName",
+          "access": "Ordinary PowerShell native HTTPS 403 on 16 December 2026",
+          "supports": "No fresh authoritative name or structure confirmation recovered"
+        }
+      ]
     },
     {
       "id": "federal-joint-24159",
