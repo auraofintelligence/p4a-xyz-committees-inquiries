@@ -81298,7 +81298,7 @@
       "kind": "government consultation",
       "body": "Transport for NSW",
       "place": "Raleigh, New South Wales",
-      "status": "open",
+      "status": "closed",
       "purpose": "Comment on the Cameron's Corner Waterfall Way flood-resilience REF, drainage, road-level, pavement and safety works.",
       "method": "Use the submission form on the official project. The collection notice says a name and email address are required to submit online.",
       "opens": null,
@@ -81313,13 +81313,19 @@
       "disclosure": "DCS and Transport may use comments in summary, aggregated or de-identified reports, share information with DCS analysis teams and contact contributors to clarify submissions. Personal information is not published without consent unless required by law.",
       "sourceUrl": "https://www.nsw.gov.au/have-your-say/camerons-corner",
       "checked": "2026-12-04",
-      "verification": "The named official invitation was read through ordinary native HTTPS on 4 December 2026 after enumeration of the public NSW finder. Only this contribution round is represented; no approval, final listing, operational road change, attendance or completed event is inferred. Literal dates, times and source conflicts are preserved. The specific body says 15 December at 11:59 pm while the catalogue says 25 December; neither is silently replaced by a guessed common deadline.",
+      "verification": "The named official invitation was read through ordinary native HTTPS on 4 December 2026 after enumeration of the public NSW finder. Only this contribution round is represented; no approval, final listing, operational road change, attendance or completed event is inferred. Literal dates, times and source conflicts are preserved. The specific body says 15 December at 11:59 pm while the catalogue says 25 December; neither is silently replaced by a guessed common deadline. Scoped 16 December status check: the exact official destination returned native HTTPS 200. The specific project explicitly says this consultation is closed and feedback is being reviewed. The earlier 15 December invitation versus 25 December catalogue conflict is preserved; no common deadline is invented.",
       "sources": [
         {
           "url": "https://www.nsw.gov.au/have-your-say/camerons-corner",
           "title": "Specific official NSW Government invitation",
           "access": "Ordinary native HTTPS 200 on 4 December 2026",
           "supports": "Named invitation, scope, method, eligibility and literal deadline or stated uncertainty"
+        },
+        {
+          "url": "https://www.haveyoursay.nsw.gov.au/camerons-corner",
+          "title": "Specific official contribution-round closure",
+          "access": "Ordinary native HTTPS 200 on 16 December 2026",
+          "supports": "The specific project explicitly says this consultation is closed and feedback is being reviewed. The earlier 15 December invitation versus 25 December catalogue conflict is preserved; no common deadline is invented."
         }
       ],
       "parliamentary": false,
@@ -81332,7 +81338,9 @@
         "deadline.date",
         "deadline.time"
       ],
-      "uncertaintyReason": "Unconfirmed fields are identified in the method, deadline and disclosure notes. Unprinted times/timezones and unread response-tool conditions are not inferred."
+      "uncertaintyReason": "Unconfirmed fields are identified in the method, deadline and disclosure notes. Unprinted times/timezones and unread response-tool conditions are not inferred.",
+      "statusChecked": "2026-12-16",
+      "statusNote": "The specific project explicitly says this consultation is closed and feedback is being reviewed. The earlier 15 December invitation versus 25 December catalogue conflict is preserved; no common deadline is invented."
     },
     {
       "id": "nsw-ev-revenue-arrangements-regulation-2026",
