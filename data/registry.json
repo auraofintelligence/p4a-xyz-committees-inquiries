@@ -6283,7 +6283,7 @@
       "participationLevel": "council",
       "councilId": "qld-council-5010",
       "body": "City of Moreton Bay",
-      "status": "open",
+      "status": "closed",
       "checked": "2026-11-07",
       "kind": "community consultation",
       "purpose": "Shape a future structure plan for heritage, community, recreation, visitor activity and compatible commercial uses.",
@@ -6298,13 +6298,20 @@
         "note": "The official page gives this local clock time without explicitly naming a timezone."
       },
       "sourceUrl": "https://yoursay.moretonbay.qld.gov.au/old-petrie-town-revitalisation",
-      "verification": "Fresh official detail and current portal reviewed on 7 November 2026. No contribution, registration or contact was made.",
+      "verification": "Closure-only review on 16 December 2026: The specific invitation expressly labels consultation closed and identifies the completed 29 October to 27 November 2026 ideas round. Earlier dates, methods, eligibility and disclosure conditions are retained as historical invitation facts. Previous verification: Fresh official detail and current portal reviewed on 7 November 2026. No contribution, registration or contact was made.",
       "sources": [
         {
           "url": "https://yoursay.moretonbay.qld.gov.au/old-petrie-town-revitalisation",
           "title": "Official participation invitation",
           "supports": "Purpose, contribution methods, eligibility, timing and stated collection conditions.",
           "access": "Fresh official page read"
+        },
+        {
+          "url": "https://yoursay.moretonbay.qld.gov.au/old-petrie-town-revitalisation",
+          "title": "Official project: scoped contribution-round closure",
+          "access": "Direct native PowerShell HTTPS 200 body read on 16 December 2026",
+          "supports": "The specific invitation expressly labels consultation closed and identifies the completed 29 October to 27 November 2026 ideas round.",
+          "checked": "2026-12-16"
         }
       ],
       "connections": [],
@@ -6313,7 +6320,9 @@
         "community"
       ],
       "groups": [],
-      "place": "City of Moreton Bay"
+      "place": "City of Moreton Bay",
+      "statusNote": "The recorded ideas round is closed. Future participation as planning progresses is described without a new dated invitation.",
+      "statusChecked": "2026-12-16"
     },
     {
       "id": "moreton-redcliffe-flood-evidence-2026",
