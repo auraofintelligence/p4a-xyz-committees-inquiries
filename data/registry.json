@@ -2725,26 +2725,27 @@
     },
     {
       "id": "act-operation-kingfisher",
-      "title": "Inquiry into matters arising from the Operation Kingfisher report",
+      "title": "Operation Kingfisher report and the ACT integrity framework",
       "jurisdiction": "act",
       "level": "state-territory",
       "kind": "parliamentary inquiry",
       "status": "open",
-      "purpose": "Public evidence on matters arising from the Operation Kingfisher report. Read the linked terms of reference before preparing a contribution.",
+      "purpose": "Examine the Government response to Operation Kingfisher, procurement reviews, public-service accountability and reporting culture, risks and management of named officials, and opportunities to strengthen the ACT integrity framework, oversight resourcing and implementation of the Govey Review. The amended terms exclude re-examining the Integrity Commission report or intervening in Public Sector Standards Commissioner investigations; police and prosecution matters remain separate.",
       "body": "Standing Committee on the Integrity Commission and Statutory Office Holders",
       "method": "Email (preferred) to LACommitteeIntegrity@parliament.act.gov.au or post to the named committee, ACT Legislative Assembly, GPO Box 1020, Canberra ACT 2601.",
       "deadline": {
-        "date": "2027-02-12",
+        "date": "2027-03-04",
         "time": "17:00",
         "timezone": null,
-        "timezoneNote": "The page publishes 5pm but does not explicitly name a timezone. Canberra local time (Australia/Sydney, AEDT on this date) is an inference; confirm with the committee.",
-        "precision": "date-time-zone-unconfirmed"
+        "timezoneNote": "The specific invitation prints 5 pm without naming a timezone.",
+        "precision": "date-time-zone-unconfirmed",
+        "note": "The specific 16 December source review confirms the extended date, replacing 2027-02-12."
       },
       "eligibility": "Relevant evidence prepared for this committee and not published elsewhere. Include name and contact details. The page does not state a residence restriction.",
       "publicity": "Submissions may be published online; personal contact details are removed. Publication of names is not promised confidential.",
       "sourceUrl": "https://www.parliament.act.gov.au/parliamentary-business/in-committees/committees-11th-assembly/integrity-commission-and-statutory-office-holders/inquiry-into-matters-arising-from-the-operation-kingfisher-report",
       "sourceDateChecked": "2026-11-06",
-      "verification": "direct official page; Direct page states submissions open and separately specifies submissions close 5pm on the recorded date.",
+      "verification": "direct official page; Direct page states submissions open and separately specifies submissions close 5pm on the recorded date. Scoped 16 December native PowerShell HTTPS 200 check: The current exact invitation remains open and gives the extended 5 pm 2027-03-04 closing date; no timezone is printed. The amended 15 December terms PDF was read native 200 and all two pages visually inspected, confirming the expanded framework scope and investigation limits.",
       "evidenceNote": "Direct page states submissions open and separately specifies submissions close 5pm on the recorded date.",
       "checked": "2026-11-07",
       "disclosure": "Submissions may be published online; personal contact details are removed. Publication of names is not promised confidential.",
@@ -2767,10 +2768,24 @@
           "title": "Official inquiry or participation invitation",
           "access": "Primary source reviewed; any unresolved field is noted above",
           "supports": "Purpose, responsible body, participation route and source-specific conditions"
+        },
+        {
+          "url": "https://www.parliament.act.gov.au/parliamentary-business/in-committees/committees-11th-assembly/integrity-commission-and-statutory-office-holders/inquiry-into-matters-arising-from-the-operation-kingfisher-report",
+          "title": "Current exact inquiry extension notice",
+          "access": "Ordinary PowerShell native HTTPS 200 on 16 December 2026",
+          "supports": "Continued invitation and extended 5 pm closing date, without a timezone"
+        },
+        {
+          "url": "https://www.parliament.act.gov.au/__data/assets/pdf_file/0003/3181215/Terms-of-Reference-15-December-2026.pdf",
+          "title": "Amended terms of reference, 15 December 2026",
+          "access": "Ordinary PowerShell native HTTPS 200 on 16 December 2026; both pages visually inspected",
+          "supports": "Expanded ACT integrity framework scope and exclusions"
         }
       ],
       "relatedLinks": [],
-      "committeeId": "act-committee-integrity-commission-and-statutory-office-holders"
+      "committeeId": "act-committee-integrity-commission-and-statutory-office-holders",
+      "statusChecked": "2026-12-16",
+      "statusNote": "The current exact invitation remains open and gives the extended 5 pm 2027-03-04 closing date; no timezone is printed."
     },
     {
       "id": "act-electoral-eligibility",
