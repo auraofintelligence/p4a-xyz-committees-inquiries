@@ -81070,7 +81070,7 @@
       "kind": "government consultation",
       "body": "Environmental Protection Authority, Western Australia",
       "place": "Kimberley region, Western Australia",
-      "status": "open",
+      "status": "closed",
       "purpose": "Comment on whether the EPA should assess the proposed Speewah open-pit fluorite mine and processing operation in the Kimberley and, if so, the appropriate level of environmental assessment. This is an initial referral comment round.",
       "method": "Use the linked online comment form. State whether further assessment and further public review are needed and give succinct reasons, no more than 500 words. The first page includes a required consent notice.",
       "opens": "2026-11-30",
@@ -81085,8 +81085,8 @@
       "disclosure": "Comments or any part of a submission may be made public. Specifically request confidentiality for material such as name or contact details. A request does not guarantee exemption from disclosure, including under freedom of information law or for procedural fairness.",
       "sourceUrl": "https://consultation.epa.wa.gov.au/seven-day-comment-on-referrals/speewah-fluorite-project/",
       "submissionUrl": "https://consultation.epa.wa.gov.au/seven-day-comment-on-referrals/speewah-fluorite-project/consultation/intro/",
-      "checked": "2026-12-04",
-      "verification": "The specific official invitation and first response page returned native HTTPS 200 and were read on 4 December. The invitation is listed as open and prints its opening and closing dates. Later response pages were not advanced, and no response was sent. Referral documents and environmental merits were not independently reviewed.",
+      "checked": "2026-12-16",
+      "verification": "The specific official invitation and first response page returned native HTTPS 200 and were read on 4 December. The invitation is listed as open and prints its opening and closing dates. Later response pages were not advanced, and no response was sent. Referral documents and environmental merits were not independently reviewed. Scoped 16 December 2026 check (previous record check 2026-12-04): The specific native EPA invitation now explicitly says Closed 2026-12-06. Its retained dates and source URL identify this same round; no later extension or renewed invitation was found on the specific page. Closure concerns public comments only and does not establish an assessment or approval outcome.",
       "sources": [
         {
           "url": "https://consultation.epa.wa.gov.au/seven-day-comment-on-referrals/speewah-fluorite-project/",
@@ -81099,13 +81099,20 @@
           "title": "Official first comment-form page",
           "access": "native HTTPS 200 directly read; no response entered",
           "supports": "Response route, 500-word guidance and confidentiality/disclosure notice"
+        },
+        {
+          "url": "https://consultation.epa.wa.gov.au/seven-day-comment-on-referrals/speewah-fluorite-project/",
+          "title": "Specific EPA invitation closure",
+          "access": "native HTTPS 200 directly read on 16 December 2026",
+          "supports": "Explicit named-round Closed label and retained dates"
         }
       ],
       "parliamentary": false,
       "groups": [],
       "connections": [],
       "priority": 0,
-      "relatedLinks": []
+      "relatedLinks": [],
+      "statusNote": "The specific native EPA invitation now explicitly says Closed 2026-12-06. Its retained dates and source URL identify this same round; no later extension or renewed invitation was found on the specific page. Closure concerns public comments only and does not establish an assessment or approval outcome."
     },
     {
       "id": "wa-clean-energy-link-east-stage-1-referral-2026",
