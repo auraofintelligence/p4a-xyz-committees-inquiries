@@ -9,6 +9,7 @@ from urllib.parse import quote, urlsplit, parse_qs, parse_qsl, urlencode, unquot
 import re
 import hashlib
 from types import SimpleNamespace
+from html_compaction import compact_optional_tags, compact_search_terms
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / '_site'
@@ -220,7 +221,7 @@ def card(page, r):
     future_events=sorted((event for event in record_events(r) if event.get('date') and event['date']>=CHECKED),key=lambda event:event['date'])
     upcoming='<p class="upcoming-event"><strong>'+('Next scheduled hearing:' if r.get('parliamentary') else 'Next participation event:')+'</strong> '+e(pretty_date(future_events[0]['date']))+(' · '+e(future_events[0]['time']) if future_events[0].get('time') else '')+'. '+e(future_events[0].get('label',''))+'</p>' if future_events else ''
     upcoming+=('<p class="notice">'+e(r['participationNote'])+'</p>') if r.get('participationNote') else ''
-    return f'''<article class="opportunity-card feature-panel" data-record data-id="{e(r['id'])}" data-committee="{e(r.get('committeeId',''))}" data-status="{e(r['status'])}" data-priority="{r.get('priority',0)}" data-jurisdiction="{e(r['jurisdiction'])}" data-level="{e(r['participationLevel'])}" data-council="{e(r.get('councilId',''))}" data-title="{e(r['title'])}" data-deadline="{e(r['deadline'].get('date',''))}" data-checked="{e(r['checked'])}" data-topics="{e(' '.join(topics))}" data-method="{e(method_key)}" data-body="{e(r['body'])}" data-search="{e(search.lower())}">
+    return f'''<article class="opportunity-card feature-panel" data-record data-id="{e(r['id'])}" data-committee="{e(r.get('committeeId',''))}" data-status="{e(r['status'])}" data-priority="{r.get('priority',0)}" data-jurisdiction="{e(r['jurisdiction'])}" data-level="{e(r['participationLevel'])}" data-council="{e(r.get('councilId',''))}" data-title="{e(r['title'])}" data-deadline="{e(r['deadline'].get('date',''))}" data-checked="{e(r['checked'])}" data-topics="{e(' '.join(topics))}" data-method="{e(method_key)}" data-body="{e(r['body'])}" data-search="{e(compact_search_terms(search.lower()))}">
 {badges(r)}<div class="card-body"><h3>{link(page,route,r['title'])}</h3><p class="participation-action"><strong>{e(method_label)}</strong><br>{e(deadline(r))}</p>{upcoming}<p>{e(r['purpose'])}</p><div class="topic-tags">{''.join('<span>'+e(TOPICS[t])+'</span>' for t in topics[:2])}</div><div class="record-meta"><span>{e(r['body'])}</span></div>{uncertainty}{reason}</div><div class="card-actions">{link(page,route,'Details & participation','text-link')}<small>Checked {e(r['checked'])}</small></div></article>'''
 
 def cards(page, records):
@@ -255,12 +256,12 @@ def compact_html(document):
     document=re.sub(r'</p>(?=<(?:p\b|div\b|h[1-6]\b|ul\b|ol\b|dl\b|form\b|/(?:div|li)>))','',document)
     # HTML permits unquoted attribute values without these delimiter characters.
     document=re.sub(r'="([^\s"\'`=<>]+)"',r'=\1',document)
-    return document
+    return compact_optional_tags(document)
 
 def write(page, title, body, description=''):
     dest=OUT/page
     dest.parent.mkdir(parents=True, exist_ok=True)
-    dest.write_text(compact_html(chrome(page,title,body,description or title)),encoding='utf-8')
+    dest.write_bytes(compact_html(chrome(page,title,body,description or title)).encode('utf-8'))
     PAGES.append((page,title))
 
 def coverage_table(page, rows=None):

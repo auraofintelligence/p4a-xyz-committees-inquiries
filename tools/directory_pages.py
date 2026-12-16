@@ -95,6 +95,7 @@ def searchable_list(s,page,label,rows,kind):
    for term in ('petition','consultation','meeting','question','deputation','submission'):
     if re.search(r'\b'+term+r's?\b',search,re.I):search+=' '+term+' '+term+'s'
   search=' '.join(dict.fromkeys(re.findall(r"[\w'-]+",search.lower())))
+  search=s.compact_search_terms(search)
   sort_count=count+standing if kind=='council' else count
   items.append('<li class="body-directory-row" data-directory-row data-name="'+s.e(row['name'].lower())+'" data-search="'+s.e(search)+'" data-participation="'+str(sort_count)+'" data-priority="'+str(priority)+'"><div><h2>'+s.link(page,url,row['name'])+'</h2><p>'+s.e(note)+'</p></div><div><span class="directory-status">'+s.e(action)+'</span>'+s.link(page,url,'Open '+('local area' if kind=='council' and row['kind']!='council' else kind),'text-link')+'</div></li>')
  return controls+'<ul class="body-directory">'+''.join(items)+'</ul><p data-directory-empty class="notice" hidden>No matching '+s.e(label)+'. Try fewer words.</p>'
