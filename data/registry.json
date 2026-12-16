@@ -4558,8 +4558,8 @@
       "groups": [],
       "purpose": "Review bill naming, explanatory statements, omnibus legislation and possible Standing Order changes to support parliamentary scrutiny.",
       "body": "Standing Committee on Administration and Procedure",
-      "status": "unverified",
-      "method": "Inquiry page and committee table label the inquiry Open, but no public invitation, submission deadline or submission conditions were found, including its Submissions tab. Confirm arrangements with the committee before preparing evidence.",
+      "status": "closed",
+      "method": "The committee completed this review with a statement to the Assembly on 20 October 2026 and agreed not to proceed to a full inquiry. No current contribution invitation was identified.",
       "deadline": {
         "date": null,
         "time": null,
@@ -4571,7 +4571,7 @@
       "disclosure": "Publication and confidentiality arrangements for any new contribution need confirmation before sending sensitive information.",
       "sourceUrl": "https://www.parliament.act.gov.au/parliamentary-business/in-committees/committees-11th-assembly/administration-and-procedure/inquiry-into-omnibus-bills",
       "checked": "2026-11-07",
-      "verification": "Direct official source read on 7 November 2026. Reporting date by 6 November 2026 is not a submission deadline. The label remains Open on 7 November; reporting status may lag.",
+      "verification": "Direct official source read on 7 November 2026. Reporting date by 6 November 2026 is not a submission deadline. The label remains Open on 7 November; reporting status may lag. Scoped 16 December native PowerShell HTTPS 200 review: The exact official page now labels the inquiry Completed and reproduces the Chair's 20 October 2026 statement that the committee agreed not to proceed to a full inquiry.",
       "priority": 0,
       "connections": [],
       "place": "Australian Capital Territory",
@@ -4582,9 +4582,16 @@
           "title": "Official inquiry or participation notice",
           "supports": "Reporting date by 6 November 2026 is not a submission deadline. The label remains Open on 7 November; reporting status may lag.",
           "access": "Direct official source read on 7 November 2026."
+        },
+        {
+          "url": "https://www.parliament.act.gov.au/parliamentary-business/in-committees/committees-11th-assembly/administration-and-procedure/inquiry-into-omnibus-bills",
+          "title": "Completed inquiry and Chair statement",
+          "access": "Ordinary PowerShell native HTTPS 200 on 16 December 2026",
+          "supports": "Explicit Completed status and decision not to conduct a full inquiry"
         }
       ],
-      "uncertaintyReason": "Reporting date by 6 November 2026 is not a submission deadline. The label remains Open on 7 November; reporting status may lag."
+      "statusChecked": "2026-12-16",
+      "statusNote": "The exact official page now labels the inquiry Completed and reproduces the Chair's 20 October 2026 statement that the committee agreed not to proceed to a full inquiry."
     },
     {
       "id": "act-latimer-house-principles",
