@@ -74860,7 +74860,7 @@
       "kind": "government consultation",
       "body": "Tasmanian Department of Justice",
       "place": "Tasmania",
-      "status": "open",
+      "status": "unverified",
       "purpose": "Comment on proposed changes to the low-risk work category for domestic rooftop solar, including roof coverage, mounting clearance, structural safety and council notification.",
       "method": "Upload a written submission (PDF, DOCX, DOC or TXT), email haveyoursay@justice.tas.gov.au, or post to the Department of Justice, Office of the Secretary, GPO Box 825, Hobart TAS 7001.",
       "deadline": {
@@ -74873,8 +74873,8 @@
       "eligibility": "The department invites feedback on its draft domestic rooftop solar category. It does not state a residence restriction.",
       "disclosure": "The department generally publishes submissions and names. Request confidentiality in writing when submitting, identifying the affected parts and why. Right-to-information law can still apply.",
       "sourceUrl": "https://www.justice.tas.gov.au/community-consultation/consultations/2026/low-risk-rooftop-solar-installations",
-      "checked": "2026-11-13",
-      "verification": "Official consultation page, upload formats, written response methods, deadline and confidentiality conditions directly reviewed on 13 November 2026.",
+      "checked": "2026-12-16",
+      "verification": "Official consultation page, upload formats, written response methods, deadline and confidentiality conditions directly reviewed on 13 November 2026. Scoped 16 December 2026 acceptance check (previous record check 2026-11-13): The specific elapsed invitation and Justice consultation index remain inaccessible: native HTTP 403 and no readable web-reader body. The last verified 9 December 11:59 pm cutoff without a timezone is retained. No extension or explicit closure could be established, so current acceptance is unverified.",
       "sources": [
         {
           "url": "https://www.justice.tas.gov.au/community-consultation/consultations/2026/low-risk-rooftop-solar-installations",
@@ -74894,7 +74894,8 @@
         }
       ],
       "priority": 1,
-      "relatedLinks": []
+      "relatedLinks": [],
+      "uncertaintyReason": "The specific elapsed invitation and Justice consultation index remain inaccessible: native HTTP 403 and no readable web-reader body. The last verified 9 December 11:59 pm cutoff without a timezone is retained. No extension or explicit closure could be established, so current acceptance is unverified."
     },
     {
       "id": "federal-dewr-workplace-ai-guide-draft-2026",
