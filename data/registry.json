@@ -78293,7 +78293,7 @@
       "kind": "government consultation",
       "body": "Native Vegetation Council, South Australia",
       "place": "South Australia",
-      "status": "open",
+      "status": "closed",
       "purpose": "Provide local knowledge and views on the named application to clear native vegetation, for consideration in the Native Vegetation Council assessment process.",
       "method": "Identify the application in the linked official submission template. Email the completed form to nvc@sa.gov.au or post to Native Vegetation Branch, GPO Box 1047, Adelaide SA 5001. Late submissions may not be considered.",
       "opens": null,
@@ -78309,8 +78309,8 @@
       "sourceUrl": "https://www.environment.sa.gov.au/topics/native-vegetation/have-your-say-and-report-concerns/native-vegetation-consultations",
       "callUrl": "https://cdn.environment.sa.gov.au/environment/docs/Native-Veg/Clearance-Application-Registers/31985_R03_BarnHillWindFarm_NativeVegetationClearanceDataReport_V1-002_Redacted1.pdf",
       "guidanceUrl": "https://cdn.environment.sa.gov.au/environment/docs/Native-vegetation-submission-form.docx",
-      "checked": "2026-12-02",
-      "verification": "The current official open-consultation table and participation instructions returned native HTTPS 200 on 2 December. The linked official DOCX template was read in memory and confirms the email/post method and disclosure notice. This record covers this named response round only; earlier closed Barn Hill rounds remain distinct. The application data-report contents were not newly reviewed.",
+      "checked": "2026-12-16",
+      "verification": "The current official open-consultation table and participation instructions returned native HTTPS 200 on 2 December. The linked official DOCX template was read in memory and confirms the email/post method and disclosure notice. This record covers this named response round only; earlier closed Barn Hill rounds remain distinct. The application data-report contents were not newly reviewed. Scoped 16 December 2026 check (previous record check 2026-12-02): The native current and past consultation tables were reread. The same Barn Hill Wind Farm application and report link now appear under past consultations with Date closed 4 December 2026 and Awaiting Decision. This is distinct from the separate 28 October Barn Hill entry and does not assert an approval outcome.",
       "sources": [
         {
           "url": "https://www.environment.sa.gov.au/topics/native-vegetation/have-your-say-and-report-concerns/native-vegetation-consultations",
@@ -78329,13 +78329,20 @@
           "title": "Specific application document linked by the current table",
           "access": "official link verified; document contents not newly read",
           "supports": "Distinguishes the named application from other current or older rounds"
+        },
+        {
+          "url": "https://www.environment.sa.gov.au/topics/native-vegetation/have-your-say-and-report-concerns/native-vegetation-consultations",
+          "title": "Current and past Native Vegetation Council consultation tables",
+          "access": "native HTTPS 200 directly read on 16 December 2026",
+          "supports": "Same application transferred to past table, date closed and Awaiting Decision"
         }
       ],
       "parliamentary": false,
       "groups": [],
       "connections": [],
       "priority": 0,
-      "relatedLinks": []
+      "relatedLinks": [],
+      "statusNote": "The native current and past consultation tables were reread. The same Barn Hill Wind Farm application and report link now appear under past consultations with Date closed 4 December 2026 and Awaiting Decision. This is distinct from the separate 28 October Barn Hill entry and does not assert an approval outcome."
     },
     {
       "id": "federal-productivity-hearing-2026-12-04",
