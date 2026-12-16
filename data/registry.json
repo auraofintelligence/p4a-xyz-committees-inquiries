@@ -81057,7 +81057,7 @@
       "kind": "parliamentary bill inquiry",
       "body": "Justice, Integrity and Community Safety Committee, Queensland Parliament",
       "place": "QLD",
-      "status": "open",
+      "status": "unverified",
       "purpose": "Comment on nightlife trading-hour permits, significant-event hours, liquor-price advertising and other liquor/gaming licensing changes.",
       "method": "Use the inquiry page's online-submission link. Include full name, organisational authority if applicable, and at least two of email, mailing address or daytime phone.",
       "opens": null,
@@ -81073,7 +81073,7 @@
       "sourceUrl": "https://www.parliament.qld.gov.au/Work-of-Committees/Committees/Committee-Details?cid=275&id=8624",
       "sourceDateChecked": "2026-12-04",
       "checked": "2026-12-04",
-      "verification": "Complete official retrieved body, labelled crawled today, read on 4 December. Native clients returned 403. The submission tool was not tested; no opening date inferred.",
+      "verification": "Complete official retrieved body, labelled crawled today, read on 4 December. Native clients returned 403. The submission tool was not tested; no opening date inferred. Scoped status review on 16 December 2026: native HTTPS 403 and web-reader open failure prevented a fresh live check. An indexed official body crawled five days earlier expressly labels the 7 December submission round closed. The 4 December source check, earlier cutoff and invitation conditions are preserved.",
       "proceedings": "Public briefing and hearing advertised for 7 January 2027; hours and attendance arrangements unverified.",
       "sources": [
         {
@@ -81082,6 +81082,13 @@
           "access": "Official retrieved body read; native HTTPS 403",
           "supports": "Call, cutoff, online route, eligibility, disclosure and separate proceedings",
           "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.parliament.qld.gov.au/Work-of-Committees/Committees/Committee-Details?cid=275&id=8624",
+          "title": "Official Liquor Bill detail: indexed closure indication and live access gap",
+          "access": "Native HTTPS 403 and reader open failure on 16 December; indexed official body labelled crawled five days ago",
+          "supports": "Indexed closure on 7 December, without a fresh direct confirmation of current status or an extension.",
+          "checked": "2026-12-16"
         }
       ],
       "parliamentary": true,
@@ -81089,7 +81096,8 @@
       "groups": [],
       "connections": [],
       "priority": 0,
-      "relatedLinks": []
+      "relatedLinks": [],
+      "statusNote": "The published 7 December 2026 cutoff has elapsed. An indexed official body labelled crawled five days ago labels submissions closed on 7 December, but the live detail remains inaccessible on 16 December. Current acceptance and later changes could not be directly verified; the January proceedings remain separate."
     },
     {
       "id": "nt-juno-underground-mining-licence-comments-2026",
