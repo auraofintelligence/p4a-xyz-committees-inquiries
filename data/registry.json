@@ -801,13 +801,13 @@
       "kind": "Community assessment-panel appointment",
       "status": "unverified",
       "purpose": "Assess nominations for community recognition awards.",
-      "method": "Council's page invites community EOIs, but a current closing date and active form acceptance were not verified. Check the EOI page before acting.",
+      "method": "The Council page invites community expressions of interest but retains a past 11 October 2026 panel cutoff. Current form acceptance remains unverified; check the specific EOI page before acting.",
       "deadline": {
-        "date": null,
+        "date": "2026-10-11",
         "time": null,
         "timezone": null,
-        "precision": "not-verified",
-        "note": "Do not transfer the award nomination deadline to the separate panel EOI. Award nominations themselves closed 1 November 2026."
+        "precision": "date",
+        "note": "The panel EOI itself publishes Sunday 11 October 2026 in its timeline. The page retains seeking-EOIs wording and an active opening stage, so this past cutoff does not verify current recruitment. No time or timezone is printed. This is separate from award nominations."
       },
       "eligibility": "At least 18, strong community connection, impartial assessment, conflict declarations, electronic review and in-person judging availability.",
       "disclosure": "Panel members must keep nomination information and judging discussions confidential; EOI/public-name handling was not verified.",
@@ -818,11 +818,18 @@
           "title": "Official inquiry or participation invitation",
           "access": "Primary source reviewed; any unresolved field is noted above",
           "supports": "Purpose, responsible body, participation route and source-specific conditions"
+        },
+        {
+          "url": "https://yoursay.redland.qld.gov.au/AustraliaDayAwards/eoi-2027-assessment-panel",
+          "title": "Official panel EOI: specific cutoff and conflicting stage wording",
+          "access": "Direct native PowerShell HTTPS 200 body read on 16 December 2026",
+          "supports": "Panel-specific 11 October 2026 date, with retained prospective recruitment text and active opening stage.",
+          "checked": "2026-12-16"
         }
       ],
       "checked": "2026-11-06",
       "jurisdiction": "qld",
-      "verification": "Direct primary-source page reviewed",
+      "verification": "Scoped deadline review on 16 December 2026: native HTTPS 200 body gives the panel-specific 11 October 2026 cutoff, while prospective recruitment text and an active opening stage remain. Current recruitment, acceptance or an extension was not verified. Existing eligibility and disclosure limits are retained. Previous verification: Direct primary-source page reviewed",
       "parliamentary": false,
       "groups": [
         "homelands"
@@ -830,7 +837,9 @@
       "participationLevel": "council",
       "connections": [],
       "priority": 0,
-      "relatedLinks": []
+      "relatedLinks": [],
+      "statusNote": "The panel timeline gives a past 11 October 2026 cutoff while still displaying prospective EOI wording. Current recruitment remains uncertain. Award nominations are a separate process.",
+      "statusChecked": "2026-12-16"
     },
     {
       "id": "federal-accc-mobile-discussion",
