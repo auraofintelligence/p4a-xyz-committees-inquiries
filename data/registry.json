@@ -6368,7 +6368,7 @@
       "participationLevel": "council",
       "councilId": "qld-council-5010",
       "body": "City of Moreton Bay",
-      "status": "open",
+      "status": "closed",
       "checked": "2026-11-07",
       "kind": "written public comment",
       "purpose": "Comment on the proposed Wallum Centre and Banksia Centre building names.",
@@ -6383,13 +6383,20 @@
         "note": "The official page gives this local clock time without explicitly naming a timezone."
       },
       "sourceUrl": "https://yoursay.moretonbay.qld.gov.au/proposed-building-names-redcliffe-botanic-gardens",
-      "verification": "Fresh official detail and current portal reviewed on 7 November 2026. No contribution, registration or contact was made.",
+      "verification": "Closure-only review on 16 December 2026: The specific invitation expressly labels both proposed naming and consultation closed. It retains prospective explanatory wording; no later extension is shown. Earlier dates, methods, eligibility and disclosure conditions are retained as historical invitation facts. Previous verification: Fresh official detail and current portal reviewed on 7 November 2026. No contribution, registration or contact was made.",
       "sources": [
         {
           "url": "https://yoursay.moretonbay.qld.gov.au/proposed-building-names-redcliffe-botanic-gardens",
           "title": "Official participation invitation",
           "supports": "Purpose, contribution methods, eligibility, timing and stated collection conditions.",
           "access": "Fresh official page read"
+        },
+        {
+          "url": "https://yoursay.moretonbay.qld.gov.au/proposed-building-names-redcliffe-botanic-gardens",
+          "title": "Official project: scoped contribution-round closure",
+          "access": "Direct native PowerShell HTTPS 200 body read on 16 December 2026",
+          "supports": "The specific invitation expressly labels both proposed naming and consultation closed. It retains prospective explanatory wording; no later extension is shown.",
+          "checked": "2026-12-16"
         }
       ],
       "connections": [],
@@ -6399,7 +6406,9 @@
         "governance"
       ],
       "groups": [],
-      "place": "City of Moreton Bay"
+      "place": "City of Moreton Bay",
+      "statusNote": "The proposed building-name contribution round is closed. A naming decision is not established by this review.",
+      "statusChecked": "2026-12-16"
     },
     {
       "id": "moreton-peter-marendy-place-2026",
