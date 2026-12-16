@@ -84848,6 +84848,54 @@
           "supports": "Open form, no account requirement, handling conditions and method limits"
         }
       ]
+    },
+    {
+      "id": "vic-default-offer-midday-power-saver-2027-28",
+      "title": "Victorian Default Offer and Midday Power Saver review 2027-28",
+      "jurisdiction": "vic",
+      "participationLevel": "state",
+      "kind": "government consultation",
+      "body": "Essential Services Commission",
+      "place": "Victoria",
+      "status": "open",
+      "purpose": "Comment on electricity-price methodologies, cost components and the proposed Midday Power Saver settings for 2027-28.",
+      "method": "Complete the official survey or upload a written submission, email VDO@esc.vic.gov.au or post to Essential Services Commission, Level 8, 570 Bourke Street, Melbourne Victoria 3000. The exact form 6889 reports open=true and no account requirement. Telephone and interpreter assistance are offered.",
+      "opens": null,
+      "deadline": {
+        "date": "2027-01-18",
+        "time": "17:00",
+        "timezone": null,
+        "precision": "date-time-zone-unconfirmed",
+        "note": "The specific invitation prints a closing hour without a timezone."
+      },
+      "eligibility": "Individuals and organisations, including consumers, small businesses, industry bodies, advocates and community groups, may contribute.",
+      "disclosure": "Names and submissions are normally published unless withholding or confidentiality is requested. Contact details and signatures are redacted; a partly confidential submission needs complete and redacted copies. The form asks for name, postcode and email. Personal details support contact and are securely held; anonymous submissions may receive less weight or not be published.",
+      "sourceUrl": "https://engage.vic.gov.au/victorian-default-offer-and-midday-power-saver-review",
+      "checked": "2026-12-16",
+      "verification": "The specific official invitation and described public collection notice were read through ordinary native HTTPS 200 on 16 December 2026. Publicly embedded page data was read where the platform uses JavaScript. No response, registration, agreement, contact or account creation occurred. Only this contribution round is represented; no decision or completed event is inferred.",
+      "sources": [
+        {
+          "url": "https://engage.vic.gov.au/victorian-default-offer-and-midday-power-saver-review",
+          "title": "Specific official participation invitation",
+          "access": "Ordinary native HTTPS 200 on 16 December 2026",
+          "supports": "Scope, responsible body, current invitation, method, literal closing date and readable conditions"
+        }
+      ],
+      "parliamentary": false,
+      "groups": [],
+      "connections": [
+        {
+          "url": "https://p4a.xyz/pages/twinkle-power.html",
+          "title": "Twinkle 06: Power",
+          "type": "twinkle",
+          "reason": "The review directly concerns electricity tariffs, affordability and household use of midday power."
+        }
+      ],
+      "priority": 1,
+      "relatedLinks": [],
+      "additionalSources": [
+        "https://engage.vic.gov.au/project/victorian-default-offer-and-midday-power-saver-review/survey/6889"
+      ]
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
