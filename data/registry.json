@@ -84518,6 +84518,49 @@
       "connections": [],
       "priority": 0,
       "relatedLinks": []
+    },
+    {
+      "id": "sa-adelaide-city-building-heights-2026",
+      "title": "Adelaide city building heights draft Code Amendment",
+      "jurisdiction": "sa",
+      "participationLevel": "state",
+      "kind": "government consultation",
+      "body": "Department for Housing and Urban Development, South Australia",
+      "place": "Adelaide CBD, South Australia",
+      "status": "open",
+      "purpose": "Comment on the draft City Building Heights Code Amendment, which proposes removing zoning height limits in key CBD areas while retaining airport safety constraints and existing protections. The south-west and south-east established city-living areas are outside the proposed height-rule changes.",
+      "method": "Use the project survey or feedback map, email PlanSASubmissions@sa.gov.au with subject Submission - draft City Building Heights Code Amendment, or post to City Building Heights Code Amendment, Code Amendment Team, GPO Box 1815, SA 5001.",
+      "opens": "2026-12-07",
+      "deadline": {
+        "date": "2027-03-01",
+        "time": null,
+        "timezone": null,
+        "precision": "date",
+        "note": "The specific invitation supplies 1 March 2027 without a numeric cutoff or timezone."
+      },
+      "eligibility": "The public invitation states no additional residence or organisational restriction. General YourSAy interactive-account requirements apply to online tools; those tools were not tested.",
+      "disclosure": "All feedback is to appear in an engagement report on the project and PlanSA sites after a decision. Names and organisation details are included with published submissions; personal addresses, email addresses and phone numbers are withheld.",
+      "sourceUrl": "https://yoursay.sa.gov.au/city-building-heights",
+      "submissionUrl": "https://yoursay.sa.gov.au/city-building-heights",
+      "checked": "2026-12-16",
+      "verification": "The specific official YourSAy invitation returned native HTTPS 200 and was read on 16 December 2026. Its current lifecycle marks Open as active, and opening/closing dates are printed on the specific page. The native YourSAy home links this call among six initially visible current cards. Embedded response-tool fields and any tool-specific privacy notice were not fully rendered or tested, and no account was created or response sent. The homepage Show more state was not enumerated. The page also advertises February information sessions; its 11 February drop-in date panel contains an inconsistent 11 January end-date label. No separate event record or inferred timezone is created from that conflict.",
+      "sources": [
+        {
+          "url": "https://yoursay.sa.gov.au/city-building-heights",
+          "title": "Specific official YourSAy invitation",
+          "access": "native HTTPS 200 directly read on 16 December 2026",
+          "supports": "Scope, active open stage, dates, methods and stated disclosure conditions"
+        }
+      ],
+      "parliamentary": false,
+      "groups": [],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": [],
+      "uncertaintyFields": [
+        "response tool"
+      ],
+      "uncertaintyReason": "The specific invitation and its open contribution period are verified. The dynamic response tool and any additional tool-specific conditions were not fully reviewed."
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
