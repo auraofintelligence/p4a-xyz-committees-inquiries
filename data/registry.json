@@ -5242,7 +5242,7 @@
       "councilId": "qld-council-6720",
       "kind": "council survey",
       "body": "Sunshine Coast Council",
-      "status": "open",
+      "status": "closed",
       "purpose": "Share preferences about replacing the pedestrian bridge and its design, setting and visitor experience.",
       "method": "Read the concept information, then complete the online survey linked on the official project page. Check the project for any remaining in-person sessions.",
       "deadline": {
@@ -5256,7 +5256,7 @@
       "disclosure": "The survey collection notice says feedback is deidentified before AI analysis and public reporting. Council may use contact details for project updates. Read the notice before contributing.",
       "sourceUrl": "https://haveyoursay.sunshinecoast.qld.gov.au/buderim-forest-park-bridge-renewal",
       "checked": "2026-11-07",
-      "verification": "Official project invitation, engagement period 2026-11-02 to 2026-11-27 and survey collection notice directly reviewed. No form was completed.",
+      "verification": "Closure-only review on 16 December 2026: The specific project now describes feedback as received, thanks those who completed the survey and explains how feedback will inform the preferred bridge type. Its survey invitation is no longer current. Earlier dates, methods, eligibility and disclosure conditions are retained as historical invitation facts. Previous verification: Official project invitation, engagement period 2026-11-02 to 2026-11-27 and survey collection notice directly reviewed. No form was completed.",
       "connections": [],
       "priority": 0,
       "groups": [],
@@ -5267,8 +5267,17 @@
           "title": "Official project invitation and collection notice",
           "supports": "Purpose, survey route, date-only closing date and publication conditions",
           "access": "Direct official page reviewed"
+        },
+        {
+          "url": "https://haveyoursay.sunshinecoast.qld.gov.au/buderim-forest-park-bridge-renewal",
+          "title": "Official project: scoped contribution-round closure",
+          "access": "Direct native PowerShell HTTPS 200 body read on 16 December 2026",
+          "supports": "The specific project now describes feedback as received, thanks those who completed the survey and explains how feedback will inform the preferred bridge type. Its survey invitation is no longer current.",
+          "checked": "2026-12-16"
         }
-      ]
+      ],
+      "statusNote": "The recorded bridge-renewal survey round has concluded. A preferred bridge type or final design is not established by this review.",
+      "statusChecked": "2026-12-16"
     },
     {
       "id": "sunshine-coast-kenilworth-streetscape-2026",
