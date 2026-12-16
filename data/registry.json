@@ -914,8 +914,8 @@
       "title": "Mobile services inquiry: consumer survey",
       "purpose": "Share experiences of choosing providers, switching, coverage and mobile service quality.",
       "body": "Australian Competition and Consumer Commission",
-      "status": "open",
-      "verification": "direct official pages retrieved",
+      "status": "closed",
+      "verification": "direct official pages retrieved Scoped 16 December status check: the exact official destination returned native HTTPS 200. The exact ACCC survey page explicitly labels the round Closed, with 10 December 2026 retained as its closing date.",
       "method": "Complete the consumer survey on the ACCC Consultation Hub.",
       "deadline": {
         "date": "2026-12-10",
@@ -957,6 +957,12 @@
           "title": "Additional official source",
           "access": "reviewed",
           "supports": "Supporting invitation or guidance"
+        },
+        {
+          "url": "https://consultation.accc.gov.au/accc/mobile-services-inquiry-consumer-survey/",
+          "title": "Specific official contribution-round closure",
+          "access": "Ordinary native HTTPS 200 on 16 December 2026",
+          "supports": "The exact ACCC survey page explicitly labels the round Closed, with 10 December 2026 retained as its closing date."
         }
       ],
       "relatedLinks": [
@@ -966,7 +972,9 @@
           "before": "If your evidence starts with a contract, renewal or unexplained charge, use ",
           "after": " to record the wording, fees and relevant dates before deciding what to contribute."
         }
-      ]
+      ],
+      "statusChecked": "2026-12-16",
+      "statusNote": "The exact ACCC survey page explicitly labels the round Closed, with 10 December 2026 retained as its closing date."
     },
     {
       "id": "qld-bribie-marine-zoning",
