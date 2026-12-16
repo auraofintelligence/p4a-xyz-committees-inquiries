@@ -83817,6 +83817,61 @@
       "additionalSources": [
         "https://www.nsw.gov.au/departments-and-agencies/dpird/access-information/privacy-statement"
       ]
+    },
+    {
+      "id": "nt-alice-springs-emerging-ideas-discussion-2027",
+      "title": "Alice Springs regional land-use review: Emerging Ideas discussion",
+      "jurisdiction": "nt",
+      "participationLevel": "state",
+      "kind": "announced future government consultation",
+      "body": "Northern Territory Planning Commission",
+      "place": "Alice Springs, Northern Territory",
+      "status": "upcoming",
+      "purpose": "Discuss emerging ideas and future directions before a draft regional land-use plan is prepared.",
+      "method": "The Commission plans to return to the community and stakeholders in early 2027. No current response tool or booked session is announced for this stage.",
+      "opens": null,
+      "deadline": {
+        "date": null,
+        "time": null,
+        "timezone": null,
+        "precision": "period",
+        "label": "Discussion planned for early 2027",
+        "note": "An expected participation period only. No exact opening, closing day, hour or timezone is published."
+      },
+      "eligibility": "The future discussion is described for the community and stakeholders. Detailed arrangements and any narrower restrictions are not yet published.",
+      "disclosure": "Collection, publication and confidentiality conditions for the future discussion have not been published in the inspected notice.",
+      "sourceUrl": "https://haveyoursay.nt.gov.au/alice-springs-regional-land-use-review/news_feed/thank-you-alice-springs",
+      "checked": "2026-12-16",
+      "verification": "The later official notice and current project lifecycle were read through native PowerShell HTTPS 200 on 16 December. This announced future discussion is separate from the closed 2026 survey and limited outstanding mailed returns.",
+      "sources": [
+        {
+          "url": "https://haveyoursay.nt.gov.au/alice-springs-regional-land-use-review/news_feed/thank-you-alice-springs",
+          "title": "Official announced Emerging Ideas discussion",
+          "access": "Native PowerShell HTTPS 200 body read on 16 December 2026",
+          "supports": "Early 2027 discussion with community/stakeholders before a draft regional plan.",
+          "checked": "2026-12-16"
+        },
+        {
+          "url": "https://haveyoursay.nt.gov.au/alice-springs-regional-land-use-review",
+          "title": "Official regional land-use project lifecycle",
+          "access": "Native PowerShell HTTPS 200 body read on 16 December 2026",
+          "supports": "Emerging Ideas is a future stage; analysis of the completed survey is current.",
+          "checked": "2026-12-16"
+        }
+      ],
+      "parliamentary": false,
+      "groups": [],
+      "connections": [
+        {
+          "url": "https://p4a.xyz/pages/housing-simulations.html",
+          "title": "Housing simulations",
+          "type": "system",
+          "reason": "The discussion will test land-use and future development directions before preparation of a regional plan."
+        }
+      ],
+      "priority": 2,
+      "relatedLinks": [],
+      "statusNote": "Upcoming discussion, not a current written call or a verified opening date."
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
