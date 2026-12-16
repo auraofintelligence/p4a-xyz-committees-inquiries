@@ -2783,17 +2783,18 @@
       "body": "Standing Committee on the Integrity Commission and Statutory Office Holders",
       "method": "Email (preferred) to LACommitteeIntegrity@parliament.act.gov.au or post to the named committee, ACT Legislative Assembly, GPO Box 1020, Canberra ACT 2601.",
       "deadline": {
-        "date": "2027-01-08",
+        "date": "2027-02-26",
         "time": "17:00",
         "timezone": null,
-        "timezoneNote": "The page publishes 5pm but does not explicitly name a timezone. Canberra local time (Australia/Sydney, AEDT on this date) is an inference; confirm with the committee.",
-        "precision": "date-time-zone-unconfirmed"
+        "timezoneNote": "The specific invitation prints 5 pm without naming a timezone.",
+        "precision": "date-time-zone-unconfirmed",
+        "note": "The specific 16 December source review confirms the extended date, replacing 2027-01-08."
       },
       "eligibility": "Relevant evidence prepared for this committee and not published elsewhere. Include name and contact details. The page does not state a residence restriction.",
       "publicity": "Submissions may be published online; personal contact details are removed. Publication of names is not promised confidential.",
       "sourceUrl": "https://www.parliament.act.gov.au/parliamentary-business/in-committees/committees-11th-assembly/integrity-commission-and-statutory-office-holders/inquiry-into-the-electoral-eligibility-amendment-bill-2026",
       "sourceDateChecked": "2026-11-06",
-      "verification": "direct official page; Direct page states submissions open and separately specifies submissions close 5pm on the recorded date.",
+      "verification": "direct official page; Direct page states submissions open and separately specifies submissions close 5pm on the recorded date. Scoped 16 December native PowerShell HTTPS 200 check: The current exact invitation remains open and gives the extended 5 pm 2027-02-26 closing date; no timezone is printed.",
       "evidenceNote": "Direct page states submissions open and separately specifies submissions close 5pm on the recorded date.",
       "checked": "2026-11-07",
       "disclosure": "Submissions may be published online; personal contact details are removed. Publication of names is not promised confidential.",
@@ -2809,6 +2810,12 @@
           "title": "Official inquiry or participation invitation",
           "access": "Primary source reviewed; any unresolved field is noted above",
           "supports": "Purpose, responsible body, participation route and source-specific conditions"
+        },
+        {
+          "url": "https://www.parliament.act.gov.au/parliamentary-business/in-committees/committees-11th-assembly/integrity-commission-and-statutory-office-holders/inquiry-into-the-electoral-eligibility-amendment-bill-2026",
+          "title": "Current exact inquiry extension notice",
+          "access": "Ordinary PowerShell native HTTPS 200 on 16 December 2026",
+          "supports": "Continued invitation and extended 5 pm closing date, without a timezone"
         }
       ],
       "relatedLinks": [
@@ -2825,7 +2832,9 @@
           "after": " and carry that context into your research."
         }
       ],
-      "committeeId": "act-committee-integrity-commission-and-statutory-office-holders"
+      "committeeId": "act-committee-integrity-commission-and-statutory-office-holders",
+      "statusChecked": "2026-12-16",
+      "statusNote": "The current exact invitation remains open and gives the extended 5 pm 2027-02-26 closing date; no timezone is printed."
     },
     {
       "id": "act-anti-consorting",
