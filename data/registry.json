@@ -78010,7 +78010,7 @@
       "kind": "parliamentary hearing observation",
       "body": "Senate Select Committee on Productivity in Australia",
       "place": "Australia",
-      "status": "upcoming",
+      "status": "closed",
       "purpose": "An advertised parliamentary public-hearing observation window. This listing does not invite or guarantee a speaking role.",
       "method": "Check the official hearing page for its current program, venue, public access and any broadcast arrangements before making plans. Witness participation and public admission were not confirmed by the accessible announcement.",
       "opens": null,
@@ -78024,7 +78024,7 @@
       "disclosure": "Recording, broadcasting and evidence-publication conditions were not confirmed from the accessible feed. Review the committee program before participating.",
       "sourceUrl": "https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Productivity_in_Australia/ProductivityinAustralia/Public_Hearings",
       "checked": "2026-12-02",
-      "verification": "The official RSS feed was read through ordinary native HTTPS on 2 December and advertises the stated hearing date. The specific linked HTML page returned 403 and was inaccessible through the web reader. No exact session time or source timezone is inferred from RSS publication timestamps.",
+      "verification": "The official RSS feed was read through ordinary native HTTPS on 2 December and advertises the stated hearing date. The specific linked HTML page returned 403 and was inaccessible through the web reader. No exact session time or source timezone is inferred from RSS publication timestamps. Scoped 16 December event-window review: The advertised 2026-12-04 observation window has elapsed. This archives only that dated opportunity; no actual proceeding, cancellation, hearing outcome or end of the inquiry/review is asserted. The native APH hearing page and RSS access returned 403; no later hearing is verified by this check.",
       "event": {
         "date": "2026-12-04",
         "startTime": null,
@@ -78061,7 +78061,9 @@
       "connections": [],
       "priority": 0,
       "relatedLinks": [],
-      "committeeId": "federal-senate-24195"
+      "committeeId": "federal-senate-24195",
+      "statusChecked": "2026-12-16",
+      "statusNote": "The advertised 2026-12-04 observation window has elapsed. This archives only that dated opportunity; no actual proceeding, cancellation, hearing outcome or end of the inquiry/review is asserted."
     },
     {
       "id": "nsw-north-rothbury-ambulance-station-ref-2026",
