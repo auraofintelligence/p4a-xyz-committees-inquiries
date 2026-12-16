@@ -83301,6 +83301,73 @@
         "event.timezone"
       ],
       "uncertaintyReason": "The detailed programme is TBA. No hours or timezone are inferred."
+    },
+    {
+      "jurisdiction": "federal",
+      "participationLevel": "federal",
+      "kind": "government consultation",
+      "body": "Australian Treasury",
+      "place": "Australia",
+      "status": "open",
+      "opens": null,
+      "checked": "2026-12-16",
+      "parliamentary": false,
+      "groups": [],
+      "connections": [
+        {
+          "url": "https://p4a.xyz/pages/twinkle-housing.html",
+          "title": "Twinkle 05: Housing",
+          "type": "twinkle",
+          "reason": "The consultation directly concerns construction requirements, homebuilding costs and housing delivery."
+        }
+      ],
+      "priority": 1,
+      "relatedLinks": [],
+      "id": "federal-treasury-national-construction-code-reform-2026",
+      "title": "National Construction Code reforms to reduce housing costs",
+      "purpose": "Comment on possible accessibility, residential energy-efficiency and other building requirements, construction productivity, consumer choice and national consistency.",
+      "method": "Submit through the official consultation website. Prepare DOCX or RTF, with PDF accepted as an alternative, and read the linked submission guidance. The first response page requires agreement to the privacy collection statement; no agreement or onward response was made.",
+      "deadline": {
+        "date": "2027-01-15",
+        "time": null,
+        "timezone": "AEST",
+        "precision": "end-of-day",
+        "note": "The specific invitation gives a date only. Its linked Treasury submission guidelines, independently read native 200 on 16 December, permit submission until midnight AEST on the closing day."
+      },
+      "eligibility": "Treasury seeks relevant views from the public and interested organisations; no narrower eligibility restriction was stated in the readable specific invitation.",
+      "disclosure": "The first response-page notice requires name, email and organisation details for the online route; Treasury may contact contributors for related feedback. Information is stored in Australia through Converlens and may be shared with Treasury staff, contractors, ministerial offices or relevant agencies. Linked guidelines say accepted submissions and names are usually published; confidentiality may be requested with reasons and details on a separate page. The form also collects location and says approved AI tools may assist analysis under safeguards and staff review.",
+      "sourceUrl": "https://consult.treasury.gov.au/c2026-827325",
+      "verification": "Native Treasury catalogue 200 on 16 December explicitly labels this specific call Open and gives the retained closing date. Native detail and response requests returned only JavaScript shells. The official web-reader copies of the specific invitation and first privacy response page were readable and labelled crawled today, 16 December 2026. These are retrieved copies, not independent successful origin-body reads. The native Treasury catalogue gives 15 December 2026 as the opening date, while the retrieved specific invitation says 14 December. No resolved opening date is assigned.",
+      "sources": [
+        {
+          "url": "https://treasury.gov.au/consultation",
+          "title": "Native Treasury consultation catalogue",
+          "access": "Ordinary native HTTPS 200 on 16 December 2026, first 20 rows reviewed",
+          "supports": "Specific open label, title and closing date; opening-date conflict retained"
+        },
+        {
+          "url": "https://consult.treasury.gov.au/c2026-827325",
+          "title": "Specific official Treasury invitation",
+          "access": "Native 200 JavaScript shell; official retrieved web-reader copy crawled 16 December 2026",
+          "supports": "Scope, response route, linked rules and date-only closing deadline"
+        },
+        {
+          "url": "https://consult.treasury.gov.au/c2026-827325/consultation",
+          "title": "Specific first response-page privacy notice",
+          "access": "Official retrieved web-reader copy crawled 16 December 2026; no agreement or response",
+          "supports": "Personal-information collection, sharing and online-route requirements"
+        },
+        {
+          "url": "https://treasury.gov.au/submission-guidelines",
+          "title": "Treasury submission guidelines",
+          "access": "Ordinary native HTTPS 200 on 16 December 2026",
+          "supports": "Midnight AEST common cutoff, publication and confidentiality rules"
+        }
+      ],
+      "uncertaintyFields": [
+        "opens"
+      ],
+      "uncertaintyReason": "The native Treasury catalogue gives 15 December 2026 as the opening date, while the retrieved specific invitation says 14 December. No resolved opening date is assigned."
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
