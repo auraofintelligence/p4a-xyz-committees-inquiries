@@ -80625,7 +80625,7 @@
       "kind": "government consultation",
       "body": "Transport for NSW",
       "place": "Dapto, New South Wales",
-      "status": "open",
+      "status": "unverified",
       "purpose": "Comment on the Review of Environmental Factors and concept design for new south-facing M1 Princes Motorway ramps at Dapto.",
       "method": "Complete the linked submission form, with optional document upload. The project also advertises a community session at Dapto Ribbonwood Centre on Saturday 5 December from 10 am to 1 pm. Earlier 2 and 3 December sessions are historical.",
       "opens": "2026-11-30",
@@ -80640,7 +80640,7 @@
       "disclosure": "The form requires acknowledgement that supplied personal information will be kept on Transport for NSW and contractor stakeholder databases under its privacy guidelines. Subscription to updates is a separate option. Complete publication/confidentiality handling was not independently confirmed.",
       "sourceUrl": "https://www.nsw.gov.au/have-your-say/south-facing-ramps-at-dapto-ref",
       "checked": "2026-12-04",
-      "verification": "The specific official invitation and linked public response page were read through ordinary native HTTPS on 4 December 2026. No response, registration, consent or contact occurred. The response form explicitly supplies the midnight deadline. The invitation supplies the 5 December session without a timezone.",
+      "verification": "The specific official invitation and linked public response page were read through ordinary native HTTPS on 4 December 2026. No response, registration, consent or contact occurred. The response form explicitly supplies the midnight deadline. The invitation supplies the 5 December session without a timezone. Scoped 16 December current-acceptance check: The native 200 invitation retains 13 December. Its specific linked submission route returned native HTTP 403, so continuing acceptance or an extension could not be confirmed.",
       "sources": [
         {
           "url": "https://www.nsw.gov.au/have-your-say/south-facing-ramps-at-dapto-ref",
@@ -80670,9 +80670,12 @@
       },
       "uncertaintyFields": [
         "event.timezone",
-        "disclosure"
+        "disclosure",
+        "status"
       ],
-      "uncertaintyReason": "Only the specifically described invitation and readable conditions were checked. Unpublished timezone and unread form-specific conditions are not inferred."
+      "uncertaintyReason": "The native 200 invitation retains 13 December. Its specific linked submission route returned native HTTP 403, so continuing acceptance or an extension could not be confirmed.",
+      "statusChecked": "2026-12-16",
+      "statusNote": "The native 200 invitation retains 13 December. Its specific linked submission route returned native HTTP 403, so continuing acceptance or an extension could not be confirmed."
     },
     {
       "id": "wa-speewah-fluorite-referral-2026",
