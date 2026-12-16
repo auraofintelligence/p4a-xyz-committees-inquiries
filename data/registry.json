@@ -83886,6 +83886,61 @@
       "priority": 2,
       "relatedLinks": [],
       "statusNote": "Upcoming discussion, not a current written call or a verified opening date."
+    },
+    {
+      "id": "nt-alice-springs-outstanding-mailed-survey-2026",
+      "title": "Alice Springs land-use review: return an outstanding mailed survey",
+      "jurisdiction": "nt",
+      "participationLevel": "state",
+      "kind": "limited government survey return invitation",
+      "body": "Northern Territory Planning Commission",
+      "place": "Alice Springs, Northern Territory",
+      "status": "open",
+      "purpose": "Let original mailed-survey recipients contribute outstanding household feedback to the regional land-use review analysis.",
+      "method": "If you received a survey by mail and have not returned it, post it back or use its supplied QR code as soon as possible. The general public online survey remains closed.",
+      "opens": null,
+      "deadline": {
+        "date": null,
+        "time": null,
+        "timezone": null,
+        "precision": "not-published",
+        "label": "Return as soon as possible",
+        "note": "The later notice prints no new final cutoff. Do not transfer this limited return invitation to the closed general online survey."
+      },
+      "eligibility": "Only recipients of an unreturned mailed Community Profile and Liveability Survey are expressly invited by this notice. No public self-enrolment route is offered.",
+      "disclosure": "The later return notice does not specify paper or QR response collection conditions. Check the original mailed questionnaire and its notice; confidentiality for that exact method was not independently verified.",
+      "sourceUrl": "https://haveyoursay.nt.gov.au/alice-springs-regional-land-use-review/news_feed/thank-you-alice-springs",
+      "checked": "2026-12-16",
+      "verification": "Specific official notice and parent project read through native PowerShell HTTPS 200 on 16 December. The exact general online survey still expressly says concluded. Private mailed material and its QR destination were not available or tested.",
+      "sources": [
+        {
+          "url": "https://haveyoursay.nt.gov.au/alice-springs-regional-land-use-review/news_feed/thank-you-alice-springs",
+          "title": "Official later notice to outstanding mailed-survey recipients",
+          "access": "Native PowerShell HTTPS 200 body read on 16 December 2026",
+          "supports": "Limited postal/QR return invitation, as-soon-as-possible wording and distinction from closed general survey.",
+          "checked": "2026-12-16"
+        },
+        {
+          "url": "https://haveyoursay.nt.gov.au/alice-springs-regional-land-use-review/surveys/alice-springs-liveability-survey",
+          "title": "General online Community Profile and Liveability Survey",
+          "access": "Native PowerShell HTTPS 200 body read on 16 December 2026",
+          "supports": "General online tool remains expressly concluded.",
+          "checked": "2026-12-16"
+        }
+      ],
+      "parliamentary": false,
+      "groups": [],
+      "connections": [
+        {
+          "url": "https://p4a.xyz/pages/housing-simulations.html",
+          "title": "Housing simulations",
+          "type": "system",
+          "reason": "The household survey informs regional land use, housing, services and future development."
+        }
+      ],
+      "priority": 2,
+      "relatedLinks": [],
+      "statusNote": "A limited later method for original mailed-survey recipients, separate from the archived public online round."
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
