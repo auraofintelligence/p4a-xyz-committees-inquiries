@@ -76613,7 +76613,7 @@
       "kind": "council survey",
       "body": "Sunshine Coast Council",
       "place": "Birtinya, Sunshine Coast, Queensland",
-      "status": "open",
+      "status": "closed",
       "purpose": "Comment on the proposed expansion of the parking permit area, its boundary, parking spillover and effects on safety and access.",
       "method": "Review the proposal and complete the council’s online survey.",
       "opens": "2026-11-16",
@@ -76628,7 +76628,7 @@
       "disclosure": "The collection notice says public reporting uses de-identified feedback. Read the linked notice for how the council uses personal information.",
       "sourceUrl": "https://haveyoursay.sunshinecoast.qld.gov.au/proposed-birtinya-parking-permit-area",
       "checked": "2026-11-18",
-      "verification": "The primary invitation and supporting official sources listed here were checked on 18 November 2026.",
+      "verification": "Closure-only review on 16 December 2026: The specific invitation expressly says consultation closed on Friday 11 December 2026 and that Council will review feedback before preparing recommendations. Earlier dates, methods, eligibility and disclosure conditions are retained as historical invitation facts. Previous verification: The primary invitation and supporting official sources listed here were checked on 18 November 2026.",
       "sources": [
         {
           "url": "https://haveyoursay.sunshinecoast.qld.gov.au/proposed-birtinya-parking-permit-area",
@@ -76641,6 +76641,13 @@
           "title": "Council’s official Have Your Say catalogue",
           "access": "directly read",
           "supports": "Current open consultation"
+        },
+        {
+          "url": "https://haveyoursay.sunshinecoast.qld.gov.au/proposed-birtinya-parking-permit-area",
+          "title": "Official project: scoped contribution-round closure",
+          "access": "Direct native PowerShell HTTPS 200 body read on 16 December 2026",
+          "supports": "The specific invitation expressly says consultation closed on Friday 11 December 2026 and that Council will review feedback before preparing recommendations.",
+          "checked": "2026-12-16"
         }
       ],
       "parliamentary": false,
@@ -76648,7 +76655,9 @@
       "connections": [],
       "priority": 0,
       "relatedLinks": [],
-      "councilId": "qld-council-6720"
+      "councilId": "qld-council-6720",
+      "statusNote": "The recorded consultation round is closed. The proposal has not been represented as adopted; the source makes future implementation conditional on approval.",
+      "statusChecked": "2026-12-16"
     },
     {
       "id": "sunshine-coast-alexandra-headland-beach-access-ramp-2026",
