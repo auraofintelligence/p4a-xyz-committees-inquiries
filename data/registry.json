@@ -78429,7 +78429,7 @@
       "kind": "government consultation",
       "body": "NSW National Parks and Wildlife Service",
       "place": "Gardens of Stone State Conservation Area, New South Wales",
-      "status": "open",
+      "status": "unverified",
       "purpose": "Comment on proposed mountain-bike trails, signage and visitor facilities, and measures addressing environmental, cultural-heritage and landscape impacts.",
       "method": "Use the online route on the official consultation page, email gardensofstonesca@environment.nsw.gov.au, or post to Gardens of Stone State Conservation Area Project Team, PO Box 552, Katoomba NSW 2780.",
       "opens": "2026-11-11",
@@ -78444,7 +78444,7 @@
       "disclosure": "The project-specific conditions for publishing individual responses or contributor details were not confirmed. Review the official collection notice before providing personal information.",
       "sourceUrl": "https://www.nsw.gov.au/have-your-say/gardens-of-stone-mountain-bike-network",
       "checked": "2026-12-02",
-      "verification": "The specific official invitation and its current linked destination were read through ordinary Windows HTTPS with normal TLS/default headers on 2 December 2026. Only the described participation round is represented; no project approval, completed hearing, consent or broader catalogue coverage is inferred.",
+      "verification": "The specific official invitation and its current linked destination were read through ordinary Windows HTTPS with normal TLS/default headers on 2 December 2026. Only the described participation round is represented; no project approval, completed hearing, consent or broader catalogue coverage is inferred. Scoped 16 December current-acceptance check: The specific NSW invitation returned native HTTP 403 with a no-longer-available message after its retained 10 December cutoff. Current response-tool acceptance and any extension remain unverified.",
       "sources": [
         {
           "url": "https://www.nsw.gov.au/have-your-say/gardens-of-stone-mountain-bike-network",
@@ -78459,9 +78459,12 @@
       "priority": 0,
       "relatedLinks": [],
       "uncertaintyFields": [
-        "disclosure"
+        "disclosure",
+        "status"
       ],
-      "uncertaintyReason": "The project-specific response publication conditions were not independently confirmed."
+      "uncertaintyReason": "The specific NSW invitation returned native HTTP 403 with a no-longer-available message after its retained 10 December cutoff. Current response-tool acceptance and any extension remain unverified.",
+      "statusChecked": "2026-12-16",
+      "statusNote": "The specific NSW invitation returned native HTTP 403 with a no-longer-available message after its retained 10 December cutoff. Current response-tool acceptance and any extension remain unverified."
     },
     {
       "id": "nsw-north-arm-road-rezoning-2026",
