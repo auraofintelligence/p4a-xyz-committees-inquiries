@@ -77572,7 +77572,7 @@
       "kind": "Council consultation",
       "body": "Redland City Council",
       "place": "Victoria Point Reserve, Redland City",
-      "status": "open",
+      "status": "closed",
       "purpose": "Share experiences of access, movement and parking at Victoria Point Reserve to inform a destination access plan. This is a reserve-specific consultation, not a Minjerribah planning round.",
       "method": "Complete the linked survey and/or add location markers to the interactive map on the official project.",
       "deadline": {
@@ -77585,8 +77585,8 @@
       "eligibility": "Council invites people with experience of accessing or travelling around the reserve. No narrower restriction was verified.",
       "disclosure": "The portal privacy statement and terms apply. Map contributions may be public and remain online; individual survey publication and response-specific confidentiality were not established. Read each tool notice before participating.",
       "sourceUrl": "https://yoursay.redland.qld.gov.au/lets-talk-access",
-      "checked": "2026-12-02",
-      "verification": "The specific official invitation and listed supporting sources were read on 2 December 2026. Unverified tool or disclosure details are identified separately.",
+      "checked": "2026-12-16",
+      "verification": "Closure-only review on 16 December 2026: The Council project expressly closes both the survey and map after the 23 November to 13 December round and says feedback is under review. The map remains viewable; its older timeline has not advanced. Earlier dates, methods, eligibility and disclosure conditions are retained as historical invitation facts. Previous verification: The specific official invitation and listed supporting sources were read on 2 December 2026. Unverified tool or disclosure details are identified separately.",
       "sources": [
         {
           "url": "https://yoursay.redland.qld.gov.au/lets-talk-access",
@@ -77608,6 +77608,13 @@
           "access": "Direct native HTTP 200 on 2 December 2026",
           "supports": "Scope, contribution method, published dates and source-specific limits",
           "checked": "2026-12-02"
+        },
+        {
+          "url": "https://yoursay.redland.qld.gov.au/lets-talk-access",
+          "title": "Official project: scoped contribution-round closure",
+          "access": "Direct native PowerShell HTTPS 200 body read on 16 December 2026",
+          "supports": "The Council project expressly closes both the survey and map after the 23 November to 13 December round and says feedback is under review. The map remains viewable; its older timeline has not advanced.",
+          "checked": "2026-12-16"
         }
       ],
       "parliamentary": false,
@@ -77617,7 +77624,8 @@
       "connections": [],
       "priority": 0,
       "relatedLinks": [],
-      "councilId": "qld-council-6250"
+      "councilId": "qld-council-6250",
+      "statusNote": "The Victoria Point contribution round is closed. Feedback is being reviewed; no Destination Access Plan or parking change is asserted."
     },
     {
       "id": "act-domestic-violence-agencies-hearing-2026-12-04",
