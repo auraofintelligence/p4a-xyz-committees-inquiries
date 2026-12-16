@@ -78249,7 +78249,7 @@
       "kind": "government consultation",
       "body": "WaterNSW and NSW Health",
       "place": "New South Wales",
-      "status": "open",
+      "status": "closed",
       "purpose": "Comment on the proposed agreement for cooperation on drinking-water catchments, storages, water quality and public-health responsibilities.",
       "method": "Use the Comment on the proposed MoU submission form on the official project page. Its published configuration does not require registration.",
       "opens": null,
@@ -78264,13 +78264,19 @@
       "disclosure": "Submissions may be public. Avoid unnecessary personal information and clearly request withholding of any part that should not be published; automatic email disclaimers are insufficient. Anonymous summaries may be used, legal disclosure may apply, and submissions must be provided to Parliament's Legislation Review Committee.",
       "sourceUrl": "https://www.nsw.gov.au/have-your-say/review-of-waternsw-memorandum",
       "checked": "2026-12-02",
-      "verification": "The specific official invitation and its current linked destination were read through ordinary Windows HTTPS with normal TLS/default headers on 2 December 2026. Only the described participation round is represented; no project approval, completed hearing, consent or broader catalogue coverage is inferred.",
+      "verification": "The specific official invitation and its current linked destination were read through ordinary Windows HTTPS with normal TLS/default headers on 2 December 2026. Only the described participation round is represented; no project approval, completed hearing, consent or broader catalogue coverage is inferred. Scoped 16 December status check: the exact official destination returned native HTTPS 200. The specific project now explicitly says the consultation is closed. Its retained cutoff is 11:59 pm on 9 December 2026; no timezone is printed.",
       "sources": [
         {
           "url": "https://www.nsw.gov.au/have-your-say/review-of-waternsw-memorandum",
           "title": "Official NSW Government invitation",
           "access": "Ordinary native HTTPS 200, with final destination recorded in evidence",
           "supports": "Purpose, responsible body, participation route, literal deadline and source-specific caveats"
+        },
+        {
+          "url": "https://www.haveyoursay.nsw.gov.au/review-waternsw-memorandum-understanding-nsw-health",
+          "title": "Specific official contribution-round closure",
+          "access": "Ordinary native HTTPS 200 on 16 December 2026",
+          "supports": "The specific project now explicitly says the consultation is closed. Its retained cutoff is 11:59 pm on 9 December 2026; no timezone is printed."
         }
       ],
       "parliamentary": false,
@@ -78281,7 +78287,9 @@
       "uncertaintyFields": [
         "opens"
       ],
-      "uncertaintyReason": "The opening date was not independently confirmed."
+      "uncertaintyReason": "The opening date was not independently confirmed.",
+      "statusChecked": "2026-12-16",
+      "statusNote": "The specific project now explicitly says the consultation is closed. Its retained cutoff is 11:59 pm on 9 December 2026; no timezone is printed."
     },
     {
       "id": "nsw-blacktown-pcli-environmental-review-2026",
