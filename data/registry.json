@@ -76185,19 +76185,19 @@
       "status": "open",
       "purpose": "Comment on the draft water affecting activities control policy used for activities that can affect water resources.",
       "method": "Read the draft and contact Green Adelaide by email at dew.greenadelaide@sa.gov.au or by telephone using the agency’s invitation.",
-      "opens": null,
+      "opens": "2026-11-09",
       "deadline": {
-        "date": null,
+        "date": "2026-12-18",
         "time": null,
         "timezone": null,
-        "precision": "unknown",
-        "note": "No cutoff was published on the accessible official project and agency pages."
+        "precision": "date",
+        "note": "The specific current YourSAy date panel supplies 18 December 2026 without a closing hour or timezone."
       },
       "eligibility": "Green Adelaide invites interested community members and stakeholders.",
       "disclosure": "The official invitation does not state a project-specific publication or confidentiality policy.",
       "sourceUrl": "https://www.greenadelaide.sa.gov.au/water-plans-permits",
-      "checked": "2026-11-18",
-      "verification": "The primary invitation and supporting official sources listed here were checked on 18 November 2026.",
+      "checked": "2026-12-16",
+      "verification": "The primary invitation and supporting official sources listed here were checked on 18 November 2026. Scoped 16 December 2026 check (previous record check 2026-11-18): Both the specific YourSAy invitation and agency water-plans page returned native HTTPS 200. The current project supplies 9 November opening and 18 December closing dates and marks Open as active. The agency directly retains feedback by email or telephone. Embedded online tool details and project-specific disclosure terms were not fully verified.",
       "sources": [
         {
           "url": "https://www.greenadelaide.sa.gov.au/water-plans-permits",
@@ -76210,6 +76210,12 @@
           "title": "Official YourSAy project",
           "access": "directly read",
           "supports": "Current invitation and context"
+        },
+        {
+          "url": "https://yoursay.sa.gov.au/water-affecting-activities-control-policy",
+          "title": "Current YourSAy date panel",
+          "access": "native HTTPS 200 directly read on 16 December 2026",
+          "supports": "9 November opening, 18 December date-only cutoff and active open stage"
         }
       ],
       "parliamentary": false,
@@ -76218,9 +76224,9 @@
       "priority": 0,
       "relatedLinks": [],
       "uncertaintyFields": [
-        "deadline"
+        "disclosure"
       ],
-      "uncertaintyReason": "The official invitation is current. The public closing time could not be verified."
+      "uncertaintyReason": "The date-only deadline and agency feedback method are now verified. No project-specific publication or confidentiality policy is stated on the reviewed invitation."
     },
     {
       "id": "sa-mental-health-commissioner-next-term-survey-2026",
