@@ -83735,6 +83735,44 @@
         "disclosure"
       ],
       "uncertaintyReason": "The exact opening date and individual-response publication conditions were not confirmed from the specific readable project. No timezone is printed."
+    },
+    {
+      "id": "nsw-saving-our-species-draft-strategies-2026",
+      "title": "Saving our Species: 15 draft conservation strategies",
+      "jurisdiction": "nsw",
+      "participationLevel": "state",
+      "kind": "government consultation",
+      "body": "NSW Department of Climate Change, Energy, the Environment and Water",
+      "place": "New South Wales",
+      "status": "open",
+      "purpose": "Comment on priority areas, threats and conservation actions in 15 draft threatened-species strategies under the Biodiversity Conservation Act 2016.",
+      "method": "Use the department feedback form, email savingourspecies@environment.nsw.gov.au or post to the Threatened Species and Ecosystems Branch, Locked Bag 5022, Parramatta NSW 2124. The form permits comments on multiple species, one at a time; its submit button requires CAPTCHA.",
+      "opens": "2026-12-08",
+      "deadline": {
+        "date": "2027-01-25",
+        "time": "17:00",
+        "timezone": null,
+        "precision": "date-time-zone-unconfirmed",
+        "note": "The specific invitation prints a closing hour without a timezone."
+      },
+      "eligibility": "Community members and interested stakeholders may provide relevant feedback and supporting evidence.",
+      "disclosure": "The department collects personal details for the consultation and does not share them without consent unless permitted or required by law. Missing requested information may prevent acceptance. Access/correction rights are explained. Submissions may be public unless the contributor requests otherwise.",
+      "sourceUrl": "https://www.environment.nsw.gov.au/topics/animals-and-plants/threatened-species/saving-our-species-program/public-register-conservation-strategies/draft-conservation-strategies-consultation",
+      "checked": "2026-12-16",
+      "verification": "The specific official invitation and described public collection notice were read through ordinary native HTTPS 200 on 16 December 2026. Publicly embedded page data was read where the platform uses JavaScript. No response, registration, agreement, contact or account creation occurred. Only this contribution round is represented; no decision or completed event is inferred.",
+      "sources": [
+        {
+          "url": "https://www.environment.nsw.gov.au/topics/animals-and-plants/threatened-species/saving-our-species-program/public-register-conservation-strategies/draft-conservation-strategies-consultation",
+          "title": "Specific official participation invitation",
+          "access": "Ordinary native HTTPS 200 on 16 December 2026",
+          "supports": "Scope, responsible body, current invitation, method, literal closing date and readable conditions"
+        }
+      ],
+      "parliamentary": false,
+      "groups": [],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": []
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
