@@ -82672,7 +82672,7 @@
       "kind": "government consultation",
       "body": "Northern Territory Department of Lands, Planning and Environment, Petroleum Regulations Unit",
       "place": "Northern Territory",
-      "status": "open",
+      "status": "closed",
       "purpose": "Comment on the Beetaloo Central Development Area Exploration and Appraisal Environment Management Plan EP117, submitted by Tamboran B2. The advertised scope includes up to 12 petroleum wells, associated hydraulic fracturing, access tracks, well pads and camps.",
       "method": "Read the linked EMP and appendices, then complete the official comment form. If the form is inaccessible, the invitation also accepts email to TAM5.EP117@nt.gov.au or post to the Petroleum Regulations Unit, PO Box 3675, Darwin NT 0801 before the closing date.",
       "opens": "2026-11-17",
@@ -82687,8 +82687,8 @@
       "disclosure": "The invitation says information in public submissions will be published unless confidentiality is requested. The form requires a given name, offers a name/contact-details confidentiality checkbox and warns that submissions may still be disclosed under the Information Act 2002 or as required by law. The displayed form accepts comments and an optional attachment up to 5 MB. No guarantee of confidentiality is inferred.",
       "sourceUrl": "https://haveyoursay.nt.gov.au/emps-under-assessment",
       "sourceDateChecked": "2026-12-04",
-      "checked": "2026-12-04",
-      "verification": "Fresh official project and public response-page bodies were read on 4 December 2026 using ordinary HTTPS. No response was entered or submitted. The check verifies the invitation and displayed participation conditions, not end-to-end form operation.",
+      "checked": "2026-12-16",
+      "verification": "Closure-only review on 16 December 2026: The exact Beetaloo EP117 form and its named project block both expressly say the survey has concluded after the retained 15 December cutoff. Both public bodies were directly read through ordinary native PowerShell HTTPS 200. No extension was shown. Earlier scope, dates, methods and disclosure facts are retained. Previous verification: Fresh official project and public response-page bodies were read on 4 December 2026 using ordinary HTTPS. No response was entered or submitted. The check verifies the invitation and displayed participation conditions, not end-to-end form operation.",
       "sources": [
         {
           "url": "https://haveyoursay.nt.gov.au/emps-under-assessment",
@@ -82703,6 +82703,20 @@
           "access": "Ordinary native HTTPS 200 body directly read on 4 December 2026",
           "supports": "Current named form, comment/attachment fields and publication/confidentiality conditions",
           "checked": "2026-12-04"
+        },
+        {
+          "url": "https://haveyoursay.nt.gov.au/emps-under-assessment",
+          "title": "Official named project block: comment-round closure",
+          "access": "Native PowerShell HTTPS 200 body read on 16 December 2026",
+          "supports": "The exact Beetaloo EP117 form and its named project block both expressly say the survey has concluded after the retained 15 December cutoff.",
+          "checked": "2026-12-16"
+        },
+        {
+          "url": "https://haveyoursay.nt.gov.au/emps-under-assessment/surveys/tam1-emp1121",
+          "title": "Exact official comment form: concluded status",
+          "access": "Native PowerShell HTTPS 200 body read on 16 December 2026",
+          "supports": "Explicit concluded status for this specific form; no form response entered.",
+          "checked": "2026-12-16"
         }
       ],
       "parliamentary": false,
@@ -82714,7 +82728,8 @@
           "url": "https://haveyoursay.nt.gov.au/emps-under-assessment/surveys/tam1-emp1121",
           "title": "Official Beetaloo EP117 comment form"
         }
-      ]
+      ],
+      "statusNote": "The recorded public-comment round is closed. No approval, licence grant or completion of the wider assessment is implied."
     },
     {
       "id": "nt-sill80-ilmenite-mining-licence-comments-2026",
