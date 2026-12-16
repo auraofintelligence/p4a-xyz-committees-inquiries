@@ -1593,8 +1593,8 @@
       "title": "Australia’s postal services",
       "purpose": "Examine sustainability and accessibility of postal services across Australia.",
       "body": "House Standing Committee on Communications, the Arts and Sport",
-      "status": "open",
-      "verification": "Official invitation, inquiry detail and supporting index reviewed on 2026-11-06. Field-specific uncertainty is stated separately.",
+      "status": "unverified",
+      "verification": "Official invitation, inquiry detail and supporting index reviewed on 2026-11-06. Field-specific uncertainty is stated separately. Scoped 16 December current-acceptance check: Native inquiry request returned HTTP 403 and the web reader had no readable body. The retained 7 December 5 pm Canberra-time deadline has passed; current acceptance or an extension remains unverified.",
       "verificationFields": [
         "status",
         "deadline.date",
@@ -1652,7 +1652,13 @@
         }
       ],
       "relatedLinks": [],
-      "committeeId": "federal-house-24185"
+      "committeeId": "federal-house-24185",
+      "statusChecked": "2026-12-16",
+      "statusNote": "Native inquiry request returned HTTP 403 and the web reader had no readable body. The retained 7 December 5 pm Canberra-time deadline has passed; current acceptance or an extension remains unverified.",
+      "uncertaintyFields": [
+        "status"
+      ],
+      "uncertaintyReason": "Native inquiry request returned HTTP 403 and the web reader had no readable body. The retained 7 December 5 pm Canberra-time deadline has passed; current acceptance or an extension remains unverified."
     },
     {
       "id": "federal-defence-afv-facilities-stage3",
