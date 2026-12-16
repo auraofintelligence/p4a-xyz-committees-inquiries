@@ -76658,7 +76658,7 @@
       "kind": "council survey",
       "body": "Sunshine Coast Council",
       "place": "Alexandra Headland, Sunshine Coast, Queensland",
-      "status": "open",
+      "status": "closed",
       "purpose": "Comment on the proposed accessible beach ramp and a separate widened ramp for beach maintenance access.",
       "method": "View the artist impressions and complete the council’s survey.",
       "opens": "2026-11-18",
@@ -76672,8 +76672,8 @@
       "eligibility": "Council invites community feedback on the design.",
       "disclosure": "Council says it will publish the consultation outcomes and explain how feedback was considered. Individual-response disclosure was not verified.",
       "sourceUrl": "https://haveyoursay.sunshinecoast.qld.gov.au/all-abilities-beach-access-ramp-alex",
-      "checked": "2026-11-18",
-      "verification": "The primary invitation and supporting official sources listed here were checked on 18 November 2026.",
+      "checked": "2026-12-16",
+      "verification": "Closure-only review on 16 December 2026: The specific project describes the completed 18 November to 11 December 2026 engagement period, thanks contributors and says feedback will now be reviewed. The Council hub places it in Closed. Earlier dates, methods, eligibility and disclosure conditions are retained as historical invitation facts. Previous verification: The primary invitation and supporting official sources listed here were checked on 18 November 2026.",
       "sources": [
         {
           "url": "https://haveyoursay.sunshinecoast.qld.gov.au/all-abilities-beach-access-ramp-alex",
@@ -76686,6 +76686,13 @@
           "title": "Council’s official Have Your Say catalogue",
           "access": "directly read",
           "supports": "Current open consultation"
+        },
+        {
+          "url": "https://haveyoursay.sunshinecoast.qld.gov.au/all-abilities-beach-access-ramp-alex",
+          "title": "Official project: scoped contribution-round closure",
+          "access": "Direct native PowerShell HTTPS 200 body read on 16 December 2026",
+          "supports": "The specific project describes the completed 18 November to 11 December 2026 engagement period, thanks contributors and says feedback will now be reviewed. The Council hub places it in Closed.",
+          "checked": "2026-12-16"
         }
       ],
       "parliamentary": false,
@@ -76693,7 +76700,8 @@
       "connections": [],
       "priority": 0,
       "relatedLinks": [],
-      "councilId": "qld-council-6720"
+      "councilId": "qld-council-6720",
+      "statusNote": "The recorded design-feedback round has concluded. Proceeding to detailed design or construction remains conditional."
     },
     {
       "id": "federal-treasury-better-regulation-measures-2026",
