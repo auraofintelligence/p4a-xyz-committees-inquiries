@@ -78675,28 +78675,34 @@
       "kind": "government consultation",
       "body": "NSW Department of Climate Change, Energy, the Environment and Water",
       "place": "Macleay catchment, New South Wales",
-      "status": "open",
+      "status": "closed",
       "purpose": "Comment on proposed water-sharing rules in the draft replacement plan for the Macleay Unregulated and Alluvial Water Sources.",
       "method": "Use the online submission route on the department's consultation page, email water.enquiries@dcceew.nsw.gov.au, or post to Macleay Unregulated and Alluvial Water Sources WSP, NSW DCCEEW, Locked Bag 5022, Parramatta NSW 2124.",
       "opens": "2026-10-21",
       "deadline": {
         "date": "2026-12-15",
-        "time": null,
+        "time": "17:00",
         "timezone": null,
-        "precision": "date",
-        "note": "No timezone is printed by the reviewed invitation. No closing hour is assigned where the visible invitation gives a date only."
+        "precision": "date-time-zone-unconfirmed",
+        "note": "The current specific department closure notice confirms 5 pm Tuesday 15 December 2026. No timezone is printed."
       },
       "eligibility": "Local communities, water users, interest groups, businesses and other interested parties are invited.",
       "disclosure": "The project-specific conditions for publishing individual responses or contributor details were not confirmed. Review the official collection notice before providing personal information.",
       "sourceUrl": "https://www.nsw.gov.au/have-your-say/draft-macleay-water-sharing-plan",
       "checked": "2026-12-02",
-      "verification": "The specific official invitation and its current linked destination were read through ordinary Windows HTTPS with normal TLS/default headers on 2 December 2026. Only the described participation round is represented; no project approval, completed hearing, consent or broader catalogue coverage is inferred.",
+      "verification": "The specific official invitation and its current linked destination were read through ordinary Windows HTTPS with normal TLS/default headers on 2 December 2026. Only the described participation round is represented; no project approval, completed hearing, consent or broader catalogue coverage is inferred. Scoped 16 December native HTTPS 200 department check: The specific department page explicitly marks public exhibition closed and thanks submitters. It confirms the round ended at 5 pm on 15 December; no timezone is printed.",
       "sources": [
         {
           "url": "https://www.nsw.gov.au/have-your-say/draft-macleay-water-sharing-plan",
           "title": "Official NSW Government invitation",
           "access": "Ordinary native HTTPS 200, with final destination recorded in evidence",
           "supports": "Purpose, responsible body, participation route, literal deadline and source-specific caveats"
+        },
+        {
+          "url": "https://www.water.dcceew.nsw.gov.au/our-work/plans-and-strategies/water-sharing-plans/public-exhibition-and-comment-sought/macleay",
+          "title": "Specific department public-exhibition closure",
+          "access": "Ordinary native HTTPS 200 on 16 December 2026",
+          "supports": "Explicit closure and 5 pm 15 December cutoff; no plan approval inferred"
         }
       ],
       "parliamentary": false,
@@ -78707,7 +78713,9 @@
       "uncertaintyFields": [
         "disclosure"
       ],
-      "uncertaintyReason": "The invitation gives a closing date without a closing hour or timezone. Its advertised November webinar and community meetings are past events; no new meeting is inferred."
+      "uncertaintyReason": "The invitation gives a closing date without a closing hour or timezone. Its advertised November webinar and community meetings are past events; no new meeting is inferred.",
+      "statusChecked": "2026-12-16",
+      "statusNote": "The specific department page explicitly marks public exhibition closed and thanks submitters. It confirms the round ended at 5 pm on 15 December; no timezone is printed."
     },
     {
       "id": "qld-georgina-diamantina-draft-water-plan-2026",
