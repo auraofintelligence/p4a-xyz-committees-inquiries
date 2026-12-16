@@ -80866,7 +80866,7 @@
       "jurisdiction": "act",
       "level": "state-territory",
       "kind": "parliamentary public hearing",
-      "status": "upcoming",
+      "status": "closed",
       "purpose": "Observe the advertised hearing on electoral representation in the ACT. The written-submission round closed separately and is not reopened by this hearing listing.",
       "body": "ACT Legislative Assembly Standing Committee on Integrity Commission and Statutory Office Holders",
       "method": "Watch the Assembly public webcast using the official hearing schedule, or check the Assembly attendance guide for in-person observation. Giving evidence requires committee invitation or agreement; the advertised event is not an unrestricted public speaking session.",
@@ -80889,7 +80889,7 @@
       "sourceUrl": "https://www.parliament.act.gov.au/parliamentary-business/in-committees/public-hearings-schedule",
       "sourceDateChecked": "2026-12-04",
       "checked": "2026-12-04",
-      "verification": "On 4 December 2026 the native 200 hearing index directly linked the native 200 one-page program for Tuesday 8 December, 10:00 am to 10:30 am. The program was extracted and visually inspected. The native 200 inquiry page still lists an earlier 24 November hearing and states written submissions closed on 30 October at 5 pm; late requests are at committee discretion. This is a separate future public observation event, not an open written call or a claim that proceedings occurred.",
+      "verification": "On 4 December 2026 the native 200 hearing index directly linked the native 200 one-page program for Tuesday 8 December, 10:00 am to 10:30 am. The program was extracted and visually inspected. The native 200 inquiry page still lists an earlier 24 November hearing and states written submissions closed on 30 October at 5 pm; late requests are at committee discretion. This is a separate future public observation event, not an open written call or a claim that proceedings occurred. Scoped 16 December review: the exact inquiry and transcript-index pages were read native PowerShell HTTPS 200. The exact inquiry page now lists the 8 December 10 am to 10:30 am hearing, and the transcript index lists an 8 December entry for this inquiry. The advertised 2026-12-08 observation window has elapsed. This archives that dated opportunity only, without asserting a hearing outcome, cancellation or the end of the inquiry.",
       "parliamentary": true,
       "groups": [],
       "participationLevel": "state",
@@ -80924,6 +80924,18 @@
           "access": "Ordinary native HTTPS 200 directly read on 4 December 2026",
           "supports": "Public attendance and broadcast arrangements; route redirects to the Visit page hearing section",
           "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.parliament.act.gov.au/parliamentary-business/in-committees/committees-11th-assembly/integrity-commission-and-statutory-office-holders/inquiry-into-electoral-representation-in-the-act",
+          "title": "Exact inquiry hearing details rechecked",
+          "access": "Ordinary PowerShell native HTTPS 200 on 16 December 2026",
+          "supports": "The exact inquiry page now lists the 8 December 10 am to 10:30 am hearing, and the transcript index lists an 8 December entry for this inquiry."
+        },
+        {
+          "url": "https://www.hansard.act.gov.au/Hansard/11th-assembly/committee-transcripts.htm",
+          "title": "Current official committee transcript index",
+          "access": "Ordinary PowerShell native HTTPS 200 on 16 December 2026",
+          "supports": "Scoped transcript-index cross-check only; individual transcript contents not reread"
         }
       ],
       "relatedLinks": [
@@ -80936,7 +80948,9 @@
           "title": "Public hearing program"
         }
       ],
-      "committeeId": "act-committee-integrity-commission-and-statutory-office-holders"
+      "committeeId": "act-committee-integrity-commission-and-statutory-office-holders",
+      "statusChecked": "2026-12-16",
+      "statusNote": "The advertised 2026-12-08 observation window has elapsed. This archives that dated opportunity only, without asserting a hearing outcome, cancellation or the end of the inquiry."
     },
     {
       "id": "nsw-sydney-desalination-prices-written-2026",
