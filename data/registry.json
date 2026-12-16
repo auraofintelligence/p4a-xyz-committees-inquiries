@@ -77656,7 +77656,7 @@
       "jurisdiction": "act",
       "level": "state-territory",
       "kind": "parliamentary public hearing",
-      "status": "upcoming",
+      "status": "closed",
       "purpose": "Observe the committee hearing on the named Bill inquiry. The written-submission round is separate and its closure is not reopened by the hearing listing.",
       "body": "ACT Legislative Assembly Standing Committee on Legal Affairs",
       "method": "Watch the Assembly public webcast using the official hearing schedule, or check the Assembly attendance guide for in-person observation. Giving evidence requires committee invitation or agreement; the advertised event is not an unrestricted public speaking session.",
@@ -77679,7 +77679,7 @@
       "sourceUrl": "https://www.parliament.act.gov.au/parliamentary-business/in-committees/public-hearings-schedule",
       "sourceDateChecked": "2026-12-02",
       "checked": "2026-12-02",
-      "verification": "Fresh ordinary native 200 hearing index and inquiry bodies were read on 2 December 2026. The hearing is scheduled, not evidence that proceedings have occurred. The current inquiry body still carries an older open-submission label alongside its 13 November cutoff; this hearing record does not reopen that previously archived written round.",
+      "verification": "Fresh ordinary native 200 hearing index and inquiry bodies were read on 2 December 2026. The hearing is scheduled, not evidence that proceedings have occurred. The current inquiry body still carries an older open-submission label alongside its 13 November cutoff; this hearing record does not reopen that previously archived written round. Scoped 16 December review: the exact inquiry and transcript-index pages were read native PowerShell HTTPS 200. The exact inquiry page still lists the 4 December 9 am to 11:50 am advertised hearing, and the transcript index now lists a 4 December entry for this inquiry. The advertised 2026-12-04 observation window has elapsed. This archives that dated opportunity only, without asserting a hearing outcome, cancellation or the end of the inquiry.",
       "parliamentary": true,
       "groups": [],
       "participationLevel": "state",
@@ -77714,6 +77714,18 @@
           "access": "Native 200 PDF independently extracted and both pages visually inspected on 2 December 2026",
           "supports": "Dated witness program, 9 am start and 11:50 am scheduled finish",
           "checked": "2026-12-02"
+        },
+        {
+          "url": "https://www.parliament.act.gov.au/parliamentary-business/in-committees/committees-11th-assembly/legal-affairs/inquiry-into-domestic-violence-agencies-amendment-bill-2026",
+          "title": "Exact inquiry hearing details rechecked",
+          "access": "Ordinary PowerShell native HTTPS 200 on 16 December 2026",
+          "supports": "The exact inquiry page still lists the 4 December 9 am to 11:50 am advertised hearing, and the transcript index now lists a 4 December entry for this inquiry."
+        },
+        {
+          "url": "https://www.hansard.act.gov.au/Hansard/11th-assembly/committee-transcripts.htm",
+          "title": "Current official committee transcript index",
+          "access": "Ordinary PowerShell native HTTPS 200 on 16 December 2026",
+          "supports": "Scoped transcript-index cross-check only; individual transcript contents not reread"
         }
       ],
       "relatedLinks": [
@@ -77726,7 +77738,9 @@
           "title": "Public hearing program"
         }
       ],
-      "committeeId": "act-committee-legal-affairs"
+      "committeeId": "act-committee-legal-affairs",
+      "statusChecked": "2026-12-16",
+      "statusNote": "The advertised 2026-12-04 observation window has elapsed. This archives that dated opportunity only, without asserting a hearing outcome, cancellation or the end of the inquiry."
     },
     {
       "id": "nt-private-security-bill-public-briefing-2026-12-04",
