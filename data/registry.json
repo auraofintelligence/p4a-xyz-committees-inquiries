@@ -80954,7 +80954,7 @@
       "kind": "public hearing",
       "body": "Independent Pricing and Regulatory Tribunal",
       "place": "New South Wales",
-      "status": "upcoming",
+      "status": "closed",
       "purpose": "Ask questions and comment on IPART's proposed approach to Sydney Desalination Plant prices.",
       "method": "Register through IPART's linked event page for the Teams Webinar. The access link is delivered by email one day before the event. Speaking and questions are advertised, subject to the organiser's arrangements.",
       "opens": null,
@@ -80969,7 +80969,7 @@
       "disclosure": "The event prohibits AI meeting bots, automated capture, recording, transcription and livestreaming by attendees. Registration includes agreement to these recording conditions. The linked IPART privacy policy and ticket-form collection terms were not separately reviewed.",
       "sourceUrl": "https://www.ipart.nsw.gov.au/review/water-metro-pricing/sydney-desalination-prices-1-july-2027",
       "checked": "2026-12-04",
-      "verification": "The specific official invitation and linked public response page were read through ordinary native HTTPS on 4 December 2026. No response, registration, consent or contact occurred. The NSW invitation gives 15 December from 11 am to 1 pm without a timezone. IPART's public registration page displays 10 am to noon AEST. These are retained as distinct source representations without assigning an unprinted timezone to the NSW invitation.",
+      "verification": "The specific official invitation and linked public response page were read through ordinary native HTTPS on 4 December 2026. No response, registration, consent or contact occurred. The NSW invitation gives 15 December from 11 am to 1 pm without a timezone. IPART's public registration page displays 10 am to noon AEST. These are retained as distinct source representations without assigning an unprinted timezone to the NSW invitation. Scoped 16 December event-window review: The advertised 2026-12-15 observation window has elapsed. This archives only that dated opportunity; no actual proceeding, cancellation, hearing outcome or end of the inquiry/review is asserted. The native 200 IPART review still advertises the retained 15 December hearing; no rescheduled event was identified in this page.",
       "sources": [
         {
           "url": "https://www.ipart.nsw.gov.au/review/water-metro-pricing/sydney-desalination-prices-1-july-2027",
@@ -81012,7 +81012,9 @@
         "event.timezone",
         "disclosure"
       ],
-      "uncertaintyReason": "Only the specifically described invitation and readable conditions were checked. Unpublished timezone and unread form-specific conditions are not inferred."
+      "uncertaintyReason": "Only the specifically described invitation and readable conditions were checked. Unpublished timezone and unread form-specific conditions are not inferred.",
+      "statusChecked": "2026-12-16",
+      "statusNote": "The advertised 2026-12-15 observation window has elapsed. This archives only that dated opportunity; no actual proceeding, cancellation, hearing outcome or end of the inquiry/review is asserted."
     },
     {
       "id": "nsw-grafton-hospital-ref-addendum-2026",
