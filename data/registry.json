@@ -84233,6 +84233,48 @@
           "title": "Official card-review survey"
         }
       ]
+    },
+    {
+      "id": "qld-building-easier-to-build-8632",
+      "title": "Building Legislation (Making it Easier to Build) Amendment Bill 2026",
+      "jurisdiction": "qld",
+      "participationLevel": "state",
+      "kind": "parliamentary bill inquiry",
+      "body": "State Development, Infrastructure and Works Committee, Queensland Parliament",
+      "place": "QLD",
+      "status": "unverified",
+      "purpose": "Comment on construction regulation, regulator effectiveness and housing or infrastructure delivery.",
+      "method": "The indexed invitation links an online submission tool; contact the secretariat if written evidence is impractical. The tool was not tested.",
+      "opens": null,
+      "deadline": {
+        "date": "2027-01-05",
+        "time": "12:00",
+        "timezone": null,
+        "precision": "date-time-zone-unconfirmed",
+        "note": "Indexed official invitation supplies this cutoff without a timezone; live confirmation is unavailable."
+      },
+      "eligibility": "All interested parties. Full name, organisational authority where applicable, and two contact methods are requested.",
+      "disclosure": "Name and submission may be published; requested confidentiality is at committee discretion.",
+      "sourceUrl": "https://www.parliament.qld.gov.au/Work-of-Committees/Inquiries/Inquiry-Details?id=8632",
+      "checked": "2026-12-16",
+      "verification": "Indexed official body labelled crawled five days ago read on 16 December. Exact live URL returned HTTPS 403; reader open failed. Current acceptance remains unverified.",
+      "statusNote": "An indexed invitation is available, but current live acceptance could not be confirmed.",
+      "proceedings": "Hearing advertised for 11 or 12 January 2027 in Brisbane; date unconfirmed.",
+      "sources": [
+        {
+          "url": "https://www.parliament.qld.gov.au/Work-of-Committees/Inquiries/Inquiry-Details?id=8632",
+          "title": "Official inquiry invitation: indexed body",
+          "access": "Indexed official body; native HTTPS 403 and reader open failure on 16 December 2026",
+          "supports": "Invitation, proposed cutoff, submission conditions and separate proceedings; live status unverified.",
+          "checked": "2026-12-16"
+        }
+      ],
+      "parliamentary": true,
+      "committeeId": "qld-committee-272",
+      "groups": [],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": []
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
