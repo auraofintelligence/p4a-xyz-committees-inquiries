@@ -77251,7 +77251,7 @@
       "kind": "government consultation",
       "body": "Western Australian Department of Energy and Economic Diversification",
       "place": "Western Australia",
-      "status": "open",
+      "status": "closed",
       "purpose": "Comment on implementation of the proposed instruments adopting the nationally agreed Gas Pipelines Package into Western Australia gas access law.",
       "method": "Read the information paper, draft instruments and optional feedback template. Email written submissions to gasnetworkpolicy@deed.wa.gov.au, with supporting evidence of direct impacts where possible.",
       "opens": null,
@@ -77265,21 +77265,28 @@
       "eligibility": "Stakeholders are invited to comment on implementation issues in the draft adoption instruments. The nationally agreed policy underpinning the package is outside the stated feedback scope.",
       "disclosure": "The department says it will publish submissions on its website unless confidentiality is specifically requested.",
       "sourceUrl": "https://www.wa.gov.au/government/document-collections/consultation-western-australias-adoption-of-the-national-gas-law-gas-pipelines-package",
-      "checked": "2026-11-20",
-      "verification": "The official consultation invitation and document list were directly read on 20 November 2026. This invitation is separate from the consequential gas access funding consultation.",
+      "checked": "2026-12-16",
+      "verification": "The official consultation invitation and document list were directly read on 20 November 2026. This invitation is separate from the consequential gas access funding consultation. Scoped 16 December 2026 check (previous record check 2026-11-20): The specific invitation was reread natively and its last advertised cutoff remains 2026-12-09 at 5 pm AWST. The current Energy Policy WA hub, updated 15 December, expressly lists this named round under Closed consultations. No later extension was found in those checked sources. This closes the contribution round, without asserting completion of the wider reform.",
       "sources": [
         {
           "url": "https://www.wa.gov.au/government/document-collections/consultation-western-australias-adoption-of-the-national-gas-law-gas-pipelines-package",
           "title": "Official Gas Pipelines Package consultation",
           "access": "directly read",
           "supports": "Implementation scope, written submission route, explicit AWST deadline and confidentiality"
+        },
+        {
+          "url": "https://www.wa.gov.au/organisation/energy-policy-wa/consultations-and-reviews",
+          "title": "Current Energy Policy WA closed-consultation table",
+          "access": "native HTTPS 200 directly read on 16 December 2026",
+          "supports": "Named-round closed classification and retained cutoff"
         }
       ],
       "parliamentary": false,
       "groups": [],
       "connections": [],
       "priority": 0,
-      "relatedLinks": []
+      "relatedLinks": [],
+      "statusNote": "The specific invitation was reread natively and its last advertised cutoff remains 2026-12-09 at 5 pm AWST. The current Energy Policy WA hub, updated 15 December, expressly lists this named round under Closed consultations. No later extension was found in those checked sources. This closes the contribution round, without asserting completion of the wider reform."
     },
     {
       "id": "wa-bonney-downs-wind-farm-per-2026",
