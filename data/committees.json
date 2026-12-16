@@ -21,8 +21,10 @@
       "jurisdiction": "tas",
       "sourceUrl": "https://www.parliament.tas.gov.au/committees/legislative-council/current-committees",
       "checked": "2026-11-07",
-      "listedCount": 23,
-      "note": "Counts represent directory entries; the collective government-business scrutiny entry may represent more than one panel."
+      "listedCount": 24,
+      "note": "Counts represent directory entries; the collective government-business scrutiny entry may represent more than one panel.",
+      "inventoryCountChecked": "2026-12-16",
+      "inventoryCountNote": "Stored committee-entry count includes the scoped House of Assembly Government Businesses Scrutiny Committee 2026 addition checked 16 December 2026. The directory-wide source review retains its 7 November date. Current-directory presence does not establish an accepting-submissions count."
     },
     {
       "jurisdiction": "qld",
@@ -4130,6 +4132,20 @@
       ],
       "houseNote": "The specific official detail identifies Legislative Council authority. No broader house or committee membership audit was undertaken.",
       "participationNote": "Committee existence and the separate written invitation are distinct records. The published call also accepts expressions of interest in giving oral evidence; an expression of interest does not itself grant a speaking slot."
+    },
+    {
+      "id": "tas-committee-ha-government-businesses-scrutiny-2026",
+      "jurisdiction": "tas",
+      "name": "House of Assembly Government Businesses Scrutiny Committee 2026",
+      "sourceUrl": "https://www.parliament.tas.gov.au/committees/house-of-assembly/select-committees/government-businesses-scrutiny-committee-2026",
+      "house": "House of Assembly",
+      "type": "Select",
+      "checked": "2026-12-16",
+      "status": "current",
+      "purpose": "Scrutinise the activities, performance, practices and economic management of specified government businesses under the House resolution for 7-10 December 2026.",
+      "verification": "The official current-committee directory was read as a retrieved copy labelled crawled today on 16 December 2026. The specific House committee page and establishing resolution returned native HTTPS 200 and were read the same day. The page identifies seven members, administration, timetables and 7-10 December transcripts/broadcasts. The resolution text was extracted without visual-layout assurance. This is a scoped directory addition, not a complete directory or membership refresh.",
+      "inquiries": [],
+      "participationNote": "Distinct from the Legislative Council Government Businesses Scrutiny Committees A and B. The House committee page records the elapsed 7-10 December proceedings. Generic submission/witness guidance does not establish a new written invitation or a general speaking slot."
     }
   ]
 }
