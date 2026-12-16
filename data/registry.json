@@ -83018,6 +83018,55 @@
         "reportingDate"
       ],
       "uncertaintyReason": "The primary page gives a 1 April 2027 reporting date while its terms PDF prints 1 April 2026. This report-date conflict does not change the separately stated 29 January 2027 contribution deadline."
+    },
+    {
+      "id": "act-dpa08-thoroughbred-park-2026",
+      "title": "Inquiry into Draft Plan Amendment 08: Thoroughbred Park Precinct",
+      "jurisdiction": "act",
+      "participationLevel": "state",
+      "kind": "parliamentary inquiry",
+      "parliamentary": true,
+      "groups": [],
+      "body": "Standing Committee on Environment and Planning",
+      "committeeId": "act-committee-epc",
+      "place": "Australian Capital Territory",
+      "status": "open",
+      "purpose": "Provide evidence responding to proposed Draft Plan Amendment 08 for Thoroughbred Park Precinct, referred under the Planning Act 2023. The committee is to prepare a report on that amendment.",
+      "method": "Email LACommitteeEnvironment@parliament.act.gov.au (preferred), or post to the named committee, ACT Legislative Assembly, GPO Box 1020, Canberra ACT 2601. Address the specific inquiry terms.",
+      "opens": "2026-12-10",
+      "deadline": {
+        "date": "2027-01-29",
+        "time": "17:00",
+        "timezone": null,
+        "precision": "date-time-zone-unconfirmed",
+        "note": "The specific invitation states 5 pm on 29 January 2027 without a timezone. Reporting dates are separate."
+      },
+      "eligibility": "Any person or organisation may provide relevant evidence prepared for the committee and not published elsewhere. Include name and contact details. Anonymous submissions are not accepted; withholding a name or confidentiality may be requested.",
+      "disclosure": "The specific invitation says submissions may be published with contact details removed. Shared Assembly guidance says accepted submissions and names normally become public, while withholding or confidentiality may be requested for committee consideration. Do not share a submission before the committee accepts and authorises publication.",
+      "sourceUrl": "https://www.parliament.act.gov.au/parliamentary-business/in-committees/committees-11th-assembly/EPC/inquiry-into-dpa-08-thoroughbred-park-precinct",
+      "checked": "2026-12-16",
+      "verification": "The exact official invitation was read from a successful ordinary PowerShell native HTTPS 200 body on 16 December 2026. The linked submission guide was separately read native 200. The primary page states that submissions should respond to the proposed amendment; linked planning attachments were not fully reviewed.",
+      "sources": [
+        {
+          "url": "https://www.parliament.act.gov.au/parliamentary-business/in-committees/committees-11th-assembly/EPC/inquiry-into-dpa-08-thoroughbred-park-precinct",
+          "title": "Specific official inquiry invitation",
+          "access": "Ordinary PowerShell native HTTPS 200 on 16 December 2026",
+          "supports": "Terms, responsible committee, explicit open invitation, email/post route, 5 pm 29 January cutoff and publication conditions"
+        },
+        {
+          "url": "https://www.parliament.act.gov.au/get-involved/guides/submissions",
+          "title": "Assembly submission guidance",
+          "access": "Ordinary PowerShell native HTTPS 200 on 16 December 2026",
+          "supports": "Eligibility, contact details, committee acceptance, publication and confidentiality requests"
+        }
+      ],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": [],
+      "uncertaintyFields": [
+        "detailCoverage"
+      ],
+      "uncertaintyReason": "The primary invitation and its stated amendment scope are verified; linked planning attachments were not fully reviewed."
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
