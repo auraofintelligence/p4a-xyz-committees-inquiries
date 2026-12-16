@@ -83773,6 +83773,47 @@
       "connections": [],
       "priority": 0,
       "relatedLinks": []
+    },
+    {
+      "id": "nsw-snowy-biodiversity-certification-2026",
+      "title": "Snowy Mountains strategic biodiversity certification application",
+      "jurisdiction": "nsw",
+      "participationLevel": "state",
+      "kind": "government consultation",
+      "body": "Regional Growth NSW Development Corporation",
+      "place": "Snowy Mountains Special Activation Precinct, New South Wales",
+      "status": "open",
+      "purpose": "Comment on the proposed strategic biodiversity certification, biodiversity assessment reports and conservation-management plans for Growth and Catalyst precincts around Jindabyne.",
+      "method": "Read the exhibited application and supporting documents, then email planning@rgdc.nsw.gov.au or post written comments to Regional Growth NSW Development Corporation, Locked Bag 21, Orange NSW 2800.",
+      "opens": "2026-12-09",
+      "deadline": {
+        "date": "2027-01-26",
+        "time": null,
+        "timezone": null,
+        "precision": "date",
+        "note": "The specific invitation prints a date without a closing hour or timezone."
+      },
+      "eligibility": "Interested parties and members of the public may make written submissions during exhibition.",
+      "disclosure": "The invitation links the department privacy statement. That statement says submissions, names unless withholding is requested, suburbs and included personal information may be published; submissions may be forwarded to public authorities or applicants. Contact details may support notifications. Avoid including personal information you do not want published.",
+      "sourceUrl": "https://www.nsw.gov.au/have-your-say/snowy-biodiversity-certification",
+      "checked": "2026-12-16",
+      "verification": "The specific official invitation and described public collection notice were read through ordinary native HTTPS 200 on 16 December 2026. Publicly embedded page data was read where the platform uses JavaScript. No response, registration, agreement, contact or account creation occurred. Only this contribution round is represented; no decision or completed event is inferred.",
+      "sources": [
+        {
+          "url": "https://www.nsw.gov.au/have-your-say/snowy-biodiversity-certification",
+          "title": "Specific official participation invitation",
+          "access": "Ordinary native HTTPS 200 on 16 December 2026",
+          "supports": "Scope, responsible body, current invitation, method, literal closing date and readable conditions"
+        }
+      ],
+      "parliamentary": false,
+      "groups": [],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": [],
+      "additionalSources": [
+        "https://www.nsw.gov.au/departments-and-agencies/dpird/access-information/privacy-statement"
+      ]
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
