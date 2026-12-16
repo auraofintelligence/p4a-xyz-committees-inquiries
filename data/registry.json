@@ -78059,7 +78059,7 @@
       "jurisdiction": "nt",
       "level": "state-territory",
       "kind": "parliamentary public briefing",
-      "status": "upcoming",
+      "status": "closed",
       "purpose": "Observe the committee receiving background information on the Bill from the invited government department. Public observation is separate from lodging written evidence.",
       "body": "Legislative Scrutiny Committee",
       "method": "The official upcoming-briefing list says this meeting is open to the public in the Litchfield Room, Level 3, Parliament House. Check the official list for changes. Presenting evidence is by committee invitation; this is not an open microphone session.",
@@ -78074,8 +78074,8 @@
       "disclosure": "The program names the invited departmental witnesses. Assembly guidance says public hearings are usually public and broadcast, while committees can hold private hearings. No private registration or personal-information collection was undertaken.",
       "sourceUrl": "https://parliament.nt.gov.au/committees/list/legislative-scrutiny-committee/84-2026",
       "sourceDateChecked": "2026-12-02",
-      "verification": "Official inquiry, upcoming-briefing index and program text were read on 2 December 2026. They advertise the 4 December public briefing. The program identifies invited government witnesses; no actual proceedings or public speaking entitlement is inferred.",
-      "checked": "2026-12-02",
+      "verification": "Observation-window review on 16 December 2026: the official inquiry page now links a corrected Public Briefing Transcript for Serial 84 on 4 December. The PDF title page names the same Bill, session hours and Litchfield Room as the recorded event. Text was read; screenshot access failed, so no new PDF visual verification is claimed. The current upcoming-hearings table is empty in the retrieved body. Earlier advertised hours and participation limits remain historical facts. Previous verification: Official inquiry, upcoming-briefing index and program text were read on 2 December 2026. They advertise the 4 December public briefing. The program identifies invited government witnesses; no actual proceedings or public speaking entitlement is inferred.",
+      "checked": "2026-12-16",
       "parliamentary": true,
       "groups": [],
       "participationLevel": "state",
@@ -78110,6 +78110,27 @@
           "access": "Official retrieved body read; copy crawled last month; native 403",
           "supports": "Witnesses are invited; public observation is a separate method",
           "checked": "2026-12-02"
+        },
+        {
+          "url": "https://parliament.nt.gov.au/committees/list/legislative-scrutiny-committee/84-2026",
+          "title": "Official inquiry: completed-briefing transcript link",
+          "access": "Official retrieved body labelled crawled today read on 16 December 2026; ordinary native HTTPS 403",
+          "supports": "Specific corrected transcript link for the 4 December briefing.",
+          "checked": "2026-12-16"
+        },
+        {
+          "url": "https://parliament.nt.gov.au/__data/assets/pdf_file/0005/1667363/Corrected-Transcript-Public-Briefing-Serial-84-Friday-4-December-2026.pdf",
+          "title": "Corrected public briefing transcript, Serial 84, 4 December 2026",
+          "access": "Official retrieved PDF title and opening text read on 16 December 2026; screenshot unavailable",
+          "supports": "Same Bill, date, session hours and room as the recorded briefing; observed proceedings record.",
+          "checked": "2026-12-16"
+        },
+        {
+          "url": "https://parliament.nt.gov.au/committees/upcoming-public-hearings",
+          "title": "Official upcoming public hearings and briefings",
+          "access": "Official retrieved body labelled crawled today read on 16 December 2026; ordinary native HTTPS 403",
+          "supports": "No event remains in the inspected upcoming table; not an independent exhaustive schedule claim.",
+          "checked": "2026-12-16"
         }
       ],
       "relatedLinks": [
@@ -78120,6 +78141,10 @@
         {
           "url": "https://parliament.nt.gov.au/committees/upcoming-public-hearings",
           "title": "Check the current public briefing list"
+        },
+        {
+          "url": "https://parliament.nt.gov.au/__data/assets/pdf_file/0005/1667363/Corrected-Transcript-Public-Briefing-Serial-84-Friday-4-December-2026.pdf",
+          "title": "Corrected transcript of the 4 December briefing"
         }
       ],
       "committeeId": "nt-legislative-scrutiny-committee",
@@ -78130,7 +78155,8 @@
         "timezone": null,
         "venue": "Litchfield Room, Level 3, Parliament House, Darwin",
         "note": "Official inquiry and upcoming-briefing pages print these hours without a timezone. The schedule is subject to change."
-      }
+      },
+      "statusNote": "The 4 December public-observation window has ended. The inquiry now links a corrected transcript for this exact briefing; written contributions and the wider inquiry remain separate."
     },
     {
       "id": "sa-barn-hill-native-vegetation-2026",
