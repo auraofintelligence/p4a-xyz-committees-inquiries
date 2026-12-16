@@ -82785,6 +82785,51 @@
       "priority": 0,
       "relatedLinks": [],
       "submissionUrl": "https://consultation.epa.wa.gov.au/seven-day-comment-on-referrals/hybrid-electricity-generation-system-hegs/consultation/intro/"
+    },
+    {
+      "id": "wa-kwinana-reciprocating-engine-facility-per-2026",
+      "title": "Kwinana Reciprocating Engine Facility public environmental review",
+      "jurisdiction": "wa",
+      "participationLevel": "state",
+      "kind": "government consultation",
+      "body": "Environmental Protection Authority, Western Australia",
+      "place": "Kwinana Strategic Industrial Area, Western Australia",
+      "status": "open",
+      "purpose": "Make a public submission on the environmental review of the proposed 300 MW gas-fired Kwinana Reciprocating Engine Facility on the retired Kwinana Power Station site.",
+      "method": "Use the linked online submission form, permitting Word or PDF attachments under 8 MB. Alternatively post to the EPA Chair, Locked Bag 10, Joondalup DC WA 6919, or deliver to EPA, Prime House, 8 Davidson Terrace, Joondalup WA 6027.",
+      "opens": "2026-12-07",
+      "deadline": {
+        "date": "2026-12-20",
+        "time": null,
+        "timezone": null,
+        "precision": "date",
+        "note": "Public submissions must be received by 20 December 2026. No closing hour or timezone is printed."
+      },
+      "eligibility": "The specific invitation identifies the audience as the public. No additional age or residence restriction is stated on the reviewed invitation or first response page.",
+      "disclosure": "The first response-page consent says comments will be provided to the proponent for a response. Specifically request confidentiality for any material including name or contact details. A request does not automatically prevent disclosure under freedom of information law, for procedural fairness or other applicable law.",
+      "sourceUrl": "https://consultation.epa.wa.gov.au/open-for-submissions/kwinana-reciprocating-engine-facility-per/",
+      "checked": "2026-12-16",
+      "verification": "The specific invitation and first response page returned native HTTPS 200 and were read on 16 December 2026. The open finder contains four results on one page, including this call. Only the first response page was read; later pages were not advanced and no response was sent. Underlying proposal documents and environmental merits were not independently audited.",
+      "sources": [
+        {
+          "url": "https://consultation.epa.wa.gov.au/open-for-submissions/kwinana-reciprocating-engine-facility-per/",
+          "title": "Specific EPA environmental-review invitation",
+          "access": "native HTTPS 200 directly read on 16 December 2026",
+          "supports": "Scope, public audience, dates and online/post/delivery methods"
+        },
+        {
+          "url": "https://consultation.epa.wa.gov.au/open-for-submissions/kwinana-reciprocating-engine-facility-per/consultation/intro/",
+          "title": "First EPA submission-form page",
+          "access": "native HTTPS 200 directly read on 16 December 2026",
+          "supports": "Optional Word/PDF attachments under 8 MB, proponent disclosure and confidentiality limits"
+        }
+      ],
+      "parliamentary": false,
+      "groups": [],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": [],
+      "submissionUrl": "https://consultation.epa.wa.gov.au/open-for-submissions/kwinana-reciprocating-engine-facility-per/consultation/intro/"
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
