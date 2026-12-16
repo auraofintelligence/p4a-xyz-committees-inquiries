@@ -80355,9 +80355,9 @@
       "kind": "government consultation",
       "body": "Crown Lands, NSW Department of Planning, Housing and Infrastructure",
       "place": "Candelo Common, Bega Valley, New South Wales",
-      "status": "unverified",
+      "status": "closed",
       "purpose": "Comment on the draft framework for Candelo Common's future use, maintenance, funding, conservation, grazing, recreation and bushfire management.",
-      "method": "The published exhibition ended at 5 pm AEDT on 2 December. The page still links an online submission route, but acceptance after that cutoff is not confirmed.",
+      "method": "The draft-plan exhibition and its submission round are now closed. The official page says Crown Lands will consider the submissions before finalising the plan.",
       "opens": "2026-11-05",
       "deadline": {
         "date": "2026-12-02",
@@ -80370,13 +80370,19 @@
       "disclosure": "The project-specific conditions for publishing individual responses or contributor details were not confirmed. Review the official collection notice before providing personal information.",
       "sourceUrl": "https://www.nsw.gov.au/have-your-say/draft-common-management-plan-for-candelo",
       "checked": "2026-12-02",
-      "verification": "The specific official invitation and its current linked destination were read through ordinary Windows HTTPS with normal TLS/default headers on 2 December 2026. Only the described participation round is represented; no project approval, completed hearing, consent or broader catalogue coverage is inferred.",
+      "verification": "The specific official invitation and its current linked destination were read through ordinary Windows HTTPS with normal TLS/default headers on 2 December 2026. Only the described participation round is represented; no project approval, completed hearing, consent or broader catalogue coverage is inferred. Scoped 16 December status check: the exact official destination returned native HTTPS 200. The current Crown Lands page, marked updated 7 December 2026, explicitly says submissions are closed after its 2 December 5 pm AEDT exhibition cutoff.",
       "sources": [
         {
           "url": "https://www.nsw.gov.au/have-your-say/draft-common-management-plan-for-candelo",
           "title": "Official NSW Government invitation",
           "access": "Ordinary native HTTPS 200, with final destination recorded in evidence",
           "supports": "Purpose, responsible body, participation route, literal deadline and source-specific caveats"
+        },
+        {
+          "url": "https://www.crownland.nsw.gov.au/projects-and-public-notices/notifications/current-notices-and-notifications/draft-common-management-plan-for-candelo-common",
+          "title": "Specific official contribution-round closure",
+          "access": "Ordinary native HTTPS 200 on 16 December 2026",
+          "supports": "The current Crown Lands page, marked updated 7 December 2026, explicitly says submissions are closed after its 2 December 5 pm AEDT exhibition cutoff."
         }
       ],
       "parliamentary": false,
@@ -80385,12 +80391,11 @@
       "priority": 0,
       "relatedLinks": [],
       "uncertaintyFields": [
-        "status",
         "disclosure"
       ],
-      "uncertaintyReason": "The specific current page retains the elapsed 5 pm AEDT cutoff and invitation text. No explicit tool-closure or extension was verified; no current acceptance is inferred.",
-      "statusNote": "The specific current page retains the elapsed 5 pm AEDT cutoff and invitation text. No explicit tool-closure or extension was verified; no current acceptance is inferred.",
-      "statusChecked": "2026-12-02"
+      "uncertaintyReason": "Individual-response publication and collection conditions remain unconfirmed; the round closure is now explicit.",
+      "statusNote": "The current Crown Lands page, marked updated 7 December 2026, explicitly says submissions are closed after its 2 December 5 pm AEDT exhibition cutoff.",
+      "statusChecked": "2026-12-16"
     },
     {
       "id": "wa-child-protection-delivery-2026",
