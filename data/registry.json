@@ -81144,7 +81144,7 @@
       "kind": "government consultation",
       "body": "NSW Health Infrastructure",
       "place": "Grafton, New South Wales",
-      "status": "open",
+      "status": "unverified",
       "purpose": "Comment on the REF addendum for additional Grafton Base Hospital scope, including maternity fit-out, another acute-services level, demolition and parking. The original approved project scope is excluded.",
       "method": "Review the official project invitation and use its advertised feedback facility. A working response form and its specific collection notice were not independently established from the native body.",
       "opens": null,
@@ -81159,7 +81159,7 @@
       "disclosure": "Publication, confidentiality and detailed response-tool collection conditions were not confirmed from the readable invitation. Check the official response notice before contributing.",
       "sourceUrl": "https://www.nsw.gov.au/have-your-say/grafton-base-hospital-planning-addendum",
       "checked": "2026-12-04",
-      "verification": "The named official invitation was read through ordinary native HTTPS on 4 December 2026 after enumeration of the public NSW finder. Only this contribution round is represented; no approval, final listing, operational road change, attendance or completed event is inferred. Literal dates, times and source conflicts are preserved.",
+      "verification": "The named official invitation was read through ordinary native HTTPS on 4 December 2026 after enumeration of the public NSW finder. Only this contribution round is represented; no approval, final listing, operational road change, attendance or completed event is inferred. Literal dates, times and source conflicts are preserved. Scoped 16 December current-acceptance check: The native 200 specific project retains midnight 15 December and a response form with the elapsed end date. No explicit current acceptance or extension after that cutoff was confirmed.",
       "sources": [
         {
           "url": "https://www.nsw.gov.au/have-your-say/grafton-base-hospital-planning-addendum",
@@ -81176,9 +81176,12 @@
       "uncertaintyFields": [
         "opens",
         "method",
-        "disclosure"
+        "disclosure",
+        "status"
       ],
-      "uncertaintyReason": "Unconfirmed fields are identified in the method, deadline and disclosure notes. Unprinted times/timezones and unread response-tool conditions are not inferred."
+      "uncertaintyReason": "The native 200 specific project retains midnight 15 December and a response form with the elapsed end date. No explicit current acceptance or extension after that cutoff was confirmed.",
+      "statusChecked": "2026-12-16",
+      "statusNote": "The native 200 specific project retains midnight 15 December and a response form with the elapsed end date. No explicit current acceptance or extension after that cutoff was confirmed."
     },
     {
       "id": "nsw-woollahra-station-activation-ref-2026",
