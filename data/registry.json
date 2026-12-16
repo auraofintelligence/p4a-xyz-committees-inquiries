@@ -82740,6 +82740,51 @@
       "priority": 0,
       "relatedLinks": [],
       "submissionUrl": "https://consultation.epa.wa.gov.au/seven-day-comment-on-referrals/pilgangoora-operation-life-of-mine/consultation/intro/"
+    },
+    {
+      "id": "wa-rottnest-hegs-referral-2026",
+      "title": "Wadjemup / Rottnest hybrid electricity generation referral comments",
+      "jurisdiction": "wa",
+      "participationLevel": "state",
+      "kind": "government consultation",
+      "body": "Environmental Protection Authority, Western Australia",
+      "place": "Wadjemup / Rottnest Island, Western Australia",
+      "status": "open",
+      "purpose": "Comment on whether the EPA should assess the proposed replacement and upgrade of electricity generation on southern Wadjemup / Rottnest Island, and the appropriate level of assessment. The referral includes solar, diesel generation, batteries and associated infrastructure.",
+      "method": "Use the linked online comment form. State whether further assessment and further public review are needed and give succinct reasons, no more than 500 words. The first page includes a required consent notice.",
+      "opens": "2026-12-16",
+      "deadline": {
+        "date": "2026-12-22",
+        "time": null,
+        "timezone": null,
+        "precision": "date",
+        "note": "The specific invitation and first response page give a closing date without a closing hour or timezone."
+      },
+      "eligibility": "The specific invitation identifies the audience as the public. No additional age or residence restriction is stated on the reviewed invitation or first response page.",
+      "disclosure": "Comments or any part of a submission may be made public. Specifically request confidentiality for material such as name or contact details. A request does not guarantee exemption from disclosure, including under freedom of information law or for procedural fairness.",
+      "sourceUrl": "https://consultation.epa.wa.gov.au/seven-day-comment-on-referrals/hybrid-electricity-generation-system-hegs/",
+      "checked": "2026-12-16",
+      "verification": "The specific invitation and first response page returned native HTTPS 200 and were read on 16 December 2026. The open finder contains four results on one page, including this call. Only the first response page was read; later pages were not advanced and no response was sent. Underlying proposal documents and environmental merits were not independently audited.",
+      "sources": [
+        {
+          "url": "https://consultation.epa.wa.gov.au/seven-day-comment-on-referrals/hybrid-electricity-generation-system-hegs/",
+          "title": "Specific EPA referral invitation",
+          "access": "native HTTPS 200 directly read on 16 December 2026",
+          "supports": "Public audience, initial assessment scope and opening/closing dates"
+        },
+        {
+          "url": "https://consultation.epa.wa.gov.au/seven-day-comment-on-referrals/hybrid-electricity-generation-system-hegs/consultation/intro/",
+          "title": "First EPA comment-form page",
+          "access": "native HTTPS 200 directly read on 16 December 2026",
+          "supports": "Response route, 500-word guidance and disclosure limits"
+        }
+      ],
+      "parliamentary": false,
+      "groups": [],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": [],
+      "submissionUrl": "https://consultation.epa.wa.gov.au/seven-day-comment-on-referrals/hybrid-electricity-generation-system-hegs/consultation/intro/"
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
