@@ -8208,7 +8208,7 @@
       "councilId": "qld-council-1820",
       "kind": "council survey",
       "body": "Bundaberg Regional Council",
-      "status": "upcoming",
+      "status": "unverified",
       "purpose": "Measure satisfaction with Council services and identify improvements.",
       "method": "Taverner Research Group will call a randomly selected sample of residents on landlines or mobiles for an approximately 15 minute survey between 9 November and 4 December 2026. This is a selected-sample invitation, not an open sign-up survey.",
       "deadline": {
@@ -8222,7 +8222,7 @@
       "disclosure": "Council says responses are confidential and collated into themes before being provided to Council. Survey results will be reported publicly. The caller will not ask for financial or other sensitive information.",
       "sourceUrl": "https://www.brcnow.bundaberg.qld.gov.au/2026/11/02/survey-seeks-community-views-on-council-satisfaction/",
       "checked": "2026-11-07",
-      "verification": "Fresh official Council news dated 2 November 2026 read. Start and end dates, sampling restriction, interview method and disclosure conditions confirmed.",
+      "verification": "Fresh official Council news dated 2 November 2026 read. Start and end dates, sampling restriction, interview method and disclosure conditions confirmed. Scoped review on 16 December 2026: the same Council announcement returned native HTTPS 200 and still advertises 9 November to 4 December in prospective wording. No extension, current invitation or actual completion was established. Earlier sampling, method and disclosure facts remain historical invitation evidence.",
       "connections": [],
       "priority": 0,
       "groups": [],
@@ -8233,13 +8233,22 @@
           "title": "Official participation invitation",
           "supports": "Purpose, responsible council, invitation, method, published timing and participation conditions.",
           "access": "Fresh official page read"
+        },
+        {
+          "url": "https://www.brcnow.bundaberg.qld.gov.au/2026/11/02/survey-seeks-community-views-on-council-satisfaction/",
+          "title": "Official satisfaction survey announcement: elapsed window recheck",
+          "access": "Direct native PowerShell HTTPS 200 body read on 16 December 2026",
+          "supports": "Retained 9 November to 4 December calling window and random selection; no current invitation or extension verified.",
+          "checked": "2026-12-16"
         }
       ],
       "topics": [
         "community",
         "governance"
       ],
-      "participationNote": "Starts 9 November. Randomly selected residents only; there is no public self-enrolment route."
+      "participationNote": "Recorded calling window: 9 November to 4 December 2026. Randomly selected residents only; current acceptance after that window is unverified and there is no public self-enrolment route.",
+      "statusNote": "The recorded selected-sample calling window of 9 November to 4 December 2026 has elapsed. The reread announcement retains prospective wording, and no extension or current invitation was verified. This is not a public self-enrolment survey.",
+      "statusChecked": "2026-12-16"
     },
     {
       "id": "bundaberg-community-youth-collective",
