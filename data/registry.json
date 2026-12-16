@@ -78497,7 +78497,7 @@
       "kind": "government consultation",
       "body": "Western Australian Department of Housing and Works",
       "place": "Western Australia",
-      "status": "open",
+      "status": "unverified",
       "purpose": "Comment on the proposed youth mental-health service development at 41-51 Morley Drive, Balcatta, including its design, context and proposed operations.",
       "method": "Read the development proposal on the official invitation and use its linked Youth SUSD Balcatta development-application comment form. The response form could not be read in this review.",
       "opens": "2026-11-23",
@@ -78511,8 +78511,8 @@
       "eligibility": "The department invites public comment on the development application. Specific form requirements and any additional eligibility restrictions remain unverified.",
       "disclosure": "The invitation does not establish response-specific publication or confidentiality conditions. The linked Microsoft form could not be read, so its collection notice remains unverified.",
       "sourceUrl": "https://www.wa.gov.au/organisation/department-of-housing-and-works/youth-step-upstep-down-service-41-51-morley-drive-balcatta",
-      "checked": "2026-12-02",
-      "verification": "The specific departmental invitation returned native HTTPS 200 on 2 December and says the application is open for public comment until 7 December. This is a state planning decision under delegated WAPC powers, not a City of Stirling council consultation.",
+      "checked": "2026-12-16",
+      "verification": "The specific departmental invitation returned native HTTPS 200 on 2 December and says the application is open for public comment until 7 December. This is a state planning decision under delegated WAPC powers, not a City of Stirling council consultation. Scoped 16 December 2026 acceptance check (previous record check 2026-12-02): The elapsed invitation URL returns native HTTP 404 and the Housing and Works consultations hub no longer displays it. These facts do not expressly confirm closure. The last verified 7 December date, method and original source are retained; current acceptance remains unverified.",
       "sources": [
         {
           "url": "https://www.wa.gov.au/organisation/department-of-housing-and-works/youth-step-upstep-down-service-41-51-morley-drive-balcatta",
@@ -78532,7 +78532,8 @@
       "connections": [],
       "priority": 0,
       "relatedLinks": [],
-      "submissionUrl": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=ArE0t2eimkK0XkYMitY64nrLhXTOVUZEqBURnYXmu0xUQjM0UENDSTZBM1U4MzVaWElCMjQ4Q0xXTS4u"
+      "submissionUrl": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=ArE0t2eimkK0XkYMitY64nrLhXTOVUZEqBURnYXmu0xUQjM0UENDSTZBM1U4MzVaWElCMjQ4Q0xXTS4u",
+      "uncertaintyReason": "The elapsed invitation URL returns native HTTP 404 and the Housing and Works consultations hub no longer displays it. These facts do not expressly confirm closure. The last verified 7 December date, method and original source are retained; current acceptance remains unverified."
     },
     {
       "id": "act-gambling-amendment-hearing-2026-12-09",
