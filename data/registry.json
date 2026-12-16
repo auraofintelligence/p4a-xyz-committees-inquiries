@@ -3622,7 +3622,7 @@
       "jurisdiction": "tas",
       "level": "state-territory",
       "kind": "committee scrutiny programme",
-      "status": "upcoming",
+      "status": "closed",
       "purpose": "Scrutinise government businesses including energy, transport, water, public finance, insurance, irrigation and heritage bodies.",
       "body": "Legislative Council Government Businesses Scrutiny Committees A and B",
       "method": "Follow the now-published Committee A timetable for 7 December and Committee B timetable for 8 December. Both are labelled Public Hearings in Committee Room 2. No general public submission or speaking invitation was verified.",
@@ -3642,10 +3642,10 @@
       "publicity": "Public proceedings and reports may identify participants. No confidential submission route or general public speaking slot was verified.",
       "sourceUrl": "https://www.parliament.tas.gov.au/committees/legislative-council/select-committees/legislative-council-government-businesses-scrutiny-committees-2026",
       "sourceDateChecked": "2026-12-02",
-      "verification": "The official committee page was opened as a retrieved body on 2 December, labelled crawled today, and now links both timetables. Their official PDF extracted text was read and supports the existing 7 and 8 December dates, 09:00-17:15 programme bounds, breaks and Committee Room 2. Committee B labels its allocations Proposed Time Allocation. A visual PDF confirmation was not available from the tool; no visual acceptance is claimed.",
+      "verification": "The official committee page was opened as a retrieved body on 2 December, labelled crawled today, and now links both timetables. Their official PDF extracted text was read and supports the existing 7 and 8 December dates, 09:00-17:15 programme bounds, breaks and Committee Room 2. Committee B labels its allocations Proposed Time Allocation. A visual PDF confirmation was not available from the tool; no visual acceptance is claimed. Scoped 16 December 2026 check (previous record check 2026-12-02): The specific native committee page now links 7 and 8 December broadcasts and named Committee A and B transcripts. This supports archiving the elapsed 7-8 December observation window, retaining its timetables and dates. No current written invitation, new hearing or general speaking slot is inferred.",
       "evidenceNote": "Both timetable sections now contain official programme links. This updates the earlier blank-timetable observation without converting the scrutiny programme into an open submission call.",
       "callUrl": "https://www.parliament.tas.gov.au/__data/assets/pdf_file/0006/114000/Cof.cor.261027.mem.Clerk-AssistUBR.GBECommitteesAB.Established2026.sp.001.pdf",
-      "checked": "2026-12-02",
+      "checked": "2026-12-16",
       "disclosure": "Public proceedings and reports may identify participants. No confidential submission route or general public speaking slot was verified.",
       "parliamentary": true,
       "groups": [],
@@ -3660,7 +3660,7 @@
       ],
       "priority": 1,
       "place": "TAS",
-      "statusNote": "Public hearing programmes: Committee A 7 December and Committee B 8 December 2026, Committee Room 2. Published programme bounds are 09:00-17:15 with breaks; Committee B allocations are proposed. No timezone is printed, and none is inferred.",
+      "statusNote": "The specific native committee page now links 7 and 8 December broadcasts and named Committee A and B transcripts. This supports archiving the elapsed 7-8 December observation window, retaining its timetables and dates. No current written invitation, new hearing or general speaking slot is inferred.",
       "sources": [
         {
           "url": "https://www.parliament.tas.gov.au/committees/legislative-council/select-committees/legislative-council-government-businesses-scrutiny-committees-2026",
@@ -3685,6 +3685,12 @@
           "title": "Committee B published public-hearing timetable",
           "access": "official PDF extracted text read; visual confirmation unavailable",
           "supports": "8 December programme, Committee Room 2 and proposed time allocations"
+        },
+        {
+          "url": "https://www.parliament.tas.gov.au/committees/legislative-council/select-committees/legislative-council-government-businesses-scrutiny-committees-2026",
+          "title": "Government Businesses Scrutiny 2026 proceedings index",
+          "access": "native HTTPS 200 directly read on 16 December 2026",
+          "supports": "Dated broadcasts and transcripts distinguish elapsed advertised observation window"
         }
       ],
       "relatedLinks": [],
