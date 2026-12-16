@@ -78625,7 +78625,7 @@
       "kind": "government consultation",
       "body": "NSW Office of Sport",
       "place": "New South Wales",
-      "status": "open",
+      "status": "unverified",
       "purpose": "Comment on motorsport safety and governance, participation, facilities and infrastructure, and environmental responsibility.",
       "method": "Use the survey linked on the official invitation or email motorsport@sport.nsw.gov.au.",
       "opens": "2026-11-27",
@@ -78640,7 +78640,7 @@
       "disclosure": "The project-specific conditions for publishing individual responses or contributor details were not confirmed. Review the official collection notice before providing personal information.",
       "sourceUrl": "https://www.nsw.gov.au/have-your-say/shaping-future-of-motorsport-nsw",
       "checked": "2026-12-02",
-      "verification": "The specific official invitation and its current linked destination were read through ordinary Windows HTTPS with normal TLS/default headers on 2 December 2026. Only the described participation round is represented; no project approval, completed hearing, consent or broader catalogue coverage is inferred.",
+      "verification": "The specific official invitation and its current linked destination were read through ordinary Windows HTTPS with normal TLS/default headers on 2 December 2026. Only the described participation round is represented; no project approval, completed hearing, consent or broader catalogue coverage is inferred. Scoped 16 December current-acceptance check: The native 200 invitation still prints 5 pm 13 December; its linked survey returned native HTTP 403. Current acceptance or an extension after the cutoff was not confirmed.",
       "sources": [
         {
           "url": "https://www.nsw.gov.au/have-your-say/shaping-future-of-motorsport-nsw",
@@ -78655,9 +78655,12 @@
       "priority": 0,
       "relatedLinks": [],
       "uncertaintyFields": [
-        "disclosure"
+        "disclosure",
+        "status"
       ],
-      "uncertaintyReason": "The separate survey's collection notice was inaccessible through the web reader; the official invitation confirms both survey and email methods."
+      "uncertaintyReason": "The native 200 invitation still prints 5 pm 13 December; its linked survey returned native HTTP 403. Current acceptance or an extension after the cutoff was not confirmed.",
+      "statusChecked": "2026-12-16",
+      "statusNote": "The native 200 invitation still prints 5 pm 13 December; its linked survey returned native HTTP 403. Current acceptance or an extension after the cutoff was not confirmed."
     },
     {
       "id": "nsw-non-coal-underground-strata-code-2026",
