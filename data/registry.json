@@ -78192,7 +78192,7 @@
       "jurisdiction": "act",
       "level": "state-territory",
       "kind": "parliamentary public hearing",
-      "status": "upcoming",
+      "status": "closed",
       "purpose": "Observe the committee hearing on the named Bill inquiry. The written-submission round is separate and its closure is not reopened by the hearing listing.",
       "body": "ACT Legislative Assembly Standing Committee on Economics, Industry and Recreation",
       "method": "Watch the Assembly public webcast using the official hearing schedule, or check the Assembly attendance guide for in-person observation. Giving evidence requires committee invitation or agreement; the advertised event is not an unrestricted public speaking session.",
@@ -78215,7 +78215,7 @@
       "sourceUrl": "https://www.parliament.act.gov.au/parliamentary-business/in-committees/public-hearings-schedule",
       "sourceDateChecked": "2026-12-02",
       "checked": "2026-12-02",
-      "verification": "Fresh ordinary native 200 hearing index and inquiry bodies were read on 2 December 2026. The hearing is scheduled, not evidence that proceedings have occurred. Specific session update on 4 December 2026: native 200 hearing index, inquiry page and newly linked v3 program confirm 9:30 am to 5:00 pm. The one-page program was extracted and visually inspected. The 2 December observation that hours were to be announced is historical; no timezone is inferred. The inquiry still expressly closes the separate written-submission round on 22 November.",
+      "verification": "Fresh ordinary native 200 hearing index and inquiry bodies were read on 2 December 2026. The hearing is scheduled, not evidence that proceedings have occurred. Specific session update on 4 December 2026: native 200 hearing index, inquiry page and newly linked v3 program confirm 9:30 am to 5:00 pm. The one-page program was extracted and visually inspected. The 2 December observation that hours were to be announced is historical; no timezone is inferred. The inquiry still expressly closes the separate written-submission round on 22 November. Scoped 16 December review: the exact inquiry and transcript-index pages were read native PowerShell HTTPS 200. The exact inquiry page still lists the 9 December 9:30 am to 5 pm hearing. No matching entry was located in the inspected transcript index; no actual proceedings are inferred. The advertised 2026-12-09 observation window has elapsed. This archives that dated opportunity only, without asserting a hearing outcome, cancellation or the end of the inquiry.",
       "parliamentary": true,
       "groups": [],
       "participationLevel": "state",
@@ -78264,6 +78264,18 @@
           "access": "Ordinary native HTTPS 200 directly read on 4 December 2026; one-page program extracted and visually inspected",
           "supports": "9:30 am start, 5:00 pm advertised finish and room",
           "checked": "2026-12-04"
+        },
+        {
+          "url": "https://www.parliament.act.gov.au/parliamentary-business/in-committees/committees-11th-assembly/economics,-industry-and-recreation/Inquiry-into-Gambling-Amendment-Bills",
+          "title": "Exact inquiry hearing details rechecked",
+          "access": "Ordinary PowerShell native HTTPS 200 on 16 December 2026",
+          "supports": "The exact inquiry page still lists the 9 December 9:30 am to 5 pm hearing. No matching entry was located in the inspected transcript index; no actual proceedings are inferred."
+        },
+        {
+          "url": "https://www.hansard.act.gov.au/Hansard/11th-assembly/committee-transcripts.htm",
+          "title": "Current official committee transcript index",
+          "access": "Ordinary PowerShell native HTTPS 200 on 16 December 2026",
+          "supports": "Scoped transcript-index cross-check only; individual transcript contents not reread"
         }
       ],
       "relatedLinks": [
@@ -78277,7 +78289,9 @@
         }
       ],
       "committeeId": "act-committee-economics-2c-industry-and-recreation",
-      "eventChecked": "2026-12-04"
+      "eventChecked": "2026-12-04",
+      "statusChecked": "2026-12-16",
+      "statusNote": "The advertised 2026-12-09 observation window has elapsed. This archives that dated opportunity only, without asserting a hearing outcome, cancellation or the end of the inquiry."
     },
     {
       "id": "nsw-waternsw-health-mou-review-2026",
