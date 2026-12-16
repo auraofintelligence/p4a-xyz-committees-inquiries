@@ -77340,7 +77340,7 @@
       "kind": "government consultation",
       "body": "Western Australian Department of Energy and Economic Diversification",
       "place": "Western Australia",
-      "status": "open",
+      "status": "closed",
       "purpose": "Comment on the exposure draft of Electricity System and Market Amending Rules implementing the Capability Class 2 Technologies Review, including energy storage and capacity obligations.",
       "method": "Read the exposure draft on the official page and email written feedback to energymarkets@deed.wa.gov.au.",
       "opens": null,
@@ -77354,21 +77354,28 @@
       "eligibility": "Stakeholders are invited to comment on the exposure draft. The earlier consultation-paper round closed on 1 September 2026.",
       "disclosure": "The department says submissions will be published unless confidentiality is specifically requested.",
       "sourceUrl": "https://www.wa.gov.au/government/document-collections/capability-class-2-technologies-review",
-      "checked": "2026-12-02",
-      "verification": "The specific review page and native Energy Policy WA consultation hub were directly read on 2 December. Both now give 14 December 2026 at 5 pm AWST for the exposure-draft round, replacing the recorded 10 December date. The earlier consultation-paper round remains separately closed. Other purpose, method and disclosure fields are preserved.",
+      "checked": "2026-12-16",
+      "verification": "The specific review page and native Energy Policy WA consultation hub were directly read on 2 December. Both now give 14 December 2026 at 5 pm AWST for the exposure-draft round, replacing the recorded 10 December date. The earlier consultation-paper round remains separately closed. Other purpose, method and disclosure fields are preserved. Scoped 16 December 2026 check (previous record check 2026-12-02): The specific invitation was reread natively and its last advertised cutoff remains 2026-12-14 at 5 pm AWST. The current Energy Policy WA hub, updated 15 December, expressly lists this named round under Closed consultations. No later extension was found in those checked sources. This closes the contribution round, without asserting completion of the wider reform.",
       "sources": [
         {
           "url": "https://www.wa.gov.au/government/document-collections/capability-class-2-technologies-review",
           "title": "Official Capability Class 2 Technologies Review",
           "access": "directly read",
           "supports": "Separate exposure-draft invitation, purpose, email route, explicit AWST cutoff and confidentiality"
+        },
+        {
+          "url": "https://www.wa.gov.au/organisation/energy-policy-wa/consultations-and-reviews",
+          "title": "Current Energy Policy WA closed-consultation table",
+          "access": "native HTTPS 200 directly read on 16 December 2026",
+          "supports": "Named-round closed classification and retained cutoff"
         }
       ],
       "parliamentary": false,
       "groups": [],
       "connections": [],
       "priority": 0,
-      "relatedLinks": []
+      "relatedLinks": [],
+      "statusNote": "The specific invitation was reread natively and its last advertised cutoff remains 2026-12-14 at 5 pm AWST. The current Energy Policy WA hub, updated 15 December, expressly lists this named round under Closed consultations. No later extension was found in those checked sources. This closes the contribution round, without asserting completion of the wider reform."
     },
     {
       "id": "federal-cdr-npp-service-values-2026",
