@@ -78371,7 +78371,7 @@
       "kind": "government consultation",
       "body": "NSW Reconstruction Authority",
       "place": "North Arm near Murwillumbah, New South Wales",
-      "status": "open",
+      "status": "closed",
       "purpose": "Comment on a rezoning proposal for 143 North Arm Road that could enable up to 230 residential lots and associated land uses.",
       "method": "Use Submit your response online on the official project page. Submissions inform an independent planning assessment and the Reconstruction Authority's rezoning decision.",
       "opens": null,
@@ -78386,13 +78386,19 @@
       "disclosure": "The collection notice says personal information and submissions may be published in reports or other documents and used to assess the proposal. Avoid including personal information that should not be disclosed.",
       "sourceUrl": "https://www.nsw.gov.au/have-your-say/north-arm-road-rezoning-proposal",
       "checked": "2026-12-02",
-      "verification": "The specific official invitation and its current linked destination were read through ordinary Windows HTTPS with normal TLS/default headers on 2 December 2026. Only the described participation round is represented; no project approval, completed hearing, consent or broader catalogue coverage is inferred.",
+      "verification": "The specific official invitation and its current linked destination were read through ordinary Windows HTTPS with normal TLS/default headers on 2 December 2026. Only the described participation round is represented; no project approval, completed hearing, consent or broader catalogue coverage is inferred. Scoped 16 December status check: the exact official destination returned native HTTPS 200. The specific project explicitly says the consultation period is closed and submissions will be reviewed. Its earlier 10 December cutoff remains recorded.",
       "sources": [
         {
           "url": "https://www.nsw.gov.au/have-your-say/north-arm-road-rezoning-proposal",
           "title": "Official NSW Government invitation",
           "access": "Ordinary native HTTPS 200, with final destination recorded in evidence",
           "supports": "Purpose, responsible body, participation route, literal deadline and source-specific caveats"
+        },
+        {
+          "url": "https://www.haveyoursay.nsw.gov.au/north-arm-road-rezoning",
+          "title": "Specific official contribution-round closure",
+          "access": "Ordinary native HTTPS 200 on 16 December 2026",
+          "supports": "The specific project explicitly says the consultation period is closed and submissions will be reviewed. Its earlier 10 December cutoff remains recorded."
         }
       ],
       "parliamentary": false,
@@ -78403,7 +78409,9 @@
       "uncertaintyFields": [
         "opens"
       ],
-      "uncertaintyReason": "The opening date was not independently confirmed. The literal closing time is 11:55 pm, not 11:59 pm."
+      "uncertaintyReason": "The opening date was not independently confirmed. The literal closing time is 11:55 pm, not 11:59 pm.",
+      "statusChecked": "2026-12-16",
+      "statusNote": "The specific project explicitly says the consultation period is closed and submissions will be reviewed. Its earlier 10 December cutoff remains recorded."
     },
     {
       "id": "nsw-harris-gates-grade-separation-ref-2026",
