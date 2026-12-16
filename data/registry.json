@@ -83549,6 +83549,48 @@
         "method"
       ],
       "uncertaintyReason": "Registration destination is a JavaScript shell. Unprinted timezone, form conditions, recording and speaking arrangements are not inferred."
+    },
+    {
+      "id": "nsw-hunter-water-operating-licence-draft-2026",
+      "title": "Hunter Water next operating licence: draft recommendations",
+      "jurisdiction": "nsw",
+      "participationLevel": "state",
+      "kind": "government consultation",
+      "body": "Independent Pricing and Regulatory Tribunal",
+      "place": "Lower Hunter, New South Wales",
+      "status": "open",
+      "purpose": "Comment on draft recommendations, operating licence, customer contract and reporting manual governing Hunter Water water, wastewater and stormwater services.",
+      "method": "Use Have your say on the official IPART review to lodge written feedback on the draft package. A separate online hearing is advertised for 8 February 2027.",
+      "opens": "2026-12-03",
+      "deadline": {
+        "date": "2027-02-18",
+        "time": null,
+        "timezone": null,
+        "precision": "date",
+        "note": "The specific invitation prints a date without a closing hour or timezone."
+      },
+      "eligibility": "Hunter Water customers, communities, industry participants, government agencies and other interested stakeholders are invited.",
+      "disclosure": "The review publishes earlier submissions and distinguishes confidential material. The current round-specific response form and privacy notice were not fully reviewed; check them before supplying personal information.",
+      "sourceUrl": "https://www.ipart.nsw.gov.au/review/water/hunter-water-operating-licence-review-2026-27",
+      "checked": "2026-12-16",
+      "verification": "The specific official invitation and described public collection notice were read through ordinary native HTTPS 200 on 16 December 2026. Publicly embedded page data was read where the platform uses JavaScript. No response, registration, agreement, contact or account creation occurred. Only this contribution round is represented; no decision or completed event is inferred.",
+      "sources": [
+        {
+          "url": "https://www.ipart.nsw.gov.au/review/water/hunter-water-operating-licence-review-2026-27",
+          "title": "Specific official participation invitation",
+          "access": "Ordinary native HTTPS 200 on 16 December 2026",
+          "supports": "Scope, responsible body, current invitation, method, literal closing date and readable conditions"
+        }
+      ],
+      "parliamentary": false,
+      "groups": [],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": [],
+      "uncertaintyFields": [
+        "disclosure"
+      ],
+      "uncertaintyReason": "The specific current invitation is confirmed; current response-tool privacy and confidentiality conditions remain incompletely reviewed."
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
