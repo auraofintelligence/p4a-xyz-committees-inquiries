@@ -84797,6 +84797,57 @@
       "relatedLinks": [],
       "callUrl": "https://cdn.environment.sa.gov.au/environment/docs/2026_DEW_Public-Consultations_Wistow-Subdivision.pdf",
       "guidanceUrl": "https://cdn.environment.sa.gov.au/environment/docs/Native-vegetation-submission-form.docx"
+    },
+    {
+      "participationLevel": "state",
+      "checked": "2026-12-16",
+      "parliamentary": false,
+      "groups": [],
+      "priority": 1,
+      "connections": [
+        {
+          "url": "https://p4a.xyz/pages/twinkle-housing.html",
+          "title": "Twinkle 05: Housing",
+          "type": "twinkle",
+          "reason": "The route collects direct evidence of housing-system experiences to inform changes."
+        }
+      ],
+      "relatedLinks": [],
+      "opens": null,
+      "deadline": {
+        "date": null,
+        "time": null,
+        "timezone": null,
+        "precision": "not-published",
+        "note": "No public response cutoff is stated in the specific invitation body."
+      },
+      "id": "vic-building-monitor-stories",
+      "title": "Victorian Building Monitor: building-system experiences",
+      "jurisdiction": "vic",
+      "kind": "standing feedback route",
+      "body": "Victorian Building Monitor / Department of Transport and Planning",
+      "place": "Victoria",
+      "status": "ongoing",
+      "purpose": "Share domestic-building experiences and suggested solutions to help identify systemic risks and improve the building system.",
+      "method": "Complete the official Tell us your building story survey. Form 5873 reports open=true and require_account=false. This evidence route informs systemic advocacy; it is not a promise to resolve an individual dispute.",
+      "eligibility": "Domestic building consumers may share their experiences and suggestions.",
+      "disclosure": "The survey is designed to avoid collecting personal details and asks contributors not to identify themselves or others in free text. Email and mobile details are needed if seeking referral or assistance. Stories are treated confidentially, while de-identified summary findings may be published. Staff access and lawful sharing are described.",
+      "sourceUrl": "https://engage.vic.gov.au/tell-us-your-building-story",
+      "verification": "Native HTTPS 200 project page and its publicly embedded exact response-form state and collection notice were read on 16 December 2026. The ongoing invitation has no public closing date in the invitation body. No response or agreement was made.",
+      "sources": [
+        {
+          "url": "https://engage.vic.gov.au/tell-us-your-building-story",
+          "title": "Official continuing feedback invitation",
+          "access": "Ordinary native HTTPS 200 on 16 December 2026",
+          "supports": "Purpose, audience, ongoing invitation and limits"
+        },
+        {
+          "url": "https://engage.vic.gov.au/project/tell-us-your-building-story/survey/5873",
+          "title": "Exact official response form and collection notice",
+          "access": "Public embedded form state read from native 200 project on 16 December 2026; no response",
+          "supports": "Open form, no account requirement, handling conditions and method limits"
+        }
+      ]
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
