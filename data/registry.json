@@ -78413,7 +78413,7 @@
       "kind": "government consultation",
       "body": "Transport for NSW",
       "place": "Harris Gates near Illabo, New South Wales",
-      "status": "open",
+      "status": "closed",
       "purpose": "Comment on the proposed road-over-rail bridge, concept design and Review of Environmental Factors for the Harris Gates level crossing.",
       "method": "Use the formal online submission form, or the email/post routes on the official project page. Include an email or postal address to receive a formal response in the Submissions Report. A separate interactive map accepts location-based feedback.",
       "opens": null,
@@ -78428,13 +78428,19 @@
       "disclosure": "Submissions may be public. Clearly request withholding of names or any part that should not be published; automatic email disclaimers are insufficient. Anonymous summaries may be used, legal disclosure may apply, and submissions must be provided to Parliament's Legislation Review Committee. Map-specific publication conditions were not separately confirmed.",
       "sourceUrl": "https://www.nsw.gov.au/have-your-say/harris-gates-grade-separation",
       "checked": "2026-12-02",
-      "verification": "The specific official invitation and its current linked destination were read through ordinary Windows HTTPS with normal TLS/default headers on 2 December 2026. Only the described participation round is represented; no project approval, completed hearing, consent or broader catalogue coverage is inferred.",
+      "verification": "The specific official invitation and its current linked destination were read through ordinary Windows HTTPS with normal TLS/default headers on 2 December 2026. Only the described participation round is represented; no project approval, completed hearing, consent or broader catalogue coverage is inferred. Scoped 16 December status check: the exact official destination returned native HTTPS 200. The specific project explicitly labels this consultation closed for review. The retained 11 December contribution deadline does not imply a project determination.",
       "sources": [
         {
           "url": "https://www.nsw.gov.au/have-your-say/harris-gates-grade-separation",
           "title": "Official NSW Government invitation",
           "access": "Ordinary native HTTPS 200, with final destination recorded in evidence",
           "supports": "Purpose, responsible body, participation route, literal deadline and source-specific caveats"
+        },
+        {
+          "url": "https://www.haveyoursay.nsw.gov.au/harrisgates",
+          "title": "Specific official contribution-round closure",
+          "access": "Ordinary native HTTPS 200 on 16 December 2026",
+          "supports": "The specific project explicitly labels this consultation closed for review. The retained 11 December contribution deadline does not imply a project determination."
         }
       ],
       "parliamentary": false,
@@ -78446,7 +78452,9 @@
         "opens",
         "disclosure"
       ],
-      "uncertaintyReason": "The opening date and map-specific disclosure conditions were not confirmed. The main invitation gives 11 December without a closing hour or timezone."
+      "uncertaintyReason": "The opening date and map-specific disclosure conditions were not confirmed. The main invitation gives 11 December without a closing hour or timezone.",
+      "statusChecked": "2026-12-16",
+      "statusNote": "The specific project explicitly labels this consultation closed for review. The retained 11 December contribution deadline does not imply a project determination."
     },
     {
       "id": "nsw-coniston-station-accessibility-2026",
