@@ -6227,7 +6227,7 @@
       "participationLevel": "council",
       "councilId": "qld-council-5010",
       "body": "City of Moreton Bay",
-      "status": "open",
+      "status": "closed",
       "checked": "2026-11-07",
       "kind": "community consultation",
       "purpose": "Refine the proposed park, playground, nature learning and community spaces at the former fisheries site.",
@@ -6242,13 +6242,20 @@
         "note": "The official page gives this local clock time without explicitly naming a timezone."
       },
       "sourceUrl": "https://yoursay.moretonbay.qld.gov.au/joseph-crescent-park",
-      "verification": "Fresh browser and HTTP detail confirm a new 3 November to 2 December 2026 round. The cached reader returned the closed 2025 round; that stale content was not used.",
+      "verification": "Closure-only review on 16 December 2026: The specific invitation expressly says consultation closed at 4 pm on 2 December 2026 and thanks people who contributed to the 3 November to 2 December round. Earlier dates, methods, eligibility and disclosure conditions are retained as historical invitation facts. Previous verification: Fresh browser and HTTP detail confirm a new 3 November to 2 December 2026 round. The cached reader returned the closed 2025 round; that stale content was not used.",
       "sources": [
         {
           "url": "https://yoursay.moretonbay.qld.gov.au/joseph-crescent-park",
           "title": "Official participation invitation",
           "supports": "Purpose, contribution methods, eligibility, timing and stated collection conditions.",
           "access": "Fresh official page read"
+        },
+        {
+          "url": "https://yoursay.moretonbay.qld.gov.au/joseph-crescent-park",
+          "title": "Official project: scoped contribution-round closure",
+          "access": "Direct native PowerShell HTTPS 200 body read on 16 December 2026",
+          "supports": "The specific invitation expressly says consultation closed at 4 pm on 2 December 2026 and thanks people who contributed to the 3 November to 2 December round.",
+          "checked": "2026-12-16"
         }
       ],
       "connections": [],
@@ -6265,7 +6272,9 @@
           "time": "09:00-11:00",
           "note": "Joseph Crescent Park; timezone not stated."
         }
-      ]
+      ],
+      "statusNote": "The draft concept contribution round is closed. Feedback will inform refinement of the design; future construction remains subject to design and funding.",
+      "statusChecked": "2026-12-16"
     },
     {
       "id": "moreton-old-petrie-town-2026",
