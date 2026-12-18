@@ -85162,6 +85162,75 @@
       ],
       "priority": 1,
       "relatedLinks": []
+    },
+    {
+      "id": "federal-treasury-super-death-benefits-draft-2026",
+      "title": "Protecting super death benefits from perpetrators: draft legislation",
+      "jurisdiction": "federal",
+      "participationLevel": "federal",
+      "kind": "government consultation",
+      "body": "Australian Treasury",
+      "place": "Australia",
+      "status": "open",
+      "purpose": "Comment on draft superannuation changes concerning payment of death benefits to perpetrators of family violence or unlawful homicide.",
+      "method": "Use Make a submission on the official Treasury website. DOCX or RTF is recommended and PDF is accepted. Agreement to its privacy collection statement is required; the listed email is an enquiry contact.",
+      "opens": null,
+      "deadline": {
+        "date": "2027-01-29",
+        "time": null,
+        "timezone": "AEST",
+        "precision": "end-of-day",
+        "note": "The invitation gives a date. Its linked Treasury guidelines permit submissions until midnight AEST on that closing day."
+      },
+      "eligibility": "Public feedback is invited; the invitation states no narrower restriction.",
+      "disclosure": "Treasury normally publishes names and accepted submissions. Request confidentiality with reasons and separate contact details. Ministerial or FOI disclosure can apply; submission gives Treasury a permanent reuse licence. The form-specific collection statement remains unread.",
+      "sourceUrl": "https://consult.treasury.gov.au/c2026-829958",
+      "checked": "2026-12-18",
+      "verification": "The specific official invitation was read through the web tool on 18 December 2026 and independently matched to the fresh native Treasury catalogue. Native detail HTML is a JavaScript shell. The linked submission guidelines were independently read natively. No submission, consent, account creation or contact occurred. This is a scoped recovery of previously unresolved invitation details, not a new catalogue census.",
+      "sources": [
+        {
+          "url": "https://consult.treasury.gov.au/c2026-829958",
+          "title": "Specific official Treasury consultation invitation",
+          "access": "Readable official web-tool body crawled today on 18 December 2026; native HTTPS 200 is a JavaScript shell",
+          "supports": "Purpose, current invitation, required website method, date-only cutoff, formats and collection-statement requirement"
+        },
+        {
+          "url": "https://treasury.gov.au/consultation",
+          "title": "Current native Treasury consultation catalogue",
+          "access": "Ordinary native HTTPS 200 on 18 December 2026",
+          "supports": "Exact title labelled Open, 29 January 2027 cutoff and catalogue opening date"
+        },
+        {
+          "url": "https://treasury.gov.au/submission-guidelines",
+          "title": "Treasury submission guidelines linked by this invitation",
+          "access": "Ordinary native HTTPS 200 on 18 December 2026; readable official web-tool body",
+          "supports": "Midnight AEST on the closing day; publication, confidentiality, ministerial/FOI disclosure and submission licence"
+        },
+        {
+          "url": "https://consult.treasury.gov.au/c2026-829958/consultation",
+          "title": "Exact official submission tool",
+          "access": "Readable web-tool shell says no questions yet on 18 December 2026",
+          "supports": "Tool-access limitation; no operational upload or collection-notice claim"
+        }
+      ],
+      "uncertaintyFields": [
+        "opens",
+        "method",
+        "disclosure"
+      ],
+      "uncertaintyReason": "Opening dates conflict between the native catalogue and specific invitation (16 December / 15 December 2026); opens remains null. The response-form collection statement and operational upload fields were not readable. The retrieved form reports that it has no questions yet; this does not override the explicit open invitation but leaves the response tool uncertain.",
+      "parliamentary": false,
+      "groups": [],
+      "connections": [
+        {
+          "url": "https://p4a.xyz/pages/twinkle-family-violence.html",
+          "title": "Twinkle 08: Family violence",
+          "type": "twinkle",
+          "reason": "The draft directly addresses financial harms linked to family violence."
+        }
+      ],
+      "priority": 1,
+      "relatedLinks": []
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
