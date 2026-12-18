@@ -85906,6 +85906,50 @@
       "connections": [],
       "priority": 0,
       "relatedLinks": []
+    },
+    {
+      "id": "tas-crown-lands-miscellaneous-amendments-bill-2026",
+      "title": "Tasmanian Crown Lands (Miscellaneous Amendments) Bill 2026",
+      "jurisdiction": "tas",
+      "participationLevel": "state",
+      "kind": "government consultation",
+      "body": "Tasmania Parks and Wildlife Service, Department of Natural Resources and Environment Tasmania",
+      "place": "Crown and reserved land, Tasmania",
+      "status": "open",
+      "purpose": "Comment on draft reforms for event-holder licences, low-impact commercial filming and photography, and service of infringement and withdrawal notices on Crown and reserved land.",
+      "method": "Read the draft Bill and information paper and email a written submission to CLMABill@parks.tas.gov.au. Responses may address the proposed amendments, effects on land users and implementation.",
+      "opens": "2026-12-18",
+      "deadline": {
+        "date": "2027-01-31",
+        "time": "17:00",
+        "timezone": null,
+        "precision": "date-time-zone-unconfirmed",
+        "note": "The exact Parks invitation gives 5:00 pm on 31 January 2027 without naming a timezone."
+      },
+      "eligibility": "Members of the public, community groups, local government, industry stakeholders, leaseholders, licence holders, Aboriginal people and organisations, and other interested parties are invited.",
+      "disclosure": "Submissions may be published unless confidentiality is requested and may be disclosed under Right to Information law. Clearly identify any confidential parts and give reasons when lodging. Personal information is managed under the Personal Information Protection Act 2004.",
+      "sourceUrl": "https://parks.tas.gov.au/be-involved/have-your-say/crown-lands-(miscellaneous-amendments)-bill-2026",
+      "checked": "2026-12-18",
+      "verification": "The 17 December Premier announcement identifies 18 December 2026 as the opening date. Its published feedback link was followed to the exact official Parks page, which returned native HTTPS 200 on 18 December and marks public submissions underway. The 5 pm cutoff, email route, eligibility and project-specific privacy conditions were directly read. Draft Bill and information-paper technical content were not audited; no timezone is inferred.",
+      "sources": [
+        {
+          "url": "https://parks.tas.gov.au/be-involved/have-your-say/crown-lands-(miscellaneous-amendments)-bill-2026",
+          "title": "Official Crown Lands Bill consultation invitation",
+          "access": "Native HTTPS 200 directly read on 18 December 2026 after following the Premier announcement link to this final official destination",
+          "supports": "Public submissions underway; draft Bill, eligibility, written email method, 5 pm 31 January 2027 cutoff, publication and confidentiality-request conditions"
+        },
+        {
+          "url": "https://www.premier.tas.gov.au/latest-news/2026/december/consultation-opens-on-reforms-to-reduce-red-tape-for-events",
+          "title": "17 December official announcement of consultation opening",
+          "access": "Official web-reader copy directly read on 18 December 2026; native response was a 403 JavaScript and cookies challenge",
+          "supports": "Consultation announced to open Friday 18 December 2026 and close Sunday 31 January 2027; three reform areas and link to the official Parks feedback page"
+        }
+      ],
+      "parliamentary": false,
+      "groups": [],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": []
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
