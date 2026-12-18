@@ -85231,6 +85231,74 @@
       ],
       "priority": 1,
       "relatedLinks": []
+    },
+    {
+      "id": "federal-treasury-first-nations-economic-framework-2026",
+      "title": "First Nations Economic Framework: discussion paper",
+      "jurisdiction": "federal",
+      "participationLevel": "federal",
+      "kind": "government consultation",
+      "body": "Australian Treasury",
+      "place": "Australia",
+      "status": "open",
+      "purpose": "Share economic priorities and experiences to inform a long-term First Nations framework, barriers to participation and practical government action.",
+      "method": "Use Make a submission on the official Treasury website. DOCX or RTF is recommended and PDF is accepted. Agreement to its privacy collection statement is required; the listed email is an enquiry contact. The page separately links a questionnaire, whose questions and handling conditions were not readable.",
+      "opens": null,
+      "deadline": {
+        "date": "2027-01-29",
+        "time": null,
+        "timezone": "AEST",
+        "precision": "end-of-day",
+        "note": "The invitation gives a date. Its linked Treasury guidelines permit submissions until midnight AEST on that closing day."
+      },
+      "eligibility": "First Nations organisations, communities and people, businesses, industry experts and the general public are invited.",
+      "disclosure": "Treasury normally publishes names and accepted submissions. Request confidentiality with reasons and separate contact details. Ministerial or FOI disclosure can apply; submission gives Treasury a permanent reuse licence. The form-specific collection statement remains unread.",
+      "sourceUrl": "https://consult.treasury.gov.au/c2026-823422",
+      "checked": "2026-12-18",
+      "verification": "The specific official invitation was read through the web tool on 18 December 2026 and independently matched to the fresh native Treasury catalogue. Native detail HTML is a JavaScript shell. The linked submission guidelines were independently read natively. No submission, consent, account creation or contact occurred. This is a scoped recovery of previously unresolved invitation details, not a new catalogue census.",
+      "sources": [
+        {
+          "url": "https://consult.treasury.gov.au/c2026-823422",
+          "title": "Specific official Treasury consultation invitation",
+          "access": "Readable official web-tool body crawled today on 18 December 2026; native HTTPS 200 is a JavaScript shell",
+          "supports": "Purpose, current invitation, required website method, date-only cutoff, formats and collection-statement requirement"
+        },
+        {
+          "url": "https://treasury.gov.au/consultation",
+          "title": "Current native Treasury consultation catalogue",
+          "access": "Ordinary native HTTPS 200 on 18 December 2026",
+          "supports": "Exact title labelled Open, 29 January 2027 cutoff and catalogue opening date"
+        },
+        {
+          "url": "https://treasury.gov.au/submission-guidelines",
+          "title": "Treasury submission guidelines linked by this invitation",
+          "access": "Ordinary native HTTPS 200 on 18 December 2026; readable official web-tool body",
+          "supports": "Midnight AEST on the closing day; publication, confidentiality, ministerial/FOI disclosure and submission licence"
+        },
+        {
+          "url": "https://consult.treasury.gov.au/c2026-823422/consultation",
+          "title": "Exact official submission tool",
+          "access": "No readable submission fields through web tool on 18 December 2026",
+          "supports": "Tool-access limitation; no operational upload or collection-notice claim"
+        },
+        {
+          "url": "https://insidepolicy.syd1.qualtrics.com/jfe/form/SV_3Ohq9H8jYuIqHhI",
+          "title": "Officially linked First Nations framework questionnaire",
+          "access": "Empty web-tool body on 18 December 2026; no response or consent action",
+          "supports": "Linked alternative method only; contents and conditions remain unreviewed"
+        }
+      ],
+      "uncertaintyFields": [
+        "opens",
+        "method",
+        "disclosure"
+      ],
+      "uncertaintyReason": "Opening dates conflict between the native catalogue and specific invitation (25 November / 24 November 2026); opens remains null. The response-form collection statement and operational upload fields were not readable. The linked Qualtrics questionnaire returned no readable body, so its operational acceptance and separate disclosure conditions are not verified.",
+      "parliamentary": false,
+      "groups": [],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": []
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
