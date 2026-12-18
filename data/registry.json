@@ -74998,14 +74998,14 @@
       "title": "Ginninderra East planning survey",
       "kind": "government consultation survey",
       "purpose": "Share priorities for the future neighbourhood to inform the proposed Major Plan Amendment and Place Ambition. Topics include nature, recreation, services, heritage and community life.",
-      "method": "Complete the official online community survey. The agency estimates five to seven minutes.",
+      "method": "This recorded round is closed. Its advertised method was: Complete the official online community survey. The agency estimates five to seven minutes.",
       "eligibility": "The survey is voluntary and invites people to consider living, working or spending time in the area. No narrower eligibility condition is stated.",
       "disclosure": "The Suburban Land Agency will use responses for planning and engagement. Survey results will be reported without identifying individual participants.",
       "jurisdiction": "act",
       "participationLevel": "state",
       "body": "Suburban Land Agency, ACT Government",
       "place": "Ginninderra East, ACT",
-      "status": "open",
+      "status": "closed",
       "deadline": {
         "date": "2026-12-17",
         "time": null,
@@ -75015,7 +75015,7 @@
       },
       "sourceUrl": "https://yoursayconversations.act.gov.au/ginninderraeast/ginninderra-east-survey",
       "checked": "2026-11-13",
-      "verification": "Official project overview and its separate participation invitation reviewed on 13 November 2026.",
+      "verification": "Official project overview and its separate participation invitation reviewed on 13 November 2026. Scoped closure-only review on 18 December 2026: The exact survey now explicitly says it is closed and retains the 17 December round. The project overview separately labels the survey closed. The web reader retained older prospective text, so native current evidence is recorded separately. Earlier invitation dates, eligibility and disclosure conditions are retained as the history of this round.",
       "sources": [
         {
           "url": "https://yoursayconversations.act.gov.au/ginninderraeast/ginninderra-east-survey",
@@ -75028,6 +75028,20 @@
           "title": "Official Ginninderra East project overview",
           "access": "directly read",
           "supports": "Planning purpose and separate participation routes"
+        },
+        {
+          "url": "https://yoursayconversations.act.gov.au/ginninderraeast/ginninderra-east-survey",
+          "checked": "2026-12-18",
+          "access": "Ordinary native PowerShell HTTPS 200 body read on 18 December 2026",
+          "supports": "The exact survey now explicitly says it is closed and retains the 17 December round. The project overview separately labels the survey closed. The web reader retained older prospective text, so native current evidence is recorded separately.",
+          "title": "Official contribution-round status check"
+        },
+        {
+          "url": "https://yoursayconversations.act.gov.au/ginninderraeast",
+          "checked": "2026-12-18",
+          "access": "Ordinary native PowerShell HTTPS 200 body read on 18 December 2026",
+          "supports": "The exact survey now explicitly says it is closed and retains the 17 December round. The project overview separately labels the survey closed. The web reader retained older prospective text, so native current evidence is recorded separately.",
+          "title": "Official contribution-round status check"
         }
       ],
       "parliamentary": false,
@@ -75041,7 +75055,9 @@
         }
       ],
       "priority": 1,
-      "relatedLinks": []
+      "relatedLinks": [],
+      "statusChecked": "2026-12-18",
+      "statusNote": "The recorded contribution round is explicitly closed. This does not establish completion of the wider project or inquiry."
     },
     {
       "id": "act-ginninderra-east-community-panel-eoi-2026",
