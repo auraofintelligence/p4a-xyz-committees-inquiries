@@ -85996,6 +85996,54 @@
       "connections": [],
       "priority": 0,
       "relatedLinks": []
+    },
+    {
+      "id": "tas-online-wagering-framework-2026",
+      "title": "Tasmanian online wagering framework consultation",
+      "jurisdiction": "tas",
+      "participationLevel": "state",
+      "kind": "government consultation",
+      "body": "Department of Treasury and Finance, Tasmania, Liquor and Gaming Branch",
+      "place": "Tasmania",
+      "status": "open",
+      "purpose": "Comment on proposed regulation of online wagering, including consumer protection, harm minimisation, licensing, technology and regulatory responsibilities.",
+      "method": "Email a written submission to LAGB.Policy@treasury.tas.gov.au or post to Department of Treasury and Finance, GPO Box 147, Hobart TAS 7001, Attention: Online wagering framework. Plain English and an accessible format such as Word are encouraged.",
+      "opens": null,
+      "deadline": {
+        "date": "2027-01-15",
+        "time": "17:00",
+        "timezone": null,
+        "precision": "date-time-zone-unconfirmed",
+        "note": "The invitation and consultation paper give 5 pm on 15 January 2027 without naming a timezone."
+      },
+      "eligibility": "Submissions are invited from interested parties. Stakeholders may respond to the questions and raise other matters relevant to the proposed framework.",
+      "disclosure": "Submissions and names are normally published after consideration. Other personal information is withheld. Request name withholding or full or partial confidentiality in writing, identify the material and give reasons. The department will honour the publication request, but material may still be released under Right to Information law. Copyright stays with authors.",
+      "sourceUrl": "https://www.treasury.tas.gov.au/liquor-and-gaming/gambling/community-information/public-consultation/online-wagering-framework-consultation",
+      "checked": "2026-12-18",
+      "verification": "The specific Treasury invitation returned native HTTPS 200 on 18 December 2026 and explicitly identifies an open public consultation. The linked official 13-page paper was readable through the web tool; pages 4 and 5 supply eligibility, submission methods, 5 pm cutoff and disclosure conditions. The native PDF also returned 200, but visual screenshot confirmation was unavailable. No timezone is inferred. The official timeline identifies 7 December 2026 as the consultation-paper release date, rather than expressly identifying when submissions opened. No submission opening date is assigned.",
+      "sources": [
+        {
+          "url": "https://www.treasury.tas.gov.au/liquor-and-gaming/gambling/community-information/public-consultation/online-wagering-framework-consultation",
+          "title": "Treasury online wagering framework consultation",
+          "access": "Native HTTPS 200 directly read on 18 December 2026",
+          "supports": "Explicit Open public consultation; paper release 7 December 2026; written submissions by 5 pm 15 January 2027; email and postal methods"
+        },
+        {
+          "url": "https://www.treasury.tas.gov.au/Documents/Online%20wagering%20framework%20Public%20Consultation%20Paper%20December%202026.pdf",
+          "title": "Online wagering framework public consultation paper, pages 4 and 5",
+          "access": "Native HTTPS 200; official web-reader PDF text directly read on 18 December 2026; visual screenshot unavailable",
+          "supports": "Interested-party eligibility; 5 pm date and response addresses; publication, confidentiality-request, accessible-format and Right to Information conditions"
+        }
+      ],
+      "parliamentary": false,
+      "groups": [],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": [],
+      "uncertaintyFields": [
+        "opens"
+      ],
+      "uncertaintyReason": "The official timeline identifies 7 December 2026 as the consultation-paper release date. The submission opening date is not expressly published."
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
