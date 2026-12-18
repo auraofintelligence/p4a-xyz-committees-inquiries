@@ -85357,6 +85357,64 @@
       ],
       "priority": 1,
       "relatedLinks": []
+    },
+    {
+      "id": "federal-pacific-health-education-rights-2026",
+      "title": "Advancing rights to health and education in the Pacific",
+      "jurisdiction": "federal",
+      "participationLevel": "federal",
+      "kind": "parliamentary inquiry",
+      "body": "Joint Standing Committee on Foreign Affairs and Trade / Human Rights Subcommittee",
+      "place": "Australia and Pacific island countries",
+      "status": "open",
+      "purpose": "Comment on Pacific-led health and education outcomes, climate and disaster impacts, and the experiences of children, women and people with disability.",
+      "method": "Follow the inquiry submission instructions on the committee website. The signed Parliament release confirms a website submission route; operational upload fields and accepted formats remain unreviewed.",
+      "opens": null,
+      "deadline": {
+        "date": "2027-02-26",
+        "time": null,
+        "timezone": null,
+        "precision": "date",
+        "note": "The signed Parliament release states this date only; no closing hour or timezone is supplied."
+      },
+      "eligibility": "Interested individuals and organisations are invited to respond to the inquiry terms or treaty implications.",
+      "disclosure": "Inquiry-specific publication and confidentiality conditions were not independently reviewed. Read the official submission guidance before providing personal information.",
+      "sourceUrl": "https://www.aph.gov.au/Parliamentary_Business/Committees/Joint/Foreign_Affairs_and_Trade/pacificrights/Terms_of_Reference",
+      "checked": "2026-12-18",
+      "verification": "The signed Parliament of Australia committee release was read through ordinary native HTTPS and the web tool on 18 December 2026. It establishes the specific invitation and deadline beyond the earlier RSS referral. The exact APH detail remains native 403. The media-release publication date is not assigned as the submission opening date. No submission, enrolment or contact occurred.",
+      "sources": [
+        {
+          "url": "https://widget.medianet.com.au/inquiry-launched-on-pacific-health-education-and-regional-resilience/1063706?WebsiteId=110",
+          "title": "Signed Parliament of Australia committee release dated 2026-12-10",
+          "access": "Ordinary native HTTPS 200 and readable official signed-release web-tool body on 18 December 2026",
+          "supports": "Named inquiry, public invitation, interested individuals and organisations, date-only closing date and committee website route"
+        },
+        {
+          "url": "https://www.aph.gov.au/Parliamentary_Business/Committees/Joint/Foreign_Affairs_and_Trade/pacificrights/Terms_of_Reference",
+          "title": "Exact official inquiry or terms link",
+          "access": "Ordinary native HTTPS 403 and no readable web-tool body on 18 December 2026",
+          "supports": "Inquiry identity and follow-up source only; tool and disclosure conditions remain unreviewed"
+        }
+      ],
+      "uncertaintyFields": [
+        "opens",
+        "method",
+        "disclosure",
+        "committeeId"
+      ],
+      "uncertaintyReason": "The exact APH detail and response tools remain access-blocked. Opening day, operational upload requirements and inquiry-specific publication/confidentiality conditions are not verified. No closing hour or timezone is printed in the signed release. The signed release uses the shorter Foreign Affairs and Trade committee name; association with the retained longer-name directory entry has not been independently resolved, so no committeeId or directory renaming is inferred.",
+      "parliamentary": true,
+      "groups": [],
+      "connections": [
+        {
+          "url": "https://p4a.xyz/pages/twinkle-health.html",
+          "title": "Twinkle 07: Health",
+          "type": "twinkle",
+          "reason": "The inquiry directly considers health-service access and health outcomes in the Pacific."
+        }
+      ],
+      "priority": 1,
+      "relatedLinks": []
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
