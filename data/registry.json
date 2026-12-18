@@ -79248,9 +79248,9 @@
       "kind": "government consultation",
       "body": "Queensland Department of Local Government, Water and Volunteers",
       "place": "Queensland",
-      "status": "open",
+      "status": "closed",
       "purpose": "Comment on the proposed replacement water plan, water management protocol and water entitlement notice. Infrastructure approval issues are outside this review.",
-      "method": "Use the online submission form, email feedback or the completed PDF to NorthWPS@dlgwv.qld.gov.au, or follow the postal or telephone options on the invitation.",
+      "method": "This recorded round is closed. Its advertised method was: Use the online submission form, email feedback or the completed PDF to NorthWPS@dlgwv.qld.gov.au, or follow the postal or telephone options on the invitation.",
       "deadline": {
         "date": "2026-12-16",
         "time": "17:00",
@@ -79262,7 +79262,7 @@
       "disclosure": "The linked online form requires JavaScript and its collection notice was not readable. Individual publication and confidentiality conditions remain unverified; no anonymity or confidentiality guarantee is made.",
       "sourceUrl": "https://www.business.qld.gov.au/industries/mining-energy-water/water/catchments-planning/water-plan-areas/georgina-diamantina/review",
       "checked": "2026-12-02",
-      "verification": "The specific official invitation and listed supporting sources were read on 2 December 2026. Unverified tool or disclosure details are identified separately.",
+      "verification": "The specific official invitation and listed supporting sources were read on 2 December 2026. Unverified tool or disclosure details are identified separately. Scoped closure-only review on 18 December 2026: The exact official review page explicitly confirms that public consultation on the draft replacement plan, protocol and entitlement notice has closed. It says feedback will be reviewed in 2027; the water-plan review itself has not ended. Earlier invitation dates, eligibility and disclosure conditions are retained as the history of this round.",
       "sources": [
         {
           "url": "https://www.business.qld.gov.au/industries/mining-energy-water/water/catchments-planning/water-plan-areas/georgina-diamantina/review",
@@ -79284,6 +79284,20 @@
           "access": "Direct native HTTP 200 on 2 December 2026",
           "supports": "Scope, contribution method, published dates and source-specific limits",
           "checked": "2026-12-02"
+        },
+        {
+          "url": "https://www.business.qld.gov.au/industries/mining-energy-water/water/catchments-planning/water-plan-areas/georgina-diamantina/review/have-your-say",
+          "checked": "2026-12-18",
+          "access": "Ordinary native PowerShell HTTPS 200 body read on 18 December 2026",
+          "supports": "The exact official review page explicitly confirms that public consultation on the draft replacement plan, protocol and entitlement notice has closed. It says feedback will be reviewed in 2027; the water-plan review itself has not ended.",
+          "title": "Official contribution-round status check"
+        },
+        {
+          "url": "https://www.qld.gov.au/government/engage/have-your-say",
+          "checked": "2026-12-18",
+          "access": "Ordinary native PowerShell HTTPS 200 body read on 18 December 2026",
+          "supports": "The exact official review page explicitly confirms that public consultation on the draft replacement plan, protocol and entitlement notice has closed. It says feedback will be reviewed in 2027; the water-plan review itself has not ended.",
+          "title": "Official contribution-round status check"
         }
       ],
       "parliamentary": false,
@@ -79291,7 +79305,9 @@
       "connections": [],
       "priority": 0,
       "relatedLinks": [],
-      "submissionUrl": "https://www.business.qld.gov.au/industries/mining-energy-water/water/catchments-planning/water-plan-areas/georgina-diamantina/review/have-your-say/submission-form"
+      "submissionUrl": "https://www.business.qld.gov.au/industries/mining-energy-water/water/catchments-planning/water-plan-areas/georgina-diamantina/review/have-your-say/submission-form",
+      "statusChecked": "2026-12-18",
+      "statusNote": "The recorded contribution round is explicitly closed. This does not establish completion of the wider project or inquiry."
     },
     {
       "id": "act-city-hill-park-use-survey-2026",
