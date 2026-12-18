@@ -428,7 +428,7 @@
         "note": "Individual petitions have their own closing dates. Online petitions run for at most three months. Council's general page requires receipt at least seven days before the meeting for presentation."
       },
       "eligibility": "Residents and non-residents may request an e-petition. At least ten verified supporters; Council-jurisdiction and content restrictions apply. Names and address details are required.",
-      "disclosure": "Published petition pages identify principal petitioners and reproduce requests and Council responses. Publication of each signer's address was not verified; check the petition privacy notice.",
+      "disclosure": "The petition-specific collection notice says the principal petitioner name is published with the petition. Online supporters supply name, address, suburb and postcode to verify eligibility. Authorised officers and Councillors may access this information; Council says it is not disclosed to third parties except where required or authorised by law. Published pages reproduce petition requests and Council responses.",
       "sourceUrl": "https://yoursay.redland.qld.gov.au/petitions",
       "sources": [
         {
@@ -442,11 +442,18 @@
           "title": "Council petition requirements",
           "access": "directly read",
           "supports": "Council powers, identifying details and seven-day presentation rule"
+        },
+        {
+          "url": "https://yoursay.redland.qld.gov.au/petitions",
+          "checked": "2026-12-18",
+          "access": "Ordinary native PowerShell HTTPS 200 body read on 18 December 2026",
+          "supports": "The current petition-specific collection notice directly resolves the earlier unverified supporter-disclosure field. It distinguishes publication of the principal petitioner name from access to supporters identifying information and the legal-disclosure exception.",
+          "title": "Petition-specific personal information collection notice"
         }
       ],
       "checked": "2026-11-06",
       "jurisdiction": "qld",
-      "verification": "Direct primary-source page reviewed",
+      "verification": "Direct primary-source page reviewed Scoped disclosure-only review on 18 December 2026: The current petition-specific collection notice directly resolves the earlier unverified supporter-disclosure field. It distinguishes publication of the principal petitioner name from access to supporters identifying information and the legal-disclosure exception. The broad procedure date and seven-day meeting rule are retained; the separate general meeting participation page returned 403.",
       "parliamentary": false,
       "groups": [
         "homelands"
