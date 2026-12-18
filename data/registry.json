@@ -85811,7 +85811,7 @@
       "status": "unverified",
       "purpose": "Contribute evidence on whether the Assembly standing orders and continuing resolutions remain relevant and reflect parliamentary practice.",
       "method": "The published invitation used email to LACommitteeAPC@parliament.act.gov.au (preferred), or post to the Standing Committee on Administration and Procedure, ACT Legislative Assembly, GPO Box 1020, Canberra ACT 2601. Current acceptance after the advertised cutoff is unverified; check with the committee before preparing a response.",
-      "opens": "2026-10-19",
+      "opens": null,
       "deadline": {
         "date": "2026-12-16",
         "time": "17:00",
@@ -85823,7 +85823,7 @@
       "disclosure": "The invitation says submissions may be published online with personal contact details removed. Removal of contact details is not a promise to withhold the author name; check Assembly submission guidance for confidentiality requests.",
       "sourceUrl": "https://www.parliament.act.gov.au/parliamentary-business/in-committees/committees-11th-assembly/administration-and-procedure/inquiry-into-the-review-of-standing-orders-and-continuing-resolutions-of-the-assembly",
       "checked": "2026-12-18",
-      "verification": "Exact native PowerShell HTTPS 200 inquiry and current inquiry index read on 18 December 2026. Substantial specific invitation is retained, but current acceptance conflicts with its elapsed cutoff and omission from the current index. Conditional early-February hearings and late-April reporting are not response dates or confirmed events.",
+      "verification": "Exact native PowerShell HTTPS 200 inquiry and current inquiry index read on 18 December 2026. Substantial specific invitation is retained, but current acceptance conflicts with its elapsed cutoff and omission from the current index. Conditional early-February hearings and late-April reporting are not response dates or confirmed events. 19 October 2026 is inquiry commencement; the submission opening date is unverified.",
       "sources": [
         {
           "url": "https://www.parliament.act.gov.au/parliamentary-business/in-committees/committees-11th-assembly/administration-and-procedure/inquiry-into-the-review-of-standing-orders-and-continuing-resolutions-of-the-assembly",
@@ -85849,9 +85849,10 @@
       "statusNote": "Current written-submission acceptance is unverified after the retained 16 December cutoff. No hearing is currently scheduled.",
       "uncertaintyFields": [
         "status",
-        "deadline"
+        "deadline",
+        "opens"
       ],
-      "uncertaintyReason": "The native detail retains an open label after its advertised cutoff, while the current inquiry index does not list it. No current extension or explicit closure is established."
+      "uncertaintyReason": "The native detail retains an open label after its advertised cutoff, while the current inquiry index does not list it. No current extension or explicit closure is established. Submission opening date unverified."
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
