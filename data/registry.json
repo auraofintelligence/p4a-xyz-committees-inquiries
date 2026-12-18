@@ -79347,11 +79347,11 @@
       "jurisdiction": "act",
       "level": "state-territory",
       "kind": "government consultation",
-      "status": "open",
+      "status": "closed",
       "purpose": "Describe how the community would like to use and experience City Hill park. Feedback is intended to inform detailed design, staged implementation and ongoing management.",
       "body": "ACT Government",
       "place": "ACT",
-      "method": "Review the masterplan framework and concept design, then complete the linked survey. The invitation expressly does not seek feedback on redesigning the completed framework or concept.",
+      "method": "This recorded round is closed. Its advertised method was: Review the masterplan framework and concept design, then complete the linked survey. The invitation expressly does not seek feedback on redesigning the completed framework or concept.",
       "deadline": {
         "date": "2026-12-17",
         "time": null,
@@ -79364,7 +79364,7 @@
       "sourceUrl": "https://yoursayconversations.act.gov.au/city-hill-park",
       "checked": "2026-12-02",
       "sourceDateChecked": "2026-12-02",
-      "verification": "The current official invitation and its linked participation page or pages were read from ordinary native HTTPS 200 bodies on 2 December 2026. Visible invitation text, specific conditions and remaining form-access limits are distinguished. No response, account creation or contact was performed.",
+      "verification": "The current official invitation and its linked participation page or pages were read from ordinary native HTTPS 200 bodies on 2 December 2026. Visible invitation text, specific conditions and remaining form-access limits are distinguished. No response, account creation or contact was performed. Scoped closure-only review on 18 December 2026: The exact City Hill project explicitly labels feedback closed, describes the completed response round in the past tense and thanks contributors. The remaining survey link and concept-design wording do not reopen the recorded round. Earlier invitation dates, eligibility and disclosure conditions are retained as the history of this round.",
       "parliamentary": false,
       "groups": [],
       "participationLevel": "state",
@@ -79384,6 +79384,13 @@
           "access": "Ordinary native HTTPS 200 body directly read on 2 December 2026; no form submitted",
           "supports": "Direct survey, date-only 17 December close and instructions to review the concepts first",
           "checked": "2026-12-02"
+        },
+        {
+          "url": "https://yoursayconversations.act.gov.au/city-hill-park",
+          "checked": "2026-12-18",
+          "access": "Ordinary native PowerShell HTTPS 200 body read on 18 December 2026",
+          "supports": "The exact City Hill project explicitly labels feedback closed, describes the completed response round in the past tense and thanks contributors. The remaining survey link and concept-design wording do not reopen the recorded round.",
+          "title": "Official contribution-round status check"
         }
       ],
       "relatedLinks": [
@@ -79396,7 +79403,9 @@
       "uncertaintyFields": [
         "disclosure"
       ],
-      "uncertaintyReason": "The date-only cutoff is verified. Tool-specific collection and individual response-publication conditions remain unverified; no anonymous handling is promised."
+      "uncertaintyReason": "The date-only cutoff is verified. Tool-specific collection and individual response-publication conditions remain unverified; no anonymous handling is promised.",
+      "statusChecked": "2026-12-18",
+      "statusNote": "The recorded contribution round is explicitly closed. This does not establish completion of the wider project or inquiry."
     },
     {
       "id": "act-woden-service-centre-relocation-2026",
