@@ -85868,6 +85868,44 @@
         "opens"
       ],
       "uncertaintyReason": "The native detail retains an open label after its advertised cutoff, while the current inquiry index does not list it. No current extension or explicit closure is established. Submission opening date unverified."
+    },
+    {
+      "id": "sa-western-central-kangaroo-island-management-plan-amendment-2026",
+      "title": "Parks of Western and Central Kangaroo Island management plan draft amendment",
+      "jurisdiction": "sa",
+      "participationLevel": "state",
+      "kind": "government consultation",
+      "body": "South Australian National Parks and Wildlife Service, Department for Environment and Water",
+      "place": "Western and Central Kangaroo Island, South Australia",
+      "status": "open",
+      "purpose": "Comment on amendments to park management zoning, maps, rebuilt facilities and conservation priorities across 15 parks and wilderness protection areas.",
+      "method": "Read the draft and use the YourSAy survey, which requires login, email DEWProtectedAreaManagement@sa.gov.au with Parks of Western and Central KI Management Plan Draft Amendment in the subject, or post a written response to the Department for Environment and Water, GPO Box 1047, Adelaide SA 5001. The page provides both Park Planning and Visitor Experience Branch and Protected Area Policy Unit postal attention details.",
+      "opens": "2026-09-30",
+      "deadline": {
+        "date": "2026-12-31",
+        "time": null,
+        "timezone": null,
+        "precision": "date",
+        "note": "The official key-date panel gives Thursday 31 December 2026 without a closing hour or timezone."
+      },
+      "eligibility": "Any member of the public, including stakeholders and community groups, is invited to provide feedback.",
+      "disclosure": "Submissions may be published on the department website unless confidentiality is requested. Published responses exclude personal names and contact details but include group or organisation names. Confidential responses may still be accessed under Freedom of Information laws.",
+      "sourceUrl": "https://yoursay.sa.gov.au/western-ki-management-plan-amendment",
+      "checked": "2026-12-18",
+      "verification": "The native official invitation returned HTTPS 200 on 18 December 2026. Its lifecycle marks Open active and its date panel gives 30 September to 31 December 2026. The public eligibility, written response routes and project-specific disclosure notice were read. The first survey page requires signup or login; no response, registration or later survey branch was attempted.",
+      "sources": [
+        {
+          "url": "https://yoursay.sa.gov.au/western-ki-management-plan-amendment",
+          "title": "Official Kangaroo Island park management plan amendment invitation",
+          "access": "Native HTTPS 200 directly read on 18 December 2026",
+          "supports": "Active Open lifecycle; 30 September opening and 31 December 2026 closing dates; public eligibility; survey login barrier; email and postal response routes; publication opt-out and Freedom of Information qualification"
+        }
+      ],
+      "parliamentary": false,
+      "groups": [],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": []
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
