@@ -75064,14 +75064,14 @@
       "title": "Ginninderra East Community Panel expressions of interest",
       "kind": "community panel expression of interest",
       "purpose": "Apply to join a panel of 20 to 30 people to explore planning opportunities and challenges for Ginninderra East.",
-      "method": "Complete the official online expression of interest. Selected members attend three facilitated sessions in the first half of 2027 and two in early 2028.",
+      "method": "This recorded round is closed. Its advertised method was: Complete the official online expression of interest. Selected members attend three facilitated sessions in the first half of 2027 and two in early 2028.",
       "eligibility": "No previous experience required. The agency invites a range of people, including nearby and wider Canberra residents, prospective residents, workers, students and business owners. It uses demographic and community criteria to select members.",
       "disclosure": "The page links YourSay privacy terms and says demographic and community criteria inform selection. Publication of individual applications was not confirmed.",
       "jurisdiction": "act",
       "participationLevel": "state",
       "body": "Suburban Land Agency, ACT Government",
       "place": "Ginninderra East, ACT",
-      "status": "open",
+      "status": "closed",
       "deadline": {
         "date": "2026-12-17",
         "time": null,
@@ -75081,7 +75081,7 @@
       },
       "sourceUrl": "https://yoursayconversations.act.gov.au/ginninderraeast/ginninderra-east-community-panel-eoi",
       "checked": "2026-11-13",
-      "verification": "Official project overview and its separate participation invitation reviewed on 13 November 2026.",
+      "verification": "Official project overview and its separate participation invitation reviewed on 13 November 2026. Scoped closure-only review on 18 December 2026: The native project overview explicitly says Community Panel expressions of interest are now closed. The separate EOI page still carries its old invitation and 17 December cutoff. The explicit named-method closure on the overview resolves this round without claiming that panel sessions or planning have ended. Earlier invitation dates, eligibility and disclosure conditions are retained as the history of this round.",
       "sources": [
         {
           "url": "https://yoursayconversations.act.gov.au/ginninderraeast/ginninderra-east-community-panel-eoi",
@@ -75094,6 +75094,20 @@
           "title": "Official Ginninderra East project overview",
           "access": "directly read",
           "supports": "Planning purpose and separate participation routes"
+        },
+        {
+          "url": "https://yoursayconversations.act.gov.au/ginninderraeast",
+          "checked": "2026-12-18",
+          "access": "Ordinary native PowerShell HTTPS 200 body read on 18 December 2026",
+          "supports": "The native project overview explicitly says Community Panel expressions of interest are now closed. The separate EOI page still carries its old invitation and 17 December cutoff. The explicit named-method closure on the overview resolves this round without claiming that panel sessions or planning have ended.",
+          "title": "Official contribution-round status check"
+        },
+        {
+          "url": "https://yoursayconversations.act.gov.au/ginninderraeast/ginninderra-east-community-panel-eoi",
+          "checked": "2026-12-18",
+          "access": "Ordinary native PowerShell HTTPS 200 body read on 18 December 2026",
+          "supports": "The native project overview explicitly says Community Panel expressions of interest are now closed. The separate EOI page still carries its old invitation and 17 December cutoff. The explicit named-method closure on the overview resolves this round without claiming that panel sessions or planning have ended.",
+          "title": "Official contribution-round status check"
         }
       ],
       "parliamentary": false,
@@ -75107,7 +75121,9 @@
         }
       ],
       "priority": 1,
-      "relatedLinks": []
+      "relatedLinks": [],
+      "statusChecked": "2026-12-18",
+      "statusNote": "The recorded contribution round is explicitly closed. This does not establish completion of the wider project or inquiry."
     },
     {
       "id": "qld-bowen-boat-harbour-master-plan-2026",
