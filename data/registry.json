@@ -77399,9 +77399,9 @@
       "kind": "government consultation",
       "body": "Australian Treasury / Data Standards Body",
       "place": "Australia",
-      "status": "open",
+      "status": "closed",
       "purpose": "Comment on proposed Consumer Data Right standards aligning NPP service values with NPP Release 10 and updating payment service descriptions and terms.",
-      "method": "Use Make a submission on Treasury's consultation page. The invitation recommends a DOCX or RTF response, with PDF accepted as an alternative, and requires agreement to its privacy collection statement. The Data Standards Body email is an enquiry contact.",
+      "method": "This contribution round is closed. The former website submission route is retained in source history; check the official invitation for any future round.",
       "opens": null,
       "deadline": {
         "date": "2026-12-16",
@@ -77415,7 +77415,7 @@
       "disclosure": "Treasury may publish submissions and names. Confidentiality requests need reasons and separate contact details. Material can reach ministers or FOI processes. Submission grants Treasury a permanent licence to reuse it.",
       "sourceUrl": "https://consult.treasury.gov.au/c2026-820940",
       "checked": "2026-11-20",
-      "verification": "Official Treasury invitation, consultation index and linked submission guidelines reviewed on 20 November 2026. Both invitation and index give 16 December as the closing date. The guidelines explicitly permit submissions until midnight AEST on the closing day.",
+      "verification": "Official Treasury invitation, consultation index and linked submission guidelines reviewed on 20 November 2026. Both invitation and index give 16 December as the closing date. The guidelines explicitly permit submissions until midnight AEST on the closing day. Scoped 18 December contribution-round check: The specific official consultation timeline now explicitly marks the 16 December 2026 round Closed. The fresh native Treasury catalogue independently labels the exact title Closed. The original end-of-day AEST deadline, opening-date conflict and unread response-form privacy notice are retained. No later round or end of the underlying standards work is inferred.",
       "sources": [
         {
           "url": "https://consult.treasury.gov.au/c2026-820940",
@@ -77434,6 +77434,18 @@
           "title": "Treasury submission guidelines, linked by this invitation",
           "access": "directly read",
           "supports": "End-of-day timing and publication conditions"
+        },
+        {
+          "url": "https://consult.treasury.gov.au/c2026-820940",
+          "title": "Scoped 18 December closure check: Specific Treasury NPP consultation timeline",
+          "access": "Official web-reader body crawled today on 18 December 2026; native HTTPS 200 supplies a JavaScript shell",
+          "supports": "Explicit Closed timeline and retained 16 December cutoff"
+        },
+        {
+          "url": "https://treasury.gov.au/consultation",
+          "title": "Scoped 18 December native Treasury catalogue",
+          "access": "Ordinary native HTTPS 200 on 18 December 2026",
+          "supports": "Exact NPP title explicitly labelled Closed with retained 16 December closing date"
         }
       ],
       "uncertaintyFields": [
@@ -77449,7 +77461,9 @@
         "technology",
         "economy"
       ],
-      "relatedLinks": []
+      "relatedLinks": [],
+      "statusChecked": "2026-12-18",
+      "statusNote": "The specific official consultation timeline now explicitly marks the 16 December 2026 round Closed. The fresh native Treasury catalogue independently labels the exact title Closed. The original end-of-day AEST deadline, opening-date conflict and unread response-form privacy notice are retained. No later round or end of the underlying standards work is inferred."
     },
     {
       "id": "wa-reserve-capacity-security-rc202601-2026",
