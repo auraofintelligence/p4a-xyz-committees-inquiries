@@ -85799,6 +85799,59 @@
         "disclosure"
       ],
       "uncertaintyReason": "No deadline timezone is printed. The primary webpage and consultation paper describe different intended publication treatment."
+    },
+    {
+      "id": "act-standing-orders-continuing-resolutions-review-2026",
+      "title": "Review of the standing orders and continuing resolutions of the ACT Assembly",
+      "jurisdiction": "act",
+      "participationLevel": "state",
+      "kind": "parliamentary inquiry",
+      "body": "ACT Legislative Assembly Standing Committee on Administration and Procedure",
+      "place": "ACT",
+      "status": "unverified",
+      "purpose": "Contribute evidence on whether the Assembly standing orders and continuing resolutions remain relevant and reflect parliamentary practice.",
+      "method": "The published invitation used email to LACommitteeAPC@parliament.act.gov.au (preferred), or post to the Standing Committee on Administration and Procedure, ACT Legislative Assembly, GPO Box 1020, Canberra ACT 2601. Current acceptance after the advertised cutoff is unverified; check with the committee before preparing a response.",
+      "opens": "2026-10-19",
+      "deadline": {
+        "date": "2026-12-16",
+        "time": "17:00",
+        "timezone": null,
+        "precision": "date-time-zone-unconfirmed",
+        "note": "The exact native page retains 5 pm 16 December 2026 without a timezone, alongside Submissions open. This advertised cutoff has elapsed; no extension or explicit closure was found."
+      },
+      "eligibility": "Relevant evidence prepared for the committee and not already published elsewhere. Include name and contact details. The invitation does not state a residence restriction.",
+      "disclosure": "The invitation says submissions may be published online with personal contact details removed. Removal of contact details is not a promise to withhold the author name; check Assembly submission guidance for confidentiality requests.",
+      "sourceUrl": "https://www.parliament.act.gov.au/parliamentary-business/in-committees/committees-11th-assembly/administration-and-procedure/inquiry-into-the-review-of-standing-orders-and-continuing-resolutions-of-the-assembly",
+      "checked": "2026-12-18",
+      "verification": "Exact native PowerShell HTTPS 200 inquiry and current inquiry index read on 18 December 2026. Substantial specific invitation is retained, but current acceptance conflicts with its elapsed cutoff and omission from the current index. Conditional early-February hearings and late-April reporting are not response dates or confirmed events.",
+      "sources": [
+        {
+          "url": "https://www.parliament.act.gov.au/parliamentary-business/in-committees/committees-11th-assembly/administration-and-procedure/inquiry-into-the-review-of-standing-orders-and-continuing-resolutions-of-the-assembly",
+          "checked": "2026-12-18",
+          "access": "Ordinary native PowerShell HTTPS 200 body read on 18 December 2026",
+          "supports": "Specific substantial inquiry retains Submissions open alongside 5 pm 16 December 2026. No public hearing is scheduled; early February 2027 is conditional only.",
+          "title": "Specific official inquiry invitation"
+        },
+        {
+          "url": "https://www.parliament.act.gov.au/parliamentary-business/in-committees/inquiries",
+          "checked": "2026-12-18",
+          "access": "Ordinary native PowerShell HTTPS 200 body read on 18 December 2026",
+          "supports": "Current native index omits this inquiry, including its open-submission list. That omission is not explicit closure.",
+          "title": "Current ACT inquiry index"
+        }
+      ],
+      "parliamentary": true,
+      "groups": [],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": [],
+      "committeeId": "act-committee-administration-and-procedure",
+      "statusNote": "Current written-submission acceptance is unverified after the retained 16 December cutoff. No hearing is currently scheduled.",
+      "uncertaintyFields": [
+        "status",
+        "deadline"
+      ],
+      "uncertaintyReason": "The native detail retains an open label after its advertised cutoff, while the current inquiry index does not list it. No current extension or explicit closure is established."
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
