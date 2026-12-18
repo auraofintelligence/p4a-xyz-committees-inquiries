@@ -75346,7 +75346,7 @@
       "kind": "government consultation",
       "body": "South Australian Department for Housing and Urban Development, for the Indenture Minister",
       "place": "Olympic Dam, South Australia",
-      "status": "open",
+      "status": "closed",
       "purpose": "Comment on the environmental, community and economic impacts of BHP’s proposed smelter and refinery expansion at Olympic Dam.",
       "method": "Read the environmental impact statement and respond via the YourSAy survey, PlanSA submission form, or the email or postal route on the official invitation.",
       "opens": "2026-11-05",
@@ -75361,7 +75361,7 @@
       "disclosure": "The invitation says submissions will be published on YourSAy and PlanSA, including company or organisation names. Personal names, addresses, email addresses and phone numbers will be withheld.",
       "sourceUrl": "https://yoursay.sa.gov.au/olympic-dam-SRE-EIS",
       "checked": "2026-11-18",
-      "verification": "The primary invitation and supporting official sources listed here were checked on 18 November 2026.",
+      "verification": "The primary invitation and supporting official sources listed here were checked on 18 November 2026. Scoped 18 December 2026 check: The specific official project lifecycle now marks Open complete and Under Review active, explicitly stating that contributions are closed for evaluation and review. The retained 17 December date has no published hour or timezone. This closes the recorded contribution round without claiming the impact assessment has ended. The native page returned HTTPS 200 and included the lifecycle and key-date panels omitted by the readable web copy.",
       "sources": [
         {
           "url": "https://yoursay.sa.gov.au/olympic-dam-SRE-EIS",
@@ -75374,13 +75374,21 @@
           "title": "Government consultation fact sheet",
           "access": "directly read",
           "supports": "5 November to 17 December period"
+        },
+        {
+          "url": "https://yoursay.sa.gov.au/olympic-dam-SRE-EIS",
+          "title": "Specific YourSAy contribution-round closure",
+          "access": "Native HTTPS 200 directly read on 18 December 2026",
+          "supports": "Lifecycle marks Open complete and Under Review active, expressly closing contributions for evaluation and review; retains the 5 November to 17 December 2026 period, response routes and disclosure terms"
         }
       ],
       "parliamentary": false,
       "groups": [],
       "connections": [],
       "priority": 0,
-      "relatedLinks": []
+      "relatedLinks": [],
+      "statusChecked": "2026-12-18",
+      "statusNote": "The specific official project lifecycle now marks Open complete and Under Review active, explicitly stating that contributions are closed for evaluation and review. The retained 17 December date has no published hour or timezone. This closes the recorded contribution round without claiming the impact assessment has ended."
     },
     {
       "id": "nt-alice-springs-land-use-liveability-survey-2026",
