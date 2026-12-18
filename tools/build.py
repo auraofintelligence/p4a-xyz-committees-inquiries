@@ -250,10 +250,10 @@ def chrome(page, title, body, description):
 
 def compact_html(document):
     """Omit only HTML-optional end tags at explicitly permitted boundaries."""
+    document=re.sub(r'</p>(?=<(?:p\b|div\b|h[1-6]\b|ul\b|ol\b|dl\b|form\b|/(?:div|li)>))','',document)
     document=re.sub(r'</li>(?=<(?:li\b|/(?:ul|ol)>))','',document)
     document=re.sub(r'</dt>(?=<(?:dt|dd)\b)','',document)
     document=re.sub(r'</dd>(?=<(?:dt\b|dd\b|/dl>))','',document)
-    document=re.sub(r'</p>(?=<(?:p\b|div\b|h[1-6]\b|ul\b|ol\b|dl\b|form\b|/(?:div|li)>))','',document)
     # HTML permits unquoted attribute values without these delimiter characters.
     document=re.sub(r'="([^\s"\'`=<>]+)"',r'=\1',document)
     return compact_optional_tags(document)

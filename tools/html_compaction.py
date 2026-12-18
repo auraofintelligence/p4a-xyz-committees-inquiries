@@ -6,6 +6,14 @@ _PROTECTED = re.compile(
     r"<!--(?:.*?-->|.*\Z)|<(?P<rawtag>script|style|textarea|title|xmp|iframe|noembed|noframes|noscript)\b[^>]*>(?:.*?</(?P=rawtag)\s*>|.*\Z)|<plaintext\b.*\Z",
     re.IGNORECASE | re.DOTALL,
 )
+# Quote-aware start-tag matching keeps empty-attribute compaction out of text.
+_START_TAG = re.compile(r"<[A-Za-z](?:[^<>\"']|\"[^\"]*\"|'[^']*')*>")
+_EMPTY_ATTRIBUTE = re.compile(r"(?P<empty>\s+[^\s/>=]+)=\"\"|\"[^\"]*\"|'[^']*'")
+
+def _compact_empty_attributes(match):
+    return _EMPTY_ATTRIBUTE.sub(lambda attribute: attribute.group("empty") or attribute.group(0), match.group(0))
+
+
 # All lookaheads require direct adjacency: no whitespace/comment relocation.
 _RULES = (
     (re.compile(r"<head>(?=<(?:base|link|meta|title|noscript|script|style|template)\b)", re.I), "head-start"),
@@ -28,6 +36,7 @@ def compact_optional_tags(document):
     if re.search(r"<(?:svg|math)\b|<\?|<!(?!--|doctype\b)", document, re.I):
         return document
     def compact_markup(markup, document_end=False):
+        markup = _START_TAG.sub(_compact_empty_attributes, markup)
         for pattern, label in _RULES:
             markup = pattern.sub("", markup)
         if document_end:
