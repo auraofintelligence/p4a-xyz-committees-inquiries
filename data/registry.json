@@ -74749,9 +74749,9 @@
       "kind": "government consultation",
       "body": "Department of Climate Change, Energy, the Environment and Water",
       "place": "Australia, including the Murray–Darling Basin",
-      "status": "open",
+      "status": "closed",
       "purpose": "Give feedback on interim findings and recommendations for Commonwealth water governance, First Nations water interests, environmental water, water security and water resource planning.",
-      "method": "Use the official consultation portal to upload a submission, answer the survey, or both. The department also links registration for the rescheduled interim report webinar.",
+      "method": "The interim-report submission and survey round is closed according to its specific official portal. This record preserves the earlier online methods and dated webinar announcement; check the official review for any later round.",
       "deadline": {
         "date": "2026-12-17",
         "time": "23:59",
@@ -74769,7 +74769,7 @@
       "disclosure": "The form collects personal and potentially sensitive information. The notice says submissions may be shared with relevant agencies, and that submissions are shared with the CoLab Foundation for AI-assisted analysis. Publication of individual responses in this round was not confirmed.",
       "sourceUrl": "https://www.dcceew.gov.au/water/policy/policy/legislation/water-act-review",
       "checked": "2026-11-13",
-      "verification": "Department update, interim report consultation portal and current survey privacy notice directly reviewed on 13 November 2026. Both project pages carry the newer webinar time alongside the original announcement.",
+      "verification": "Department update, interim report consultation portal and current survey privacy notice directly reviewed on 13 November 2026. Both project pages carry the newer webinar time alongside the original announcement. Scoped 18 December contribution-round check: The specific official Converlens portal explicitly marks Consultation on the draft report Closed on 17 December 2026. The main DCCEEW page still retains its earlier now-open invitation and 11:59 pm AEDT cutoff; this stale wording is preserved as a source conflict. The exact portal closure concerns only this response round, not the review or its final report.",
       "sources": [
         {
           "url": "https://www.dcceew.gov.au/water/policy/policy/legislation/water-act-review",
@@ -74788,6 +74788,12 @@
           "title": "Online survey, submission upload and privacy notice",
           "access": "directly read in a browser",
           "supports": "Personal information collection, permitted disclosure and analysis of submissions"
+        },
+        {
+          "url": "https://app.converlens.com/climate-au/water-act-review",
+          "title": "Scoped 18 December closure check: Specific official Water Act interim report consultation portal",
+          "access": "Official web-reader body crawled today on 18 December 2026; native HTTPS 200 supplies a JavaScript shell",
+          "supports": "Explicit Closed draft-report consultation timeline and retained 17 December cutoff"
         }
       ],
       "parliamentary": false,
@@ -74799,7 +74805,9 @@
           "url": "https://app.converlens.com/climate-au/water-act-review/survey",
           "title": "Open the official survey and submission form"
         }
-      ]
+      ],
+      "statusChecked": "2026-12-18",
+      "statusNote": "The specific official Converlens portal explicitly marks Consultation on the draft report Closed on 17 December 2026. The main DCCEEW page still retains its earlier now-open invitation and 11:59 pm AEDT cutoff; this stale wording is preserved as a source conflict. The exact portal closure concerns only this response round, not the review or its final report."
     },
     {
       "id": "qld-bromelton-energy-resource-centre-2026",
