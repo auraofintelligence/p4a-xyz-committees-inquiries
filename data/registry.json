@@ -86301,6 +86301,67 @@
         "opens"
       ],
       "uncertaintyReason": "The official timeline identifies 7 December 2026 as the consultation-paper release date. The submission opening date is not expressly published."
+    },
+    {
+      "id": "federal-dcceew-tasmanian-rfa-bilateral-2026",
+      "title": "Tasmanian RFA forestry: draft approval bilateral agreement",
+      "jurisdiction": "federal",
+      "participationLevel": "federal",
+      "kind": "government consultation",
+      "body": "Australian Department of Climate Change, Energy, the Environment and Water",
+      "place": "Australia / Tasmania",
+      "status": "open",
+      "purpose": "Comment on the proposed Commonwealth-Tasmania forestry approval agreement and authorisation framework, including environmental standards, assurance and state forest-management changes.",
+      "method": "Read the consultation package and use Have your say on the DCCEEW page. Comments may address the whole framework or selected provisions. The linked tool had no readable questions; no operational submission fields were verified.",
+      "opens": "2026-11-26",
+      "deadline": {
+        "date": "2027-01-10",
+        "time": "23:59",
+        "timezone": "Australia/Hobart",
+        "timezoneLabel": "AEDT",
+        "precision": "date-time",
+        "note": "The exact invitation expressly gives 11:59 pm AEDT on 10 January 2027."
+      },
+      "eligibility": "Public feedback is invited; no narrower restriction is stated on the invitation.",
+      "disclosure": "Form-specific privacy, publication and confidentiality conditions could not be read. The page links departmental privacy and FOI information; confidentiality is not assumed.",
+      "sourceUrl": "https://consult.dcceew.gov.au/draft-approval-bilateral-agreement-for-tasmanian-regional-forest-agreement-forestry-operations",
+      "checked": "2026-12-23",
+      "verification": "The exact official invitation and linked tool were read through the web reader. Native200 responses are JavaScript shells. The state announcement independently distinguishes the federal round. No response or contact occurred.",
+      "sources": [
+        {
+          "url": "https://consult.dcceew.gov.au/draft-approval-bilateral-agreement-for-tasmanian-regional-forest-agreement-forestry-operations",
+          "title": "Specific DCCEEW draft bilateral agreement invitation",
+          "access": "Official web-reader body retrieved on 23 December 2026, marked crawled today; native HTTPS 200 is a JavaScript shell",
+          "supports": "Open invitation, 26 November opening, 10 January closing date, 11:59 pm AEDT and comment scope"
+        },
+        {
+          "url": "https://consult.dcceew.gov.au/draft-approval-bilateral-agreement-for-tasmanian-regional-forest-agreement-forestry-operations/survey",
+          "title": "Exact official Have your say tool",
+          "access": "Official web-reader body retrieved on 23 December 2026, marked crawled 3 days ago, says no questions yet; native 200 is a JavaScript shell",
+          "supports": "Linked response route only; fields and collection conditions are unverified"
+        },
+        {
+          "url": "https://www.dpac.tas.gov.au/news/news-stories/environmental-law-reform-consultation",
+          "title": "Tasmanian Government announcement dated11 December 2026",
+          "access": "Official web-reader body retrieved on 23 December 2026, marked crawled 3 days ago",
+          "supports": "Separates the federal bilateral invitation from the state Forest Practices Code round"
+        }
+      ],
+      "uncertaintyFields": [
+        "method",
+        "disclosure"
+      ],
+      "uncertaintyReason": "The response tool exposed no questions or collection statement through the reader. Its operational acceptance and form-specific handling conditions remain unverified. This is separate from the Tasmanian Forest Practices Code consultation.",
+      "parliamentary": false,
+      "groups": [],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": [
+        {
+          "label": "Separate Tasmanian forestry reform announcement",
+          "url": "https://www.dpac.tas.gov.au/news/news-stories/environmental-law-reform-consultation"
+        }
+      ]
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
