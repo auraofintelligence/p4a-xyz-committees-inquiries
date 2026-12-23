@@ -10,6 +10,7 @@ import re
 import hashlib
 from types import SimpleNamespace
 from html_compaction import compact_optional_tags, compact_search_terms
+from shared_theme import write_shared_theme
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / '_site'
@@ -291,8 +292,9 @@ def filters(page, records, default='all', scope_label='this jurisdiction'):
 
 def build():
     OUT.mkdir(exist_ok=True)
-    for path in ['styles.css','assets/participation.css','assets/participation.js','assets/site-nav.js','assets/site-map.css','assets/site-map.js','assets/external-links.js','assets/favicon.svg','assets/fonts/archivo-var.woff2','assets/fonts/jetbrains-mono-var.woff2','assets/fonts/archivo-OFL.txt','assets/fonts/jetbrains-mono-OFL.txt','LICENCE.md']:
+    for path in ['assets/participation.css','assets/participation.js','assets/site-nav.js','assets/site-map.css','assets/site-map.js','assets/external-links.js','assets/favicon.svg','assets/fonts/archivo-OFL.txt','assets/fonts/jetbrains-mono-OFL.txt','LICENCE.md']:
         dest=OUT/path;dest.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(ROOT/path,dest)
+    write_shared_theme(ROOT,OUT)
     (OUT/'.nojekyll').write_text('',encoding='utf-8')
     (OUT/'data').mkdir(exist_ok=True)
     for name in ('registry','councils','redland-committees','committees','council-pathways'):
@@ -436,9 +438,9 @@ def build():
     write(page,'Find your way', '<div class="human-site-map">'+intro+'</div>')
     write('404.html','Page not found',hero('Find your way back.','This participation page could not be found.')+'<div class="button-row">'+link('404.html','index.html','Home','button')+link('404.html','index.html','Choose a jurisdiction','button button-secondary')+'</div>')
     urls=[BASE+('' if p=='index.html' else p.removesuffix('index.html')) for p,t in PAGES if p!='404.html']
-    (OUT/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+e(u)+'</loc></url>' for u in urls)+'</urlset>\n',encoding='utf-8')
+    (OUT/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+e(u)+'</loc></url>' for u in urls)+'</urlset>\n',encoding='utf-8',newline='\n')
     shutil.copyfile(ROOT/'content/robots-policy.txt',OUT/'robots.txt')
-    (OUT/'llms.txt').write_text('# P4A committees and participation\n\nLatest participation source checks '+CHECKED+'; individual records and calendars retain their own dates. Coverage gaps: '+BASE+'sources/. Topic priority is P4A editorial context, not official endorsement. This voluntary guide grants no additional reuse or AI-training permission. Third-party material retains its own rights.\n\n'+''.join('- ['+label+']('+BASE+path+')\n' for path,label in [('sources/','Sources and coverage'),('councils/','Council participation'),('inquiries/','Parliamentary participation'),('committees/','Committee directories'),('calendars/','Parliament calendars'),('pages/site-map.html','Human site map'),('sitemap.xml','Complete URL sitemap')])+'\nCanonical structured records and audit history: '+REPO+'/tree/main/data\n',encoding='utf-8')
+    (OUT/'llms.txt').write_text('# P4A committees and participation\n\nLatest participation source checks '+CHECKED+'; individual records and calendars retain their own dates. Coverage gaps: '+BASE+'sources/. Topic priority is P4A editorial context, not official endorsement. This voluntary guide grants no additional reuse or AI-training permission. Third-party material retains its own rights.\n\n'+''.join('- ['+label+']('+BASE+path+')\n' for path,label in [('sources/','Sources and coverage'),('councils/','Council participation'),('inquiries/','Parliamentary participation'),('committees/','Committee directories'),('calendars/','Parliament calendars'),('pages/site-map.html','Human site map'),('sitemap.xml','Complete URL sitemap')])+'\nCanonical structured records and audit history: '+REPO+'/tree/main/data\n',encoding='utf-8',newline='\n')
     expected_pages={p for p,t in PAGES}
     for stale in OUT.rglob('*.html'):
         if stale.relative_to(OUT).as_posix() not in expected_pages:

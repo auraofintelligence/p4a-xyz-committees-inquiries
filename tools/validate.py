@@ -8,6 +8,7 @@ import json
 import re
 from urllib.parse import unquote,urlsplit
 import xml.etree.ElementTree as ET
+from shared_theme import validate_shared_theme
 
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/'_site'
@@ -379,8 +380,9 @@ def validate():
             assert len([r for r in records if r['jurisdiction']==c['jurisdiction'] and r['status'] in ('open','unverified')])>=count,c
     for route in ['queensland/index.html']+['states/'+j+'/index.html' for j in ('nsw','vic','wa','sa','tas','act','nt')]:
         assert all(r['data-level']=='state' for r in parsed[route].records), route+': council/community record in state view'
-    for font in ('archivo-var.woff2','jetbrains-mono-var.woff2'):
-        assert (OUT/'assets/fonts'/font).stat().st_size>10000
+    validate_shared_theme(ROOT,OUT,data['theme']['sha256'])
+    for generated in ('sitemap.xml','llms.txt'):
+        assert b'\r' not in (OUT/generated).read_bytes(), 'Nonportable generated newline: '+generated
     assert hashlib.sha256((ROOT/'styles.css').read_bytes()).hexdigest()==data['theme']['sha256'], 'P4A theme differs from its reviewed punctuation-normalised copy'
     for url in re.findall(r'url\("([^"]+)"\)',(OUT/'styles.css').read_text(encoding='utf-8')):
         if not url.startswith(('data:','http')):assert (OUT/url).is_file(),url
