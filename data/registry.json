@@ -77561,9 +77561,9 @@
       "kind": "government consultation",
       "body": "Western Australian Department of Energy and Economic Diversification, Energy Policy WA",
       "place": "Western Australia",
-      "status": "open",
+      "status": "closed",
       "purpose": "Comment on Tesla Holdings proposed rule change allowing release of reserve capacity security for qualifying facilities once early reserve capacity obligations commence and required performance has been demonstrated.",
-      "method": "Complete the official ESM Rule Change Submission form. Email it to energymarkets@deed.wa.gov.au or post to Energy Policy WA, Attn Director Wholesale Markets, Locked Bag 100, East Perth WA 6892.",
+      "method": "This contribution round is closed. Former participation method: Complete the official ESM Rule Change Submission form. Email it to energymarkets@deed.wa.gov.au or post to Energy Policy WA, Attn Director Wholesale Markets, Locked Bag 100, East Perth WA 6892.",
       "opens": "2026-11-09",
       "deadline": {
         "date": "2026-12-21",
@@ -77572,11 +77572,11 @@
         "precision": "date-time",
         "note": "The official project page directly confirms the first submission period and cutoff."
       },
-      "eligibility": "The current specific page confirms the first submission period is open. The official process permits interested stakeholders to make submissions; no additional residence or organisation restriction appears in the reviewed process or form.",
+      "eligibility": "Interested stakeholders were invited in the recorded first round, which is now closed. The earlier process and form review found no additional residence or organisation restriction.",
       "disclosure": "The reviewed project page and notice did not establish publication or confidentiality arrangements. Confirm these with Energy Policy WA when seeking submission instructions.",
       "sourceUrl": "https://www.wa.gov.au/government/document-collections/rule-change-rc202601",
       "checked": "2026-12-16",
-      "verification": "The official project page was retrieved directly with HTTP 200 and the linked rule-change notice was read on 20 November 2026. The exact lodgement procedure and disclosure conditions remain unconfirmed. Scoped 16 December 2026 check (previous record check 2026-11-20): The specific project, official rule-change process and ESM DOCX submission form returned native HTTPS 200. The first round remains open to 21 December at 5 pm AWST; the process and actual form now establish email/post lodgement. Publication and confidentiality remain unconfirmed. The PDF was text-extracted but image-only parts were not fully reviewed.",
+      "verification": "The official project page was retrieved directly with HTTP 200 and the linked rule-change notice was read on 20 November 2026. The exact lodgement procedure and disclosure conditions remain unconfirmed. Scoped 16 December 2026 check (previous record check 2026-11-20): The specific project, official rule-change process and ESM DOCX submission form returned native HTTPS 200. The first round remains open to 21 December at 5 pm AWST; the process and actual form now establish email/post lodgement. Publication and confidentiality remain unconfirmed. The PDF was text-extracted but image-only parts were not fully reviewed. Scoped 23 December 2026 status review (previous record check 2026-12-16): The exact official rule-change page, updated 22 December, expressly states that the first submission period closed at 5 pm AWST on 21 December 2026. The fresh Energy Policy index lists it under Closed. A draft report and second round are scheduled for January; those planned milestones do not mean that a second invitation is already open. Original first-round dates and prior method/disclosure evidence are retained.",
       "sources": [
         {
           "url": "https://www.wa.gov.au/government/document-collections/rule-change-rc202601",
@@ -77601,6 +77601,18 @@
           "title": "Official ESM submission form",
           "access": "native HTTPS 200; DOCX text read in memory on 16 December 2026",
           "supports": "Actual contributor form and email/post lodgement"
+        },
+        {
+          "url": "https://www.wa.gov.au/government/document-collections/rule-change-rc202601",
+          "title": "RC_2026_01 first-round closure",
+          "access": "Native HTTPS 200 directly read on 23 December 2026",
+          "supports": "Explicit first-period closure and scheduled later stages"
+        },
+        {
+          "url": "https://www.wa.gov.au/organisation/energy-policy-wa/consultations-and-reviews",
+          "title": "Energy Policy WA consultation index",
+          "access": "Native HTTPS 200 directly read on 23 December 2026",
+          "supports": "Closed first round"
         }
       ],
       "parliamentary": false,
@@ -77608,10 +77620,12 @@
       "connections": [],
       "priority": 0,
       "relatedLinks": [],
-      "uncertaintyReason": "The current invitation, 21 December 5 pm AWST cutoff and email/post lodging procedure are verified. Publication or confidentiality conditions remain unconfirmed.",
+      "uncertaintyReason": "The recorded contribution round is closed. Any earlier method-specific disclosure or publication gaps remain unchanged.",
       "uncertaintyFields": [
         "disclosure"
-      ]
+      ],
+      "statusChecked": "2026-12-23",
+      "statusNote": "The exact official rule-change page, updated 22 December, expressly states that the first submission period closed at 5 pm AWST on 21 December 2026. The fresh Energy Policy index lists it under Closed. A draft report and second round are scheduled for January; those planned milestones do not mean that a second invitation is already open. Original first-round dates and prior method/disclosure evidence are retained."
     },
     {
       "id": "nt-private-security-bill-submissions-2026",
