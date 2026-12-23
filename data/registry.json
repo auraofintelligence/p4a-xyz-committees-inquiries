@@ -83476,9 +83476,9 @@
       "kind": "government consultation",
       "body": "Environmental Protection Authority, Western Australia",
       "place": "Near Port Hedland, Pilbara, Western Australia",
-      "status": "open",
+      "status": "closed",
       "purpose": "Comment on whether the EPA should assess the proposed extension of the Pilgangoora lithium-tantalum operation and the appropriate level of assessment. This is an initial referral comment round, covering mining expansion, water abstraction and related infrastructure.",
-      "method": "Use the linked online comment form. State whether further assessment and further public review are needed and give succinct reasons, no more than 500 words. The first page includes a required consent notice.",
+      "method": "This contribution round is closed. Former participation method: Use the linked online comment form. State whether further assessment and further public review are needed and give succinct reasons, no more than 500 words. The first page includes a required consent notice.",
       "opens": "2026-12-16",
       "deadline": {
         "date": "2026-12-22",
@@ -83491,7 +83491,7 @@
       "disclosure": "Comments or any part of a submission may be made public. Specifically request confidentiality for material such as name or contact details. A request does not guarantee exemption from disclosure, including under freedom of information law or for procedural fairness.",
       "sourceUrl": "https://consultation.epa.wa.gov.au/seven-day-comment-on-referrals/pilgangoora-operation-life-of-mine/",
       "checked": "2026-12-16",
-      "verification": "The specific invitation and first response page returned native HTTPS 200 and were read on 16 December 2026. The open finder contains four results on one page, including this call. Only the first response page was read; later pages were not advanced and no response was sent. Underlying proposal documents and environmental merits were not independently audited.",
+      "verification": "The specific invitation and first response page returned native HTTPS 200 and were read on 16 December 2026. The open finder contains four results on one page, including this call. Only the first response page was read; later pages were not advanced and no response was sent. Underlying proposal documents and environmental merits were not independently audited. Scoped 23 December 2026 status review (previous record check 2026-12-16): The exact EPA invitation now explicitly labels the contribution round Closed on 22 December 2026. The fresh EPA homepage corroborates closure, and its linked open finder returns only Cooljarloo. No extension is shown on the exact invitation. Original dates, method evidence and disclosure conditions are retained; this does not mean the assessment or project has ended.",
       "sources": [
         {
           "url": "https://consultation.epa.wa.gov.au/seven-day-comment-on-referrals/pilgangoora-operation-life-of-mine/",
@@ -83504,6 +83504,18 @@
           "title": "First EPA comment-form page",
           "access": "native HTTPS 200 directly read on 16 December 2026",
           "supports": "Response route, 500-word guidance and disclosure limits"
+        },
+        {
+          "url": "https://consultation.epa.wa.gov.au/seven-day-comment-on-referrals/pilgangoora-operation-life-of-mine/",
+          "title": "Exact EPA contribution-round closure",
+          "access": "Native HTTPS 200 directly read on 23 December 2026",
+          "supports": "Explicit Closed label and retained contribution dates"
+        },
+        {
+          "url": "https://consultation.epa.wa.gov.au/",
+          "title": "Fresh EPA consultation hub",
+          "access": "Native HTTPS 200 directly read on 23 December 2026",
+          "supports": "Corroborating closed-round listing"
         }
       ],
       "parliamentary": false,
@@ -83511,7 +83523,9 @@
       "connections": [],
       "priority": 0,
       "relatedLinks": [],
-      "submissionUrl": "https://consultation.epa.wa.gov.au/seven-day-comment-on-referrals/pilgangoora-operation-life-of-mine/consultation/intro/"
+      "submissionUrl": "https://consultation.epa.wa.gov.au/seven-day-comment-on-referrals/pilgangoora-operation-life-of-mine/consultation/intro/",
+      "statusChecked": "2026-12-23",
+      "statusNote": "The exact EPA invitation now explicitly labels the contribution round Closed on 22 December 2026. The fresh EPA homepage corroborates closure, and its linked open finder returns only Cooljarloo. No extension is shown on the exact invitation. Original dates, method evidence and disclosure conditions are retained; this does not mean the assessment or project has ended."
     },
     {
       "id": "wa-rottnest-hegs-referral-2026",
