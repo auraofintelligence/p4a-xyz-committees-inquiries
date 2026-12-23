@@ -86854,6 +86854,49 @@
       "connections": [],
       "priority": 0,
       "relatedLinks": []
+    },
+    {
+      "id": "sa-state-records-strategic-plan-2026",
+      "title": "State Records of South Australia draft strategic plan towards 2030",
+      "jurisdiction": "sa",
+      "participationLevel": "state",
+      "kind": "government consultation",
+      "body": "State Records of South Australia",
+      "place": "South Australia",
+      "status": "open",
+      "purpose": "Comment on priorities for government information management, digital records, archival collections and access to records.",
+      "method": "Use the survey or email link on the official page, or post feedback to GPO Box 464, Adelaide SA 5001. Interactive registration requirements were not tested.",
+      "opens": "2026-12-22",
+      "deadline": {
+        "date": "2027-02-07",
+        "time": null,
+        "timezone": null,
+        "precision": "date",
+        "note": "The visible key-date panel says 7 February. The response tool contains a later 14 February end value, which does not establish an extension. No closing hour or timezone is confirmed."
+      },
+      "eligibility": "Stakeholders, agencies, staff, industry and interested community members are invited.",
+      "disclosure": "The site privacy policy applies. A project-specific publication or confidentiality commitment was not established; do not assume responses are confidential.",
+      "sourceUrl": "https://yoursay.sa.gov.au/state-records-south-australia-strategic-plan",
+      "checked": "2026-12-23",
+      "verification": "The exact native invitation is Open. Its visible dates and response routes were read; the later tool end value is preserved as a conflict.",
+      "sources": [
+        {
+          "url": "https://yoursay.sa.gov.au/state-records-south-australia-strategic-plan",
+          "title": "State Records draft strategic plan invitation",
+          "access": "Native HTTPS 200 directly read on 23 December 2026",
+          "supports": "Active Open stage, explicit dates, response routes and site privacy notice"
+        }
+      ],
+      "parliamentary": false,
+      "groups": [],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": [],
+      "uncertaintyFields": [
+        "deadline",
+        "disclosure"
+      ],
+      "uncertaintyReason": "The visible 7 February cutoff conflicts with a later response-tool end value. No extension or project-specific disclosure commitment is verified."
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
