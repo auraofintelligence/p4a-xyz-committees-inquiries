@@ -79589,9 +79589,9 @@
       "kind": "government consultation",
       "body": "Queensland Department of State Development, Infrastructure and Planning",
       "place": "Queensland",
-      "status": "open",
+      "status": "closed",
       "purpose": "Comment on long-term infrastructure priorities, investment and delivery, including the proposed vision and practical areas for improvement.",
-      "method": "Read the discussion paper and email written comments to InfrastructurePolicy@dsdip.qld.gov.au. The departmental page also links a survey, but a separate survey tool was not readable.",
+      "method": "This contribution round is closed. Former participation method: Read the discussion paper and email written comments to InfrastructurePolicy@dsdip.qld.gov.au. The departmental page also links a survey, but a separate survey tool was not readable.",
       "deadline": {
         "date": "2026-12-18",
         "time": null,
@@ -79603,7 +79603,7 @@
       "disclosure": "Portal responses fall under departmental and Social Pinpoint privacy policies. Terms allow public posts to remain online and be shared; publication of an individual written response is not established.",
       "sourceUrl": "https://haveyoursay.statedevelopment.qld.gov.au/delivering-queensland-infrastructure-discussion-paper",
       "checked": "2026-12-02",
-      "verification": "The specific official invitation and listed supporting sources were read on 2 December 2026. Unverified tool or disclosure details are identified separately.",
+      "verification": "The specific official invitation and listed supporting sources were read on 2 December 2026. Unverified tool or disclosure details are identified separately. Scoped 23 December closure check: The specific official invitation explicitly says consultation has closed. This closes the recorded feedback round, not the infrastructure planning programme.",
       "sources": [
         {
           "url": "https://haveyoursay.statedevelopment.qld.gov.au/delivering-queensland-infrastructure-discussion-paper",
@@ -79625,6 +79625,13 @@
           "access": "Official retrieved body crawled today",
           "supports": "Retained conflicting 11 December listing; last updated 4 November",
           "checked": "2026-12-02"
+        },
+        {
+          "url": "https://haveyoursay.statedevelopment.qld.gov.au/delivering-queensland-infrastructure-discussion-paper",
+          "title": "Specific official contribution-round closure",
+          "checked": "2026-12-23",
+          "access": "Official web-reader body reviewed on 23 December 2026; this is distinct from native access.",
+          "supports": "Explicit closure of this contribution round; no later invitation or extension established."
         }
       ],
       "parliamentary": false,
@@ -79632,7 +79639,8 @@
       "connections": [],
       "priority": 0,
       "relatedLinks": [],
-      "statusNote": "The current specific project and department detail give 18 December 2026, while the older department consultation index still lists 11 December. No closing hour or timezone is printed in the current detail."
+      "statusNote": "The specific official invitation explicitly says consultation has closed. This closes the recorded feedback round, not the infrastructure planning programme.",
+      "statusChecked": "2026-12-23"
     },
     {
       "id": "qld-trawl-saucer-scallop-management-2026",
