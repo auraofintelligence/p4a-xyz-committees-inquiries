@@ -81856,9 +81856,9 @@
       "kind": "government consultation",
       "body": "Transport for NSW",
       "place": "Ettalong Channel, New South Wales",
-      "status": "open",
+      "status": "closed",
       "purpose": "Comment on the REF for a proposed ten-year routine maintenance dredging program and clean-sand placement options.",
-      "method": "Use Provide feedback on the official project or its linked response page.",
+      "method": "This contribution round is closed. Former participation method: Use Provide feedback on the official project or its linked response page.",
       "opens": "2026-11-27",
       "deadline": {
         "date": "2026-12-18",
@@ -81871,7 +81871,7 @@
       "disclosure": "The invitation says feedback will be published in the Determination Report. DCS and Transport collect name, email and feedback for that determination and may share personal information with DCS analysis teams, stored securely in Australia. Participation is voluntary, but missing details may prevent a response.",
       "sourceUrl": "https://www.nsw.gov.au/have-your-say/ettalong-channel-maintenance-dredging",
       "checked": "2026-12-04",
-      "verification": "The named official invitation was read through ordinary native HTTPS on 4 December 2026 after enumeration of the public NSW finder. Only this contribution round is represented; no approval, final listing, operational road change, attendance or completed event is inferred. Literal dates, times and source conflicts are preserved.",
+      "verification": "The named official invitation was read through ordinary native HTTPS on 4 December 2026 after enumeration of the public NSW finder. Only this contribution round is represented; no approval, final listing, operational road change, attendance or completed event is inferred. Literal dates, times and source conflicts are preserved. Scoped 23 December 2026 status check: The exact project expressly says this consultation is now closed and feedback is being reviewed. Its past deadline remains18 December; no project approval or completed dredging is inferred.",
       "sources": [
         {
           "url": "https://www.nsw.gov.au/have-your-say/ettalong-channel-maintenance-dredging",
@@ -81884,13 +81884,21 @@
           "title": "Linked official response or department page",
           "access": "Ordinary native HTTPS 200",
           "supports": "Readable route and conditions only; access failure does not establish content"
+        },
+        {
+          "url": "https://www.nsw.gov.au/have-your-say/ettalong-channel-maintenance-dredging",
+          "title": "Specific official contribution-round closure",
+          "access": "Ordinary native HTTPS 200 on 23 December 2026",
+          "supports": "The exact project expressly says this consultation is now closed and feedback is being reviewed. Its past deadline remains18 December; no project approval or completed dredging is inferred."
         }
       ],
       "parliamentary": false,
       "groups": [],
       "connections": [],
       "priority": 0,
-      "relatedLinks": []
+      "relatedLinks": [],
+      "statusChecked": "2026-12-23",
+      "statusNote": "The exact project expressly says this consultation is now closed and feedback is being reviewed. Its past deadline remains18 December; no project approval or completed dredging is inferred."
     },
     {
       "id": "nsw-picton-bypass-ref-2026",
