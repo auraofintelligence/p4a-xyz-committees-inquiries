@@ -86941,6 +86941,53 @@
       "connections": [],
       "priority": 0,
       "relatedLinks": []
+    },
+    {
+      "id": "act-planning-amendment-bill-2026",
+      "title": "Inquiry into the Planning Amendment Bill 2026",
+      "jurisdiction": "act",
+      "participationLevel": "state",
+      "kind": "parliamentary inquiry",
+      "body": "Standing Committee on Environment and Planning",
+      "place": "Australian Capital Territory",
+      "status": "open",
+      "purpose": "Give evidence on the Planning Amendment Bill 2026, the stated inquiry scope.",
+      "method": "Email LACommitteeEnvironment@parliament.act.gov.au (preferred), or post to the committee, ACT Legislative Assembly, GPO Box 1020, Canberra ACT 2601.",
+      "opens": null,
+      "deadline": {
+        "date": "2027-02-12",
+        "time": "17:00",
+        "timezone": null,
+        "precision": "date-time-zone-unconfirmed",
+        "note": "The invitation states 5 pm without a timezone. The 17 December inquiry commencement is not treated as submission opening."
+      },
+      "eligibility": "Anyone may submit relevant original evidence with name/contact details. Anonymous submissions are not accepted.",
+      "disclosure": "Accepted submissions and names normally become public; contact details are removed. Name withholding or confidentiality can be requested for committee consideration. Do not publish independently before committee acceptance.",
+      "sourceUrl": "https://www.parliament.act.gov.au/parliamentary-business/in-committees/committees-11th-assembly/EPC/inquiry-into-the-planning-amendment-bill-2026",
+      "checked": "2026-12-23",
+      "verification": "The exact official inquiry and Assembly guide were read as official web-reader bodies on 23 December. Native inquiry access returned 403. The stated terms refer to the Bill; hearings are TBA and no date is inferred.",
+      "sources": [
+        {
+          "url": "https://www.parliament.act.gov.au/parliamentary-business/in-committees/committees-11th-assembly/EPC/inquiry-into-the-planning-amendment-bill-2026",
+          "title": "Specific Planning Amendment Bill inquiry",
+          "checked": "2026-12-23",
+          "access": "Official web-reader body reviewed on 23 December 2026; this is distinct from native access.",
+          "supports": "Current invitation, committee, Bill scope, email/post methods, 5 pm 12 February cutoff and publication conditions."
+        },
+        {
+          "url": "https://www.parliament.act.gov.au/get-involved/guides/submissions",
+          "title": "Assembly submission guidance",
+          "checked": "2026-12-23",
+          "access": "Official web-reader body reviewed on 23 December 2026; this is distinct from native access.",
+          "supports": "Eligibility, required identity, acceptance and publication/confidentiality rules."
+        }
+      ],
+      "parliamentary": true,
+      "groups": [],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": [],
+      "committeeId": "act-committee-epc"
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
