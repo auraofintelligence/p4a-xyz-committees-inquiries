@@ -74884,9 +74884,9 @@
       "kind": "government consultation",
       "body": "Tasmanian Department of Justice",
       "place": "Tasmania",
-      "status": "unverified",
+      "status": "closed",
       "purpose": "Comment on proposed changes to the low-risk work category for domestic rooftop solar, including roof coverage, mounting clearance, structural safety and council notification.",
-      "method": "Upload a written submission (PDF, DOCX, DOC or TXT), email haveyoursay@justice.tas.gov.au, or post to the Department of Justice, Office of the Secretary, GPO Box 825, Hobart TAS 7001.",
+      "method": "This contribution round is closed. Former participation method: Upload a written submission (PDF, DOCX, DOC or TXT), email haveyoursay@justice.tas.gov.au, or post to the Department of Justice, Office of the Secretary, GPO Box 825, Hobart TAS 7001.",
       "deadline": {
         "date": "2026-12-09",
         "time": "23:59",
@@ -74898,13 +74898,19 @@
       "disclosure": "The department generally publishes submissions and names. Request confidentiality in writing when submitting, identifying the affected parts and why. Right-to-information law can still apply.",
       "sourceUrl": "https://www.justice.tas.gov.au/community-consultation/consultations/2026/low-risk-rooftop-solar-installations",
       "checked": "2026-12-16",
-      "verification": "Official consultation page, upload formats, written response methods, deadline and confidentiality conditions directly reviewed on 13 November 2026. Scoped 16 December 2026 acceptance check (previous record check 2026-11-13): The specific elapsed invitation and Justice consultation index remain inaccessible: native HTTP 403 and no readable web-reader body. The last verified 9 December 11:59 pm cutoff without a timezone is retained. No extension or explicit closure could be established, so current acceptance is unverified.",
+      "verification": "Official consultation page, upload formats, written response methods, deadline and confidentiality conditions directly reviewed on 13 November 2026. Scoped 16 December 2026 acceptance check (previous record check 2026-11-13): The specific elapsed invitation and Justice consultation index remain inaccessible: native HTTP 403 and no readable web-reader body. The last verified 9 December 11:59 pm cutoff without a timezone is retained. No extension or explicit closure could be established, so current acceptance is unverified. Scoped 23 December 2026 status review (previous record check 2026-12-16): The exact official Justice reader copy now expressly states that the comment period is closed, corroborated by the official consultation index. Native access remains a 403 challenge, recorded separately. The 9 December cutoff and all earlier evidence dates are retained. No adoption of the proposed changes is inferred.",
       "sources": [
         {
           "url": "https://www.justice.tas.gov.au/community-consultation/consultations/2026/low-risk-rooftop-solar-installations",
           "title": "Official consultation, draft category and submission conditions",
           "access": "directly read in a browser",
           "supports": "Proposed rule changes, participation, deadline and privacy"
+        },
+        {
+          "url": "https://www.justice.tas.gov.au/community-consultation/consultations/2026/low-risk-rooftop-solar-installations",
+          "title": "Exact rooftop-solar contribution-round closure",
+          "access": "Official web-reader body directly read on 23 December 2026; native HTTPS 403 challenge",
+          "supports": "Explicit comment-period closure"
         }
       ],
       "parliamentary": false,
@@ -74919,7 +74925,9 @@
       ],
       "priority": 1,
       "relatedLinks": [],
-      "uncertaintyReason": "The specific elapsed invitation and Justice consultation index remain inaccessible: native HTTP 403 and no readable web-reader body. The last verified 9 December 11:59 pm cutoff without a timezone is retained. No extension or explicit closure could be established, so current acceptance is unverified."
+      "uncertaintyReason": "The recorded contribution round is closed. Any earlier method-specific disclosure or publication gaps remain unchanged.",
+      "statusChecked": "2026-12-23",
+      "statusNote": "The exact official Justice reader copy now expressly states that the comment period is closed, corroborated by the official consultation index. Native access remains a 403 challenge, recorded separately. The 9 December cutoff and all earlier evidence dates are retained. No adoption of the proposed changes is inferred."
     },
     {
       "id": "federal-dewr-workplace-ai-guide-draft-2026",
