@@ -83206,7 +83206,7 @@
       "kind": "government consultation",
       "body": "Northern Territory Department of Logistics and Infrastructure",
       "place": "Northern Territory",
-      "status": "open",
+      "status": "unverified",
       "purpose": "Share local knowledge, insights and data about flooding impacts at 68 NT aerodromes to inform a planning study and priorities for future flood-resilience infrastructure. The invitation states that no implementation funding is currently committed.",
       "method": "Use the official project page's Have Your Say interactive-map link to drop a pin and comment about flooding and aerodrome use. The project lists a contact for assistance; the map controls were not operable in the read-only text response.",
       "opens": "2026-10-19",
@@ -83222,7 +83222,7 @@
       "sourceUrl": "https://haveyoursay.nt.gov.au/aerodrome-flood-resilience-study",
       "sourceDateChecked": "2026-12-04",
       "checked": "2026-12-04",
-      "verification": "Fresh official project and public response-page bodies were read on 4 December 2026 using ordinary HTTPS. No response was entered or submitted. The check verifies the invitation and displayed participation conditions, not end-to-end form operation. The primary page was last updated 2 December 2026. Native public HTML exposes the map title/permalink and linked map tab, but the functional map and any later collection screens were not inspected.",
+      "verification": "Fresh official project and public response-page bodies were read on 4 December 2026 using ordinary HTTPS. No response was entered or submitted. The check verifies the invitation and displayed participation conditions, not end-to-end form operation. The primary page was last updated 2 December 2026. Native public HTML exposes the map title/permalink and linked map tab, but the functional map and any later collection screens were not inspected. Scoped 23 December review: The current official body retains an invitation limited to 19 October to 18 December 2026. That dated window has elapsed, but no extension or express closure was found and functional map acceptance was not established. Current acceptance is uncertain; the study itself is not marked completed.",
       "sources": [
         {
           "url": "https://haveyoursay.nt.gov.au/aerodrome-flood-resilience-study",
@@ -83244,13 +83244,26 @@
           "access": "Ordinary native HTTPS 200 body directly read on 4 December 2026",
           "supports": "Profile, engagement and usage data collection and analysis",
           "checked": "2026-12-04"
+        },
+        {
+          "url": "https://haveyoursay.nt.gov.au/aerodrome-flood-resilience-study",
+          "title": "Exact aerodrome invitation after advertised cutoff",
+          "checked": "2026-12-23",
+          "access": "Ordinary Python urllib certificate-verified HTTPS 200 body reviewed on 23 December 2026; existing proxy routing retained.",
+          "supports": "The page retains the elapsed invitation without an express closure or extension."
         }
       ],
       "parliamentary": false,
       "groups": [],
       "connections": [],
       "priority": 0,
-      "relatedLinks": []
+      "relatedLinks": [],
+      "statusChecked": "2026-12-23",
+      "statusNote": "The current official body retains an invitation limited to 19 October to 18 December 2026. That dated window has elapsed, but no extension or express closure was found and functional map acceptance was not established. Current acceptance is uncertain; the study itself is not marked completed.",
+      "uncertaintyFields": [
+        "status"
+      ],
+      "uncertaintyReason": "The current official body retains an invitation limited to 19 October to 18 December 2026. That dated window has elapsed, but no extension or express closure was found and functional map acceptance was not established. Current acceptance is uncertain; the study itself is not marked completed."
     },
     {
       "id": "nt-red-tape-portal-continuing-feedback",
