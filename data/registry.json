@@ -79453,11 +79453,11 @@
       "jurisdiction": "act",
       "level": "state-territory",
       "kind": "government consultation",
-      "status": "open",
+      "status": "closed",
       "purpose": "Help make the relocated Access Canberra service centre easy to find, accessible, welcoming and inclusive, while informing co-location with Woden Library.",
       "body": "ACT Government",
       "place": "ACT",
-      "method": "Use the linked service-centre survey or library-experience form. The project also offers a quick-comment option; an account or login prompt may apply to public comments. Feedback informs design alongside operational, technical and budget requirements.",
+      "method": "This contribution round is closed. Former participation method: Use the linked service-centre survey or library-experience form. The project also offers a quick-comment option; an account or login prompt may apply to public comments. Feedback informs design alongside operational, technical and budget requirements.",
       "deadline": {
         "date": "2026-12-18",
         "time": "23:59",
@@ -79470,7 +79470,7 @@
       "sourceUrl": "https://yoursayconversations.act.gov.au/accesscanberrawoden",
       "checked": "2026-12-02",
       "sourceDateChecked": "2026-12-02",
-      "verification": "The current official invitation and its linked participation page or pages were read from ordinary native HTTPS 200 bodies on 2 December 2026. Visible invitation text, specific conditions and remaining form-access limits are distinguished. No response, account creation or contact was performed.",
+      "verification": "The current official invitation and its linked participation page or pages were read from ordinary native HTTPS 200 bodies on 2 December 2026. Visible invitation text, specific conditions and remaining form-access limits are distinguished. No response, account creation or contact was performed. Scoped 23 December closure check: The exact project page closes survey, comments and written responses, and retains the published 11:59 pm 18 December 2026 cutoff. No timezone or completion of the building project is inferred.",
       "parliamentary": false,
       "groups": [],
       "participationLevel": "state",
@@ -79497,6 +79497,13 @@
           "access": "Ordinary native HTTPS 200 body directly read on 2 December 2026; no form submitted",
           "supports": "Library experience method and matching literal cutoff",
           "checked": "2026-12-02"
+        },
+        {
+          "url": "https://yoursayconversations.act.gov.au/accesscanberrawoden",
+          "title": "Specific official contribution-round closure",
+          "checked": "2026-12-23",
+          "access": "Ordinary PowerShell Invoke-WebRequest HTTPS 200 decoded HTML body and official web-reader body reviewed on 23 December 2026.",
+          "supports": "Explicit closure of this contribution round; no later invitation or extension established."
         }
       ],
       "relatedLinks": [
@@ -79513,7 +79520,9 @@
       "uncertaintyFields": [
         "disclosure"
       ],
-      "uncertaintyReason": "The 23:59 cutoff has no printed timezone. Full response-form collection fields and individual-response publication treatment remain unverified."
+      "uncertaintyReason": "The 23:59 cutoff has no printed timezone. Full response-form collection fields and individual-response publication treatment remain unverified.",
+      "statusChecked": "2026-12-23",
+      "statusNote": "The exact project page closes survey, comments and written responses, and retains the published 11:59 pm 18 December 2026 cutoff. No timezone or completion of the building project is inferred."
     },
     {
       "id": "federal-ahrc-military-sexual-trauma-survey-2026",
