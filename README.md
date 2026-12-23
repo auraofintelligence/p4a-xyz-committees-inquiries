@@ -12,7 +12,7 @@ The section menu offers Inquiries & participation, All committees and Parliament
 
 The searchable Index and the human site map both link to Parliament calendars. Each parliament has a schedule for chamber sittings and committee hearings with official programs, downloads where verified, and a separate check date. Update verified dates and source links in `data/parliament-calendars.json`. Mark reserve or optional sitting days as provisional. Calendar highlights use the parliament's local date.
 
-**README reviewed 25 November 2026. Latest documented scoped publication: 20 November 2026 (`ce417f2`).**
+**Scoped README update 23 December 2026. Latest documented bounded publication: [23 December review](content/research-notes.md#23-december-scheduled-participation-publications). Source head [57f67596ae3f](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/commit/57f67596ae3ffd39ec446634494bb62e6d001926). Broad dates and historical counts below retain their stated dates.**
 
 ## Three complementary P4A workspaces
 
@@ -26,7 +26,11 @@ These are separately maintained projects. Public information and participation d
 
 ## Current registry and research coverage
 
-The latest [20 November publication and source-gap review](content/research-notes.md#20-november-scheduled-participation-publications) records **1,800 participation records**. The 20 November pass added 14 records (12 open and two uncertain) and recorded 27 scoped releases, including seven closed rounds or elapsed observation windows, three explicit acceptance-uncertainty updates, one ACT hearing time and two Redland updates.
+The [23 December publication and source-gap review](content/research-notes.md#23-december-scheduled-participation-publications) records **1,976 participation records**: 20 additions (19 open and one uncertain), 18 closed rounds, four opening-date corrections and four acceptance flags across 46 factual releases. These are maintained-record changes, not an accepting-inquiry count.
+
+**Shared-theme delivery, 23 December 2026:** one separate functional maintenance release saved 269,221 raw bytes: 269,206 through verified shared stylesheet/font delivery and 15 through explicit LF generation for sitemap.xml and llms.txt. Source assets and licences remain in Git, with font licences also in Pages. The final source artifact is 29,953,936 raw bytes under the unchanged 30 MB limit. Provider URLs remain mutable; exact HTTP/CORS checks do not establish interactive font rendering. See the dated review for provider checks, browser limitations and remaining gaps.
+
+The historical [20 November publication and source-gap review](content/research-notes.md#20-november-scheduled-participation-publications) recorded **1,800 participation records**. The 20 November pass added 14 records (12 open and two uncertain) and recorded 27 scoped releases, including seven closed rounds or elapsed observation windows, three explicit acceptance-uncertainty updates, one ACT hearing time and two Redland updates.
 
 The preceding national research baseline of 8 November contained 1,746 records. Its breakdown and generated artifact measurement are historical snapshots, not current counts by status:
 
