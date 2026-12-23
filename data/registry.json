@@ -76200,9 +76200,9 @@
       "kind": "government consultation",
       "body": "ACT Government, Northside Hospital Project",
       "place": "Bruce, ACT",
-      "status": "open",
+      "status": "closed",
       "purpose": "Comment on the proposed Northside Hospital design before the main hospital development application, including site access, movement, landscaping and public spaces.",
-      "method": "Complete the YourSay survey or send written feedback using the project email. Community pop-ups provide an opportunity to ask the project team questions and discuss the design.",
+      "method": "This contribution round is closed. Former participation method: Complete the YourSay survey or send written feedback using the project email. Community pop-ups provide an opportunity to ask the project team questions and discuss the design.",
       "opens": "2026-11-16",
       "deadline": {
         "date": "2026-12-18",
@@ -76215,7 +76215,7 @@
       "disclosure": "YourSay ACT publishes a general privacy statement. The project invitation does not say whether individual survey responses or emails will be published.",
       "sourceUrl": "https://yoursayconversations.act.gov.au/northside-hospital-project",
       "checked": "2026-11-18",
-      "verification": "The primary invitation and supporting official sources listed here were checked on 18 November 2026.",
+      "verification": "The primary invitation and supporting official sources listed here were checked on 18 November 2026. Scoped 23 December closure check: The exact project page explicitly closes feedback, the survey and community pop-ups, and describes the 16 November to 18 December round in the past tense. Later project planning is separate.",
       "sources": [
         {
           "url": "https://yoursayconversations.act.gov.au/northside-hospital-project",
@@ -76234,6 +76234,13 @@
           "title": "ACT project overview",
           "access": "directly read",
           "supports": "Design consultation and separate education building development application"
+        },
+        {
+          "url": "https://yoursayconversations.act.gov.au/northside-hospital-project",
+          "title": "Specific official contribution-round closure",
+          "checked": "2026-12-23",
+          "access": "Ordinary PowerShell Invoke-WebRequest HTTPS 200 decoded HTML body reviewed on 23 December 2026.",
+          "supports": "Explicit closure of this contribution round; no later invitation or extension established."
         }
       ],
       "parliamentary": false,
@@ -76271,7 +76278,8 @@
           "label": "Community information pop-up. Check the official schedule for location and times."
         }
       ],
-      "statusNote": "This entry covers the design feedback round. The education and training building development application has a separate process."
+      "statusNote": "The exact project page explicitly closes feedback, the survey and community pop-ups, and describes the 16 November to 18 December round in the past tense. Later project planning is separate.",
+      "statusChecked": "2026-12-23"
     },
     {
       "id": "nsw-threatened-species-determinations-nov-2026",
