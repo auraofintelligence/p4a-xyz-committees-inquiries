@@ -83552,9 +83552,9 @@
       "kind": "government consultation",
       "body": "Environmental Protection Authority, Western Australia",
       "place": "Kwinana Strategic Industrial Area, Western Australia",
-      "status": "open",
+      "status": "closed",
       "purpose": "Make a public submission on the environmental review of the proposed 300 MW gas-fired Kwinana Reciprocating Engine Facility on the retired Kwinana Power Station site.",
-      "method": "Use the linked online submission form, permitting Word or PDF attachments under 8 MB. Alternatively post to the EPA Chair, Locked Bag 10, Joondalup DC WA 6919, or deliver to EPA, Prime House, 8 Davidson Terrace, Joondalup WA 6027.",
+      "method": "This contribution round is closed. Former participation method: Use the linked online submission form, permitting Word or PDF attachments under 8 MB. Alternatively post to the EPA Chair, Locked Bag 10, Joondalup DC WA 6919, or deliver to EPA, Prime House, 8 Davidson Terrace, Joondalup WA 6027.",
       "opens": "2026-12-07",
       "deadline": {
         "date": "2026-12-20",
@@ -83567,7 +83567,7 @@
       "disclosure": "The first response-page consent says comments will be provided to the proponent for a response. Specifically request confidentiality for any material including name or contact details. A request does not automatically prevent disclosure under freedom of information law, for procedural fairness or other applicable law.",
       "sourceUrl": "https://consultation.epa.wa.gov.au/open-for-submissions/kwinana-reciprocating-engine-facility-per/",
       "checked": "2026-12-16",
-      "verification": "The specific invitation and first response page returned native HTTPS 200 and were read on 16 December 2026. The open finder contains four results on one page, including this call. Only the first response page was read; later pages were not advanced and no response was sent. Underlying proposal documents and environmental merits were not independently audited.",
+      "verification": "The specific invitation and first response page returned native HTTPS 200 and were read on 16 December 2026. The open finder contains four results on one page, including this call. Only the first response page was read; later pages were not advanced and no response was sent. Underlying proposal documents and environmental merits were not independently audited. Scoped 23 December 2026 status review (previous record check 2026-12-16): The exact EPA invitation now explicitly labels the contribution round Closed on 20 December 2026. The fresh EPA homepage corroborates closure, and its linked open finder returns only Cooljarloo. No extension is shown on the exact invitation. Original dates, method evidence and disclosure conditions are retained; this does not mean the assessment or project has ended.",
       "sources": [
         {
           "url": "https://consultation.epa.wa.gov.au/open-for-submissions/kwinana-reciprocating-engine-facility-per/",
@@ -83580,6 +83580,18 @@
           "title": "First EPA submission-form page",
           "access": "native HTTPS 200 directly read on 16 December 2026",
           "supports": "Optional Word/PDF attachments under 8 MB, proponent disclosure and confidentiality limits"
+        },
+        {
+          "url": "https://consultation.epa.wa.gov.au/open-for-submissions/kwinana-reciprocating-engine-facility-per/",
+          "title": "Exact EPA contribution-round closure",
+          "access": "Native HTTPS 200 directly read on 23 December 2026",
+          "supports": "Explicit Closed label and retained contribution dates"
+        },
+        {
+          "url": "https://consultation.epa.wa.gov.au/",
+          "title": "Fresh EPA consultation hub",
+          "access": "Native HTTPS 200 directly read on 23 December 2026",
+          "supports": "Corroborating closed-round listing"
         }
       ],
       "parliamentary": false,
@@ -83587,7 +83599,9 @@
       "connections": [],
       "priority": 0,
       "relatedLinks": [],
-      "submissionUrl": "https://consultation.epa.wa.gov.au/open-for-submissions/kwinana-reciprocating-engine-facility-per/consultation/intro/"
+      "submissionUrl": "https://consultation.epa.wa.gov.au/open-for-submissions/kwinana-reciprocating-engine-facility-per/consultation/intro/",
+      "statusChecked": "2026-12-23",
+      "statusNote": "The exact EPA invitation now explicitly labels the contribution round Closed on 20 December 2026. The fresh EPA homepage corroborates closure, and its linked open finder returns only Cooljarloo. No extension is shown on the exact invitation. Original dates, method evidence and disclosure conditions are retained; this does not mean the assessment or project has ended."
     },
     {
       "id": "wa-gsi-verification-grc202601-2026",
