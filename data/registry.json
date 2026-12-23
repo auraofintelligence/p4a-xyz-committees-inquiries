@@ -87170,6 +87170,49 @@
         "detailCoverage"
       ],
       "uncertaintyReason": "Formal response-tool conditions and full draft attachments remain unreviewed. Published unzoned hours remain literal."
+    },
+    {
+      "id": "qld-magistrates-court-criminal-procedure-draft-bill-2026",
+      "title": "Draft Criminal Procedure (Magistrates Court) Bill consultation",
+      "jurisdiction": "qld",
+      "participationLevel": "state",
+      "kind": "government consultation",
+      "body": "Queensland Department of Justice",
+      "place": "Queensland",
+      "status": "open",
+      "purpose": "Comment on the draft framework for criminal cases in Magistrates Courts, from commencement to appeals. Existing law remains in force.",
+      "method": "Use the linked form for responses without attachments; email Criminal-Procedure-R@justice.qld.gov.au; provide a video link; or post to Magistrates Court Criminal Procedure Reforms, Department of Justice, GPO Box 149, Brisbane QLD 4001.",
+      "opens": null,
+      "deadline": {
+        "date": "2027-02-28",
+        "time": null,
+        "timezone": null,
+        "precision": "date",
+        "note": "The source prints a date without an hour or timezone."
+      },
+      "eligibility": "The department invites community members, court users, professionals, services and organisations.",
+      "disclosure": "Submissions may be published or quoted. Request withholding of personal details expressly. Legal disclosure exceptions and overseas storage/disclosure apply; the video form offers a publication opt-out.",
+      "sourceUrl": "https://www.justice.qld.gov.au/initiatives/magistrates-court-criminal-procedure-reforms/consultation",
+      "checked": "2026-12-23",
+      "verification": "Official invitation and privacy text were read through the web reader on 23 December. Native access was 403 and the online form was unavailable. The page warns of temporarily unavailable services during a cyber-incident investigation; no cause for any particular failed request is inferred.",
+      "sources": [
+        {
+          "url": "https://www.justice.qld.gov.au/initiatives/magistrates-court-criminal-procedure-reforms/consultation",
+          "title": "Specific draft Criminal Procedure Bill consultation",
+          "checked": "2026-12-23",
+          "access": "Official web-reader body reviewed on 23 December 2026; this is distinct from native access.",
+          "supports": "Draft scope, 28 February deadline, four methods, eligibility and published disclosure/overseas-data terms."
+        }
+      ],
+      "parliamentary": false,
+      "groups": [],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": [],
+      "uncertaintyFields": [
+        "detailCoverage"
+      ],
+      "uncertaintyReason": "The separate submission-guidelines document and working response form were not verified. Email and post alternatives are published."
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
