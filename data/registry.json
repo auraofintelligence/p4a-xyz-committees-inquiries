@@ -86988,6 +86988,48 @@
       "priority": 0,
       "relatedLinks": [],
       "committeeId": "act-committee-epc"
+    },
+    {
+      "id": "sa-river-torrens-retaining-wall-heritage-2026",
+      "title": "River Torrens retaining wall Aboriginal heritage authorisation consultation",
+      "jurisdiction": "sa",
+      "participationLevel": "state",
+      "kind": "government consultation",
+      "body": "Minister for Aboriginal Affairs, through Aboriginal Affairs and Reconciliation, Attorney-General's Department",
+      "place": "South Australia",
+      "status": "open",
+      "purpose": "Give views on proposed Aboriginal heritage authorisations for a retaining wall between Torrens Weir and the former Red Ochre Restaurant.",
+      "method": "Use the submission email link on the official page. An eligible-community meeting is listed for 4 February 2027 at 10 am, Mawson Lakes Hotel and Function Centre; RSVP via the published contact.",
+      "opens": "2026-12-21",
+      "deadline": {
+        "date": "2027-02-12",
+        "time": null,
+        "timezone": null,
+        "precision": "date",
+        "note": "The specific invitation supplies a date without a closing hour or timezone."
+      },
+      "eligibility": "Traditional Owners and other Aboriginal parties with an interest in heritage near the City of Adelaide. This is not a general public consent process.",
+      "disclosure": "Responses go to the applicant, State Aboriginal Heritage Committee and Minister. Cultural confidentiality may be requested, but procedural fairness can require disclosure. Discuss sensitive material handling with AAR.",
+      "sourceUrl": "https://yoursay.sa.gov.au/retaining-wall-installation-bank-river-torrens",
+      "checked": "2026-12-23",
+      "verification": "Native invitation marks Open and publishes the date panel. The panel gives 10 am for the meeting; body time wording has a typo and no timezone is stated.",
+      "sources": [
+        {
+          "url": "https://yoursay.sa.gov.au/retaining-wall-installation-bank-river-torrens",
+          "title": "River Torrens Aboriginal heritage authorisation invitation",
+          "access": "Native HTTPS 200 directly read on 23 December 2026",
+          "supports": "Restricted eligible audience, dates, written method, meeting panel and disclosure limits"
+        }
+      ],
+      "parliamentary": false,
+      "groups": [],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": [],
+      "uncertaintyFields": [
+        "eventTimezone"
+      ],
+      "uncertaintyReason": "The meeting date panel supplies 4 February at 10 am; body time wording contains a typo and the timezone is not stated."
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
