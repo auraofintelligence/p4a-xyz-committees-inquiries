@@ -81808,9 +81808,9 @@
       "kind": "government consultation",
       "body": "NSW Education Standards Authority",
       "place": "New South Wales",
-      "status": "open",
+      "status": "closed",
       "purpose": "Comment on the eleven published draft syllabuses across HSIE, PDHPE, Science and TAS as part of NSW Curriculum Reform.",
-      "method": "Follow the current NESA syllabus-consultation page to the individual online surveys for the draft syllabuses on which you wish to comment.",
+      "method": "This contribution round is closed. Former participation method: Follow the current NESA syllabus-consultation page to the individual online surveys for the draft syllabuses on which you wish to comment.",
       "opens": "2026-10-26",
       "deadline": {
         "date": "2026-12-18",
@@ -81823,7 +81823,7 @@
       "disclosure": "Publication, confidentiality and detailed response-tool collection conditions were not confirmed from the readable invitation. Check the official response notice before contributing.",
       "sourceUrl": "https://www.nsw.gov.au/have-your-say/11-12-draft-syllabuses",
       "checked": "2026-12-04",
-      "verification": "The named official invitation was read through ordinary native HTTPS on 4 December 2026 after enumeration of the public NSW finder. Only this contribution round is represented; no approval, final listing, operational road change, attendance or completed event is inferred. Literal dates, times and source conflicts are preserved.",
+      "verification": "The named official invitation was read through ordinary native HTTPS on 4 December 2026 after enumeration of the public NSW finder. Only this contribution round is represented; no approval, final listing, operational road change, attendance or completed event is inferred. Literal dates, times and source conflicts are preserved. Scoped 23 December 2026 status check: The linked NESA response page places the same eleven senior syllabus surveys under Past consultations and thanks contributors. This confirms closure of the recorded round, without inferring an approval or final syllabus.",
       "sources": [
         {
           "url": "https://www.nsw.gov.au/have-your-say/11-12-draft-syllabuses",
@@ -81836,6 +81836,12 @@
           "title": "Linked official response or department page",
           "access": "Ordinary native HTTPS 200",
           "supports": "Readable route and conditions only; access failure does not establish content"
+        },
+        {
+          "url": "https://www.nsw.gov.au/education-and-training/nesa/news/syllabus-consultations",
+          "title": "Specific official contribution-round closure",
+          "access": "Ordinary native HTTPS 200 on 23 December 2026",
+          "supports": "The linked NESA response page places the same eleven senior syllabus surveys under Past consultations and thanks contributors. This confirms closure of the recorded round, without inferring an approval or final syllabus."
         }
       ],
       "parliamentary": false,
@@ -81846,7 +81852,9 @@
       "uncertaintyFields": [
         "disclosure"
       ],
-      "uncertaintyReason": "Unconfirmed fields are identified in the method, deadline and disclosure notes. Unprinted times/timezones and unread response-tool conditions are not inferred."
+      "uncertaintyReason": "Unconfirmed fields are identified in the method, deadline and disclosure notes. Unprinted times/timezones and unread response-tool conditions are not inferred.",
+      "statusChecked": "2026-12-23",
+      "statusNote": "The linked NESA response page places the same eleven senior syllabus surveys under Past consultations and thanks contributors. This confirms closure of the recorded round, without inferring an approval or final syllabus."
     },
     {
       "id": "nsw-ettalong-channel-dredging-ref-2026",
