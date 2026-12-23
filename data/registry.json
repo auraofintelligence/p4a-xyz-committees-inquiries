@@ -82069,9 +82069,9 @@
       "kind": "government consultation",
       "body": "Transport for NSW",
       "place": "Northern Beaches and North Shore, New South Wales",
-      "status": "open",
+      "status": "closed",
       "purpose": "Comment on the REF and Biodiversity Development Assessment Report for the proposed Mona Vale Road West upgrade.",
-      "method": "Use the submission facility on the official project, email the project team or post to Transport.",
+      "method": "This contribution round is closed. Former participation method: Use the submission facility on the official project, email the project team or post to Transport.",
       "opens": "2026-11-23",
       "deadline": {
         "date": "2026-12-23",
@@ -82084,13 +82084,19 @@
       "disclosure": "The project collection notice says DCS and the responsible agency use supplied details and feedback for the consultation, may share them with DCS Data Analytics Centre and Customer Insights for cross-consultation analysis, and store that analysis securely in Australia. Participation is voluntary; access and correction rights are described. The notice describes demographic information, travel feedback and optional contact details. Exact publication handling beyond the stated consultation analysis was not confirmed.",
       "sourceUrl": "https://www.nsw.gov.au/have-your-say/mona-vale-road-west-0",
       "checked": "2026-12-04",
-      "verification": "The named official invitation was read through ordinary native HTTPS on 4 December 2026 after enumeration of the public NSW finder. Only this contribution round is represented; no approval, final listing, operational road change, attendance or completed event is inferred. Literal dates, times and source conflicts are preserved.",
+      "verification": "The named official invitation was read through ordinary native HTTPS on 4 December 2026 after enumeration of the public NSW finder. Only this contribution round is represented; no approval, final listing, operational road change, attendance or completed event is inferred. Literal dates, times and source conflicts are preserved. Scoped 23 December 2026 status check: The exact project now expressly says this consultation is closed for review. Its existing 23 December deadline is retained. Closure is confirmed by the live statement, rather than inferred from an assumed timezone or same-day date.",
       "sources": [
         {
           "url": "https://www.nsw.gov.au/have-your-say/mona-vale-road-west-0",
           "title": "Specific official NSW Government invitation",
           "access": "Ordinary native HTTPS 200 on 4 December 2026",
           "supports": "Named invitation, scope, method, eligibility and literal deadline or stated uncertainty"
+        },
+        {
+          "url": "https://www.nsw.gov.au/have-your-say/mona-vale-road-west-0",
+          "title": "Specific official contribution-round closure",
+          "access": "Ordinary native HTTPS 200 on 23 December 2026",
+          "supports": "The exact project now expressly says this consultation is closed for review. Its existing 23 December deadline is retained. Closure is confirmed by the live statement, rather than inferred from an assumed timezone or same-day date."
         }
       ],
       "parliamentary": false,
@@ -82101,7 +82107,9 @@
       "uncertaintyFields": [
         "disclosure"
       ],
-      "uncertaintyReason": "Unconfirmed fields are identified in the method, deadline and disclosure notes. Unprinted times/timezones and unread response-tool conditions are not inferred."
+      "uncertaintyReason": "Unconfirmed fields are identified in the method, deadline and disclosure notes. Unprinted times/timezones and unread response-tool conditions are not inferred.",
+      "statusChecked": "2026-12-23",
+      "statusNote": "The exact project now expressly says this consultation is closed for review. Its existing 23 December deadline is retained. Closure is confirmed by the live statement, rather than inferred from an assumed timezone or same-day date."
     },
     {
       "id": "nsw-camerons-corner-flood-resilience-ref-2026",
