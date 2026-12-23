@@ -79650,9 +79650,9 @@
       "kind": "government consultation",
       "body": "Queensland Department of Primary Industries",
       "place": "Queensland",
-      "status": "open",
+      "status": "closed",
       "purpose": "Comment on proposed trawl management reforms and arrangements for the 2027 east coast saucer scallop season. The consultation does not announce a final management decision.",
-      "method": "Read the discussion paper, then use the survey, upload written comments or follow the postal instructions. The upload form requests name, telephone number and email.",
+      "method": "This contribution round is closed. Former participation method: Read the discussion paper, then use the survey, upload written comments or follow the postal instructions. The upload form requests name, telephone number and email.",
       "deadline": {
         "date": "2026-12-18",
         "time": "17:00",
@@ -79664,7 +79664,7 @@
       "disclosure": "Fisheries Queensland uses responses to develop management options and understand stakeholder preferences. Personal information is not shared without consent unless law permits or requires it. Publication of individual responses is not specified.",
       "sourceUrl": "https://dpi.engagementhub.com.au/trawl-scallop-management",
       "checked": "2026-12-02",
-      "verification": "The specific official invitation and listed supporting sources were read on 2 December 2026. Unverified tool or disclosure details are identified separately.",
+      "verification": "The specific official invitation and listed supporting sources were read on 2 December 2026. Unverified tool or disclosure details are identified separately. Scoped 23 December closure check: The exact project page closes the survey, and the current Queensland hub lists this consultation as closed on 18 December. A residual upload widget does not establish an extension or a new invitation.",
       "sources": [
         {
           "url": "https://dpi.engagementhub.com.au/trawl-scallop-management",
@@ -79672,13 +79672,29 @@
           "access": "Direct native HTTP 200 on 2 December 2026",
           "supports": "Scope, contribution method, published dates and source-specific limits",
           "checked": "2026-12-02"
+        },
+        {
+          "url": "https://dpi.engagementhub.com.au/trawl-scallop-management",
+          "title": "Specific official contribution-round closure",
+          "checked": "2026-12-23",
+          "access": "Official web-reader body reviewed on 23 December 2026; this is distinct from native access.",
+          "supports": "Explicit closure of this contribution round; no later invitation or extension established."
+        },
+        {
+          "url": "https://www.qld.gov.au/government/engage/have-your-say",
+          "title": "Queensland current participation hub",
+          "checked": "2026-12-23",
+          "access": "Official web-reader body reviewed on 23 December 2026; this is distinct from native access.",
+          "supports": "The consultation appears in the recently closed section, dated 18 December."
         }
       ],
       "parliamentary": false,
       "groups": [],
       "connections": [],
       "priority": 0,
-      "relatedLinks": []
+      "relatedLinks": [],
+      "statusChecked": "2026-12-23",
+      "statusNote": "The exact project page closes the survey, and the current Queensland hub lists this consultation as closed on 18 December. A residual upload widget does not establish an extension or a new invitation."
     },
     {
       "id": "tas-not-for-profit-associations-review-2026",
