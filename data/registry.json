@@ -86652,6 +86652,50 @@
         "nativeSourceAccess"
       ],
       "uncertaintyReason": "The full official invitation was readable through the web reader, but the native request returned a 403 access challenge."
+    },
+    {
+      "id": "tas-forest-practices-code-amendments-2026",
+      "title": "Tasmanian Forest Practices Code and supporting policy amendments",
+      "jurisdiction": "tas",
+      "participationLevel": "state",
+      "kind": "government consultation",
+      "body": "Forest Practices Authority, Tasmania",
+      "place": "Tasmania",
+      "status": "open",
+      "purpose": "Comment on proposed Code changes, protected matters, community engagement and supporting forestry policies.",
+      "method": "The online upload requires an account. Alternatives are the published email link or post to Forest Practices Authority, 30 Patrick Street, Hobart Tasmania 7000.",
+      "opens": "2026-11-27",
+      "deadline": {
+        "date": "2027-01-27",
+        "time": null,
+        "timezone": null,
+        "precision": "date",
+        "note": "The specific invitation supplies a date without a closing hour or timezone."
+      },
+      "eligibility": "Stakeholder feedback is invited.",
+      "disclosure": "Names and submissions are normally published. Request name withholding or whole/partial confidentiality with reasons. Copyright stays with authors. Publication withholding does not preclude Right to Information release.",
+      "sourceUrl": "https://engage.building.tas.gov.au/forest-practices-code-consultation",
+      "checked": "2026-12-23",
+      "verification": "Both exact state invitation and response route returned native 200. The federal bilateral consultation has a separate responsible body, route and deadline.",
+      "sources": [
+        {
+          "url": "https://engage.building.tas.gov.au/forest-practices-code-consultation",
+          "title": "Forest Practices Code amendment invitation",
+          "access": "Native HTTPS 200 directly read on 23 December 2026",
+          "supports": "State round, scope and explicit opening/closing dates"
+        },
+        {
+          "url": "https://engage.building.tas.gov.au/forest-practices-code-consultation/have-your-say",
+          "title": "Actual Forest Practices Code submission route",
+          "access": "Native HTTPS 200 directly read on 23 December 2026",
+          "supports": "Account requirement, alternatives and disclosure conditions"
+        }
+      ],
+      "parliamentary": false,
+      "groups": [],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": []
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
