@@ -79532,22 +79532,22 @@
       "kind": "government research survey",
       "body": "Australian Human Rights Commission",
       "place": "Australia",
-      "status": "open",
+      "status": "closed",
       "purpose": "Contribute to independent research on military sexual violence and trauma and improvements to prevention and support. This research is separate from the DVSC inquiry.",
-      "method": "Follow Complete the survey on the official AHRC invitation to the anonymous Qualtrics survey. The invitation describes a 10-30 minute voluntary survey with optional questions and the ability to stop.",
+      "method": "This contribution round is closed. Former participation method: Follow Complete the survey on the official AHRC invitation to the anonymous Qualtrics survey. The invitation describes a 10-30 minute voluntary survey with optional questions and the ability to stop.",
       "opens": null,
       "deadline": {
         "date": "2026-12-18",
         "time": null,
         "timezone": null,
         "precision": "date",
-        "note": "The specific AHRC survey invitation says open until 18 December 2026; no hour or timezone is printed."
+        "note": "Historical deadline from the 2 December 2026 source review: 18 December 2026, with no published hour or timezone."
       },
       "eligibility": "Participants must be 18 or older and either a current serving ADF member (SERCAT 3-7) or an ex-serving member who has served since 2011. Personal experience of sexual violence is not required.",
       "disclosure": "The AHRC says participation is anonymous and confidential. Individual responses are seen by Allen + Clarke and the AHRC project team, not ADF or DVA. De-identified quotes may appear in published resources. The Qualtrics participant-information and consent text was not readable in this review.",
       "sourceUrl": "https://humanrights.gov.au/resource-hub/search-all-our-publications/reports-and-projects/projects/sex-and-gender-rights/military-sexual-trauma-project-survey",
       "checked": "2026-12-02",
-      "verification": "The specific official AHRC invitation was read through the web reader, crawled today. It explicitly invites participation until 18 December. Native AHRC requests returned 403; the linked Qualtrics landing returned no readable text through the web reader.",
+      "verification": "Original 2 December 2026 source review: The specific official AHRC invitation was read through the web reader, crawled today. It explicitly invites participation until 18 December. Native AHRC requests returned 403; the linked Qualtrics landing returned no readable text through the web reader. Scoped 23 December 2026 status check: The exact official survey page now expressly labels the survey closed and thanks contributors. Its existing 18 December deadline remains historical; the research project or separate inquiry is not treated as concluded.",
       "sources": [
         {
           "url": "https://humanrights.gov.au/resource-hub/search-all-our-publications/reports-and-projects/projects/sex-and-gender-rights/military-sexual-trauma-project-survey",
@@ -79560,6 +79560,12 @@
           "title": "AHRC-linked Qualtrics survey",
           "access": "Web-reader landing had no readable text; no consent selected",
           "supports": "Exact linked response destination; form conditions remain unreviewed"
+        },
+        {
+          "url": "https://humanrights.gov.au/resource-hub/search-all-our-publications/reports-and-projects/projects/sex-and-gender-rights/military-sexual-trauma-project-survey",
+          "title": "Specific official contribution-round closure",
+          "access": "Official web-reader body retrieved 23 December 2026, marked crawled 4 days ago; ordinary native HTTPS 403",
+          "supports": "The exact official survey page now expressly labels the survey closed and thanks contributors. Its existing 18 December deadline remains historical; the research project or separate inquiry is not treated as concluded."
         }
       ],
       "uncertaintyFields": [
@@ -79571,7 +79577,9 @@
       "groups": [],
       "connections": [],
       "priority": 0,
-      "relatedLinks": []
+      "relatedLinks": [],
+      "statusChecked": "2026-12-23",
+      "statusNote": "The exact official survey page now expressly labels the survey closed and thanks contributors. Its existing 18 December deadline remains historical; the research project or separate inquiry is not treated as concluded."
     },
     {
       "id": "qld-delivering-infrastructure-discussion-paper-2026",
