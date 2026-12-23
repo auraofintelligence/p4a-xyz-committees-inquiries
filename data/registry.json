@@ -87114,6 +87114,62 @@
         "nativeSourceAccess"
       ],
       "uncertaintyReason": "The full official invitation was readable through the web reader, but the native request returned a 403 access challenge."
+    },
+    {
+      "id": "qld-greater-whitsunday-regional-infrastructure-plan-2026",
+      "title": "Draft Greater Whitsunday regional and infrastructure plan 2026",
+      "jurisdiction": "qld",
+      "participationLevel": "state",
+      "kind": "government consultation",
+      "body": "Queensland Department of State Development, Infrastructure and Planning",
+      "place": "Isaac, Mackay and Whitsunday, Queensland",
+      "status": "open",
+      "purpose": "Comment on the 2046 growth and infrastructure framework for Isaac, Mackay and Whitsunday.",
+      "method": "Submit through the linked portal, email GWRPIPsubmissions@dsdip.qld.gov.au or post to PO Box 15009, City East QLD 4002. The ideas board is informal; planner sessions do not constitute submissions.",
+      "opens": null,
+      "deadline": {
+        "date": "2027-02-25",
+        "time": "23:59",
+        "timezone": null,
+        "precision": "date-time-zone-unconfirmed",
+        "note": "The specific invitation prints 11:59 pm without a timezone."
+      },
+      "eligibility": "Formal submissions require the named Minister addressee, contributor name/addresses, grounds and supporting facts, signature unless electronic, and receipt within the consultation period.",
+      "disclosure": "Ideas-board posts are publicly readable and moderated, require an account and appear anonymously. Formal-response collection/publication conditions remain unverified.",
+      "sourceUrl": "https://www.planning.qld.gov.au/planning-framework/plan-making/regional-planning/greater-whitsunday-regional-plan",
+      "checked": "2026-12-23",
+      "verification": "Specific invitation and ideas board read as official web-reader bodies on 23 December. Native primary access was 403; the formal ArcGIS form was unavailable. The large draft-plan PDF and individual booking slots were not read.",
+      "sources": [
+        {
+          "url": "https://www.planning.qld.gov.au/planning-framework/plan-making/regional-planning/greater-whitsunday-regional-plan",
+          "title": "Specific draft regional and infrastructure plan invitation",
+          "checked": "2026-12-23",
+          "access": "Official web-reader body reviewed on 23 December 2026; this is distinct from native access.",
+          "supports": "Regional scope, formal-submission requirements, 25 February deadline and separate planner sessions."
+        },
+        {
+          "url": "https://haveyoursay.statedevelopment.qld.gov.au/draft-greater-whitsunday-regional-plan",
+          "title": "Official informal ideas board",
+          "checked": "2026-12-23",
+          "access": "Official web-reader body reviewed on 23 December 2026; this is distinct from native access.",
+          "supports": "Public anonymous moderated posts require an account and are not properly made submissions."
+        }
+      ],
+      "parliamentary": false,
+      "groups": [],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": [
+        {
+          "url": "https://haveyoursay.statedevelopment.qld.gov.au/draft-greater-whitsunday-regional-plan",
+          "title": "Informal public ideas board and conditions"
+        }
+      ],
+      "uncertaintyFields": [
+        "disclosure",
+        "detailCoverage"
+      ],
+      "uncertaintyReason": "Formal response-tool conditions and full draft attachments remain unreviewed. Published unzoned hours remain literal."
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
