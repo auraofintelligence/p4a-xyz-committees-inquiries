@@ -86792,6 +86792,68 @@
         "nativeSourceAccess"
       ],
       "uncertaintyReason": "The full official invitation was readable through the web reader, but the native request returned a 403 access challenge."
+    },
+    {
+      "id": "federal-treasury-payments-strategic-plan-2026",
+      "title": "New strategic plan for Australia's payments system",
+      "jurisdiction": "federal",
+      "participationLevel": "federal",
+      "kind": "government consultation",
+      "body": "Australian Treasury",
+      "place": "Australia",
+      "status": "open",
+      "purpose": "Comment on the next strategic plan and future direction for Australia's payments system.",
+      "method": "Use Make a submission on the Treasury website. DOCX or RTF is preferred; PDF is accepted. Agreement to the collection statement is required. The listed email is for questions.",
+      "opens": null,
+      "deadline": {
+        "date": "2027-02-05",
+        "time": null,
+        "timezone": "AEST",
+        "precision": "end-of-day",
+        "note": "Linked Treasury guidelines allow submissions until midnight AEST on the closing day."
+      },
+      "eligibility": "Public feedback is invited; no narrower restriction is stated.",
+      "disclosure": "Treasury normally publishes accepted submissions and names. Confidentiality requests need reasons and separate contact details. Ministerial and FOI disclosure may apply; submission grants a permanent reuse licence. The form-specific collection statement remains unread.",
+      "sourceUrl": "https://consult.treasury.gov.au/c2026-810866",
+      "checked": "2026-12-23",
+      "verification": "Exact invitation read through the official web-reader body and matched to the native Open catalogue. Native detail is a JavaScript shell. Linked guidelines were read natively. No response or contact occurred.",
+      "sources": [
+        {
+          "url": "https://consult.treasury.gov.au/c2026-810866",
+          "title": "Specific Treasury payments-plan invitation",
+          "access": "Official web-reader body retrieved on 23 December 2026, marked crawled today; native HTTPS 200 is a JavaScript shell",
+          "supports": "Current invitation, scope, website method, closing date and conflicting opening date"
+        },
+        {
+          "url": "https://treasury.gov.au/consultation",
+          "title": "Current Treasury consultation catalogue",
+          "access": "Ordinary native HTTPS 200 on 23 December 2026",
+          "supports": "Open title and 5 February cutoff; catalogue starts 21 December"
+        },
+        {
+          "url": "https://treasury.gov.au/submission-guidelines",
+          "title": "Linked Treasury submission guidelines",
+          "access": "Ordinary native HTTPS 200 on 23 December 2026",
+          "supports": "Midnight AEST on closing day, publication, confidentiality and reuse conditions"
+        },
+        {
+          "url": "https://consult.treasury.gov.au/c2026-810866/consultation",
+          "title": "Exact linked response tool",
+          "access": "Official web-reader body retrieved on 23 December 2026 has no readable submission fields",
+          "supports": "Response-tool limitation only"
+        }
+      ],
+      "uncertaintyFields": [
+        "opens",
+        "method",
+        "disclosure"
+      ],
+      "uncertaintyReason": "The invitation timeline starts 20 December while the catalogue starts 21 December; opens remains null. Operational upload fields and the collection statement were not readable.",
+      "parliamentary": false,
+      "groups": [],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": []
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
