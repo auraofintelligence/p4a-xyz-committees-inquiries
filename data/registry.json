@@ -6172,9 +6172,9 @@
       "councilId": "qld-council-1000",
       "kind": "council consultation",
       "body": "Brisbane City Council",
-      "status": "open",
+      "status": "closed",
       "purpose": "Comment on the draft precinct plan for homes, public space, connections, heritage, entertainment and the local economy.",
-      "method": "Make a formal written submission via City Plan online, by email to urban.renewal@brisbane.qld.gov.au, or by post to Urban Renewal, Brisbane City Council, GPO Box 1434, Brisbane Qld 4001. Council also offers separate bookable Talk to a Planner sessions.",
+      "method": "Former participation method: Make a formal written submission via City Plan online, by email to urban.renewal@brisbane.qld.gov.au, or by post to Urban Renewal, Brisbane City Council, GPO Box 1434, Brisbane Qld 4001. Council also offers separate bookable Talk to a Planner sessions.",
       "deadline": {
         "date": "2026-12-18",
         "time": "23:59",
@@ -6216,6 +6216,13 @@
           "title": "Statutory public notice",
           "access": "directly read",
           "supports": "Opening and closing dates, exact cutoff and proper submission requirements"
+        },
+        {
+          "url": "https://www.brisbane.qld.gov.au/about-council/council-projects/fortitude-valley-precinct-plan",
+          "title": "Fortitude Valley draft-plan consultation status",
+          "checked": "2026-12-23",
+          "access": "Direct native HTTPS 200 page read on 23 December 2026",
+          "supports": "Express past-tense consultation window and current review of community submissions; no inferred completion or adoption."
         }
       ],
       "topics": [
@@ -6223,7 +6230,9 @@
         "infrastructure",
         "economy"
       ],
-      "opens": "2026-11-13"
+      "opens": "2026-11-13",
+      "statusChecked": "2026-12-23",
+      "statusNote": "Council now expressly describes the draft-plan consultation as open from 13 November to 18 December 2026, thanks contributors and says it is considering submissions before preparing a final plan. This closes the recorded contribution round only; adoption is not established."
     },
     {
       "jurisdiction": "vic",
