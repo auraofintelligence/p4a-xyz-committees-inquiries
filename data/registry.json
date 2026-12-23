@@ -87213,6 +87213,48 @@
         "detailCoverage"
       ],
       "uncertaintyReason": "The separate submission-guidelines document and working response form were not verified. Email and post alternatives are published."
+    },
+    {
+      "id": "tas-landslip-hazard-determination-review-2026",
+      "title": "Director's Determination: Landslip Hazard Areas review",
+      "jurisdiction": "tas",
+      "participationLevel": "state",
+      "kind": "government consultation",
+      "body": "Building Standards Tasmania, Department of Justice",
+      "place": "Tasmania",
+      "status": "open",
+      "purpose": "Provide stakeholder feedback on the current landslip-hazard determination and review priorities before further consultation.",
+      "method": "Use the online form, email haveyoursay@justice.tas.gov.au, or post to Department of Justice, Office of the Secretary, GPO Box 825, Hobart TAS 7001.",
+      "opens": "2026-11-30",
+      "deadline": {
+        "date": "2027-05-02",
+        "time": "23:59",
+        "timezone": null,
+        "precision": "date-time-zone-unconfirmed",
+        "note": "The invitation states 11:59 pm without a timezone."
+      },
+      "eligibility": "Community and stakeholder submissions are invited; respond within the specific consultation scope.",
+      "disclosure": "Submissions and names are normally published after consideration. Request name withholding or confidentiality with reasons and identify affected material. Other personal details are withheld. Confidentiality requests do not prevent possible Right to Information release.",
+      "sourceUrl": "https://www.justice.tas.gov.au/community-consultation/consultations/2026/directors-determination-landslip-hazard-areas",
+      "checked": "2026-12-23",
+      "verification": "The exact official reader body gives an open written invitation and explicit consultation timeline. Native access was challenged. No form was submitted or live form acceptance assumed.",
+      "sources": [
+        {
+          "url": "https://www.justice.tas.gov.au/community-consultation/consultations/2026/directors-determination-landslip-hazard-areas",
+          "title": "Specific official Justice consultation invitation",
+          "access": "Official web-reader body directly read on 23 December 2026; native HTTPS 403 challenge retained",
+          "supports": "Express invitation, consultation timeline, methods and publication conditions"
+        }
+      ],
+      "parliamentary": false,
+      "groups": [],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": [],
+      "uncertaintyFields": [
+        "nativeSourceAccess"
+      ],
+      "uncertaintyReason": "The full official invitation was readable through the web reader, but the native request returned a 403 access challenge."
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
