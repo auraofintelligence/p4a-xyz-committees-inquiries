@@ -81958,9 +81958,9 @@
       "kind": "government consultation",
       "body": "Transport for NSW",
       "place": "West Wyalong to Forbes, New South Wales",
-      "status": "open",
+      "status": "closed",
       "purpose": "Comment on the REF and concept design for flood-mitigation works on the Newell Highway at Marsden.",
-      "method": "Use the formal online submission form, email or post. Include an email or postal address for a formal response in the Submissions Report. A distinct interactive map accepts location feedback.",
+      "method": "This contribution round is closed. Former participation method: Use the formal online submission form, email or post. Include an email or postal address for a formal response in the Submissions Report. A distinct interactive map accepts location feedback.",
       "opens": null,
       "deadline": {
         "date": "2026-12-18",
@@ -81973,7 +81973,7 @@
       "disclosure": "The specific submission page says submissions may be public, explicit withholding requests are needed, automatic email disclaimers are insufficient and legal or Parliamentary disclosure can apply. The main collection notice names Harris Gates rather than Newell, so it is not treated as reliable project-specific data-use guidance.",
       "sourceUrl": "https://www.nsw.gov.au/have-your-say/newell-highway-flood-mitigation",
       "checked": "2026-12-04",
-      "verification": "The named official invitation was read through ordinary native HTTPS on 4 December 2026 after enumeration of the public NSW finder. Only this contribution round is represented; no approval, final listing, operational road change, attendance or completed event is inferred. Literal dates, times and source conflicts are preserved.",
+      "verification": "The named official invitation was read through ordinary native HTTPS on 4 December 2026 after enumeration of the public NSW finder. Only this contribution round is represented; no approval, final listing, operational road change, attendance or completed event is inferred. Literal dates, times and source conflicts are preserved. Scoped 23 December 2026 status check: The exact 2026 project and its linked submission page expressly close this consultation for review. This does not rely on the stale web-reader2023 options page and does not establish an approval or completed works.",
       "sources": [
         {
           "url": "https://www.nsw.gov.au/have-your-say/newell-highway-flood-mitigation",
@@ -81986,6 +81986,12 @@
           "title": "Linked official response or department page",
           "access": "Ordinary native HTTPS 200",
           "supports": "Readable route and conditions only; access failure does not establish content"
+        },
+        {
+          "url": "https://www.nsw.gov.au/have-your-say/newell-highway-flood-mitigation",
+          "title": "Specific official contribution-round closure",
+          "access": "Ordinary native HTTPS 200 on 23 December 2026",
+          "supports": "The exact 2026 project and its linked submission page expressly close this consultation for review. This does not rely on the stale web-reader2023 options page and does not establish an approval or completed works."
         }
       ],
       "parliamentary": false,
@@ -81997,7 +82003,9 @@
         "opens",
         "disclosure"
       ],
-      "uncertaintyReason": "Unconfirmed fields are identified in the method, deadline and disclosure notes. Unprinted times/timezones and unread response-tool conditions are not inferred."
+      "uncertaintyReason": "Unconfirmed fields are identified in the method, deadline and disclosure notes. Unprinted times/timezones and unread response-tool conditions are not inferred.",
+      "statusChecked": "2026-12-23",
+      "statusNote": "The exact 2026 project and its linked submission page expressly close this consultation for review. This does not rely on the stale web-reader2023 options page and does not establish an approval or completed works."
     },
     {
       "id": "nsw-mona-vale-road-west-ref-2026",
