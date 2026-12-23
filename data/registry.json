@@ -86462,6 +86462,56 @@
       "connections": [],
       "priority": 0,
       "relatedLinks": []
+    },
+    {
+      "id": "sa-mount-barker-dwelling-native-vegetation-2026",
+      "title": "Mount Barker dwelling native-vegetation clearance comments",
+      "jurisdiction": "sa",
+      "participationLevel": "state",
+      "kind": "government consultation",
+      "body": "Native Vegetation Council, South Australia",
+      "place": "South Australia",
+      "status": "open",
+      "purpose": "Comment on proposed native-vegetation clearance for the named mount barker dwelling application.",
+      "method": "Complete the official template; email nvc@sa.gov.au or post to GPO Box 1047, Adelaide SA 5001.",
+      "opens": null,
+      "deadline": {
+        "date": "2027-01-19",
+        "time": null,
+        "timezone": null,
+        "precision": "date",
+        "note": "The specific invitation supplies a date without a closing hour or timezone."
+      },
+      "eligibility": "Any person may make a written representation.",
+      "disclosure": "Full responses go to the Council. Parts or summaries may reach applicants or the public; personal information is withheld.",
+      "sourceUrl": "https://www.environment.sa.gov.au/topics/native-vegetation/have-your-say-and-report-concerns/native-vegetation-consultations",
+      "checked": "2026-12-23",
+      "verification": "The native current table lists this application. Its linked report is available; the fresh template supplies methods and disclosure. No opening date is inferred from the general 28-day process.",
+      "sources": [
+        {
+          "url": "https://www.environment.sa.gov.au/topics/native-vegetation/have-your-say-and-report-concerns/native-vegetation-consultations",
+          "title": "Current Native Vegetation Council invitation table",
+          "access": "Native HTTPS 200 directly read on 23 December 2026",
+          "supports": "Named application and date-only cutoff"
+        },
+        {
+          "url": "https://cdn.environment.sa.gov.au/environment/docs/Native-vegetation-submission-form.docx",
+          "title": "Official written submission template",
+          "access": "Native HTTPS 200; DOCX text read on 23 December 2026",
+          "supports": "Eligibility, methods and disclosure"
+        },
+        {
+          "url": "https://cdn.environment.sa.gov.au/environment/docs/DEW_Open-Consultation_Mount-Barker-Dwelling.pdf",
+          "title": "Named application report",
+          "access": "Native HTTPS 200 on 23 December 2026; PDF availability checked",
+          "supports": "Linked report availability; environmental merits not assessed"
+        }
+      ],
+      "parliamentary": false,
+      "groups": [],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": []
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
