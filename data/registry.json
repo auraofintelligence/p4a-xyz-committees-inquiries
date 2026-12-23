@@ -76693,7 +76693,7 @@
       "kind": "government consultation",
       "body": "Environment Protection Authority Victoria",
       "place": "Victoria",
-      "status": "open",
+      "status": "unverified",
       "purpose": "Comment on the EPA’s update to its guidance on clean-up and management of contaminated groundwater, including priorities for practical guidance.",
       "method": "Complete the official survey or upload a Word or PDF submission via the project links. Leave out confidential, commercially sensitive and private information.",
       "opens": "2026-11-12",
@@ -76708,7 +76708,7 @@
       "disclosure": "Personal details are optional. The EPA says it will publish submissions, survey responses and submitter names unless clearly marked against publication.",
       "sourceUrl": "https://engage.vic.gov.au/guidance-for-the-clean-up-and-management-of-contaminated-groundwater-publication-2001-update",
       "checked": "2026-11-18",
-      "verification": "The primary invitation and supporting official sources listed here were checked on 18 November 2026.",
+      "verification": "The primary invitation and supporting official sources listed here were checked on 18 November 2026. Scoped 23 December 2026 access check: The recorded 18 December cutoff has elapsed. The exact invitation and response form could not be reread, and the native DNS failure persisted after one bounded retry. Continuing acceptance or an extension is unverified; closure is not asserted.",
       "sources": [
         {
           "url": "https://engage.vic.gov.au/guidance-for-the-clean-up-and-management-of-contaminated-groundwater-publication-2001-update",
@@ -76727,13 +76727,26 @@
           "title": "Official written submission upload",
           "access": "directly read",
           "supports": "Written formats and disclosure"
+        },
+        {
+          "url": "https://engage.vic.gov.au/guidance-for-the-clean-up-and-management-of-contaminated-groundwater-publication-2001-update",
+          "title": "Specific official invitation recheck",
+          "access": "Native DNS lookup failed with getaddrinfo 11001 on 23 December 2026, including one bounded retry; no readable web-reader body",
+          "supports": "Access gap only; current acceptance, extension and closure were not established"
         }
       ],
       "parliamentary": false,
       "groups": [],
       "connections": [],
       "priority": 0,
-      "relatedLinks": []
+      "relatedLinks": [],
+      "statusChecked": "2026-12-23",
+      "statusNote": "The recorded 18 December cutoff has elapsed. The exact invitation and response form could not be reread, and the native DNS failure persisted after one bounded retry. Continuing acceptance or an extension is unverified; closure is not asserted.",
+      "uncertaintyFields": [
+        "status",
+        "method"
+      ],
+      "uncertaintyReason": "The recorded 18 December cutoff has elapsed. The exact invitation and response form could not be reread, and the native DNS failure persisted after one bounded retry. Continuing acceptance or an extension is unverified; closure is not asserted."
     },
     {
       "id": "sunshine-coast-birtinya-parking-permit-area-2026",
