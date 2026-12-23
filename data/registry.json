@@ -81916,9 +81916,9 @@
       "kind": "government consultation",
       "body": "Transport for NSW",
       "place": "Picton, New South Wales",
-      "status": "open",
+      "status": "closed",
       "purpose": "Comment on the proposed Picton Bypass concept design and REF, including transport, environmental, property and community impacts.",
-      "method": "Use the submission facility on the project page, email or post to the project team; the invitation also refers to community information sessions.",
+      "method": "This contribution round is closed. Former participation method: Use the submission facility on the project page, email or post to the project team; the invitation also refers to community information sessions.",
       "opens": null,
       "deadline": {
         "date": "2026-12-18",
@@ -81931,13 +81931,19 @@
       "disclosure": "DCS and Transport use feedback for planning and consultation reporting. It may be reported in summary, aggregate or de-identified form. The notice says personal information will not be published without consent unless required by law, may be shared with DCS analysis teams and is stored securely in Australia.",
       "sourceUrl": "https://www.nsw.gov.au/have-your-say/picton-bypass-0",
       "checked": "2026-12-04",
-      "verification": "The named official invitation was read through ordinary native HTTPS on 4 December 2026 after enumeration of the public NSW finder. Only this contribution round is represented; no approval, final listing, operational road change, attendance or completed event is inferred. Literal dates, times and source conflicts are preserved.",
+      "verification": "The named official invitation was read through ordinary native HTTPS on 4 December 2026 after enumeration of the public NSW finder. Only this contribution round is represented; no approval, final listing, operational road change, attendance or completed event is inferred. Literal dates, times and source conflicts are preserved. Scoped 23 December 2026 status check: The exact project expressly says this consultation is now closed and feedback is being reviewed. The 18 December cutoff is retained; planning, approval and construction outcomes are not inferred.",
       "sources": [
         {
           "url": "https://www.nsw.gov.au/have-your-say/picton-bypass-0",
           "title": "Specific official NSW Government invitation",
           "access": "Ordinary native HTTPS 200 on 4 December 2026",
           "supports": "Named invitation, scope, method, eligibility and literal deadline or stated uncertainty"
+        },
+        {
+          "url": "https://www.nsw.gov.au/have-your-say/picton-bypass-0",
+          "title": "Specific official contribution-round closure",
+          "access": "Ordinary native HTTPS 200 on 23 December 2026",
+          "supports": "The exact project expressly says this consultation is now closed and feedback is being reviewed. The 18 December cutoff is retained; planning, approval and construction outcomes are not inferred."
         }
       ],
       "parliamentary": false,
@@ -81948,7 +81954,9 @@
       "uncertaintyFields": [
         "opens"
       ],
-      "uncertaintyReason": "Unconfirmed fields are identified in the method, deadline and disclosure notes. Unprinted times/timezones and unread response-tool conditions are not inferred."
+      "uncertaintyReason": "Unconfirmed fields are identified in the method, deadline and disclosure notes. Unprinted times/timezones and unread response-tool conditions are not inferred.",
+      "statusChecked": "2026-12-23",
+      "statusNote": "The exact project expressly says this consultation is now closed and feedback is being reviewed. The 18 December cutoff is retained; planning, approval and construction outcomes are not inferred."
     },
     {
       "id": "nsw-newell-highway-flood-mitigation-ref-2026",
