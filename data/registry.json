@@ -3563,9 +3563,9 @@
       "jurisdiction": "wa",
       "level": "state-territory",
       "kind": "parliamentary inquiry",
-      "status": "open",
+      "status": "unverified",
       "sourceDateChecked": "2026-11-06",
-      "verification": "direct official open-submissions index and inquiry/terms tabs reviewed in normal browser; Live open-submissions index contains this inquiry with 20 December 2026 deadline. Direct inquiry and terms tabs checked. Commenced 2 April 2026; 17 June 2027 is the report date, not a submission date. A guide for making a submission/completing the online survey is linked.",
+      "verification": "direct official open-submissions index and inquiry/terms tabs reviewed in normal browser; Live open-submissions index contains this inquiry with 20 December 2026 deadline. Direct inquiry and terms tabs checked. Commenced 2 April 2026; 17 June 2027 is the report date, not a submission date. A guide for making a submission/completing the online survey is linked. Scoped 23 December 2026 status review (previous record check 2026-11-07): The retained 20 December 2026 cutoff has elapsed, but the exact native inquiry and current parliamentary indexes returned Azure WAF 403 responses. Available official reader copies are stale or still carry the old deadline. Current acceptance, closure or an extension could not be verified. The last verified record check of 2026-11-07 and its original source dates are preserved; no end of the inquiry is inferred.",
       "deadline": {
         "date": "2026-12-20",
         "time": null,
@@ -3610,6 +3610,12 @@
           "title": "Official submission guidance",
           "access": "reviewed",
           "supports": "Participation conditions and supporting evidence"
+        },
+        {
+          "url": "https://www.parliament.wa.gov.au/parliament/commit.nsf/0/122F04875BE62E6548258DD2000316C6?OpenDocument#Details",
+          "title": "Exact parliamentary invitation access check",
+          "access": "Native HTTPS 403 Azure WAF on 23 December 2026; earlier initial DNS failure retained separately",
+          "supports": "Current acceptance and any extension remain unverified"
         }
       ],
       "relatedLinks": [
@@ -3626,7 +3632,13 @@
           "after": " and carry that context into your research."
         }
       ],
-      "committeeId": "wa-committee-lant0004a982"
+      "committeeId": "wa-committee-lant0004a982",
+      "statusChecked": "2026-12-23",
+      "statusNote": "The retained 20 December 2026 cutoff has elapsed, but the exact native inquiry and current parliamentary indexes returned Azure WAF 403 responses. Available official reader copies are stale or still carry the old deadline. Current acceptance, closure or an extension could not be verified. The last verified record check of 2026-11-07 and its original source dates are preserved; no end of the inquiry is inferred.",
+      "uncertaintyFields": [
+        "acceptance"
+      ],
+      "uncertaintyReason": "The retained 20 December 2026 cutoff has elapsed, but the exact native inquiry and current parliamentary indexes returned Azure WAF 403 responses. Available official reader copies are stale or still carry the old deadline. Current acceptance, closure or an extension could not be verified. The last verified record check of 2026-11-07 and its original source dates are preserved; no end of the inquiry is inferred."
     },
     {
       "id": "tas-government-business-scrutiny-2026",
