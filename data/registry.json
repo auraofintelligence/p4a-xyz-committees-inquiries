@@ -83845,7 +83845,7 @@
       "status": "open",
       "purpose": "Examine the provisions and proposed amendments in the Criminal Code (Declared Organisation Symbols) Amendment Bill 2026.",
       "method": "Email LACommitteeLegal@parliament.act.gov.au (preferred), or post to the named committee, ACT Legislative Assembly, GPO Box 1020, Canberra ACT 2601. Address the specific inquiry terms.",
-      "opens": "2026-12-09",
+      "opens": null,
       "deadline": {
         "date": "2027-01-29",
         "time": "17:00",
@@ -83857,7 +83857,7 @@
       "disclosure": "The specific invitation says submissions may be published with contact details removed. Shared Assembly guidance says accepted submissions and names normally become public, while withholding or confidentiality may be requested for committee consideration. Do not share a submission before the committee accepts and authorises publication.",
       "sourceUrl": "https://www.parliament.act.gov.au/parliamentary-business/in-committees/committees-11th-assembly/legal-affairs/business-item-template-10th-assembly",
       "checked": "2026-12-16",
-      "verification": "The exact official invitation was read from a successful ordinary PowerShell native HTTPS 200 body on 16 December 2026. The linked submission guide was separately read native 200. The linked terms PDF was downloaded native 200 and visually inspected. The primary page gives a 1 April 2027 reporting date while its terms PDF prints 1 April 2026. This report-date conflict does not change the separately stated 29 January 2027 contribution deadline.",
+      "verification": "The exact official invitation was read from a successful ordinary PowerShell native HTTPS 200 body on 16 December 2026. The linked submission guide was separately read native 200. The linked terms PDF was downloaded native 200 and visually inspected. The primary page gives a 1 April 2027 reporting date while its terms PDF prints 1 April 2026. This report-date conflict does not change the separately stated 29 January 2027 contribution deadline. Scoped 23 December opening-date correction: 9 December 2026 is the inquiry commencement date labelled Date started. No separate submission-opening date is confirmed. The existing submission deadline, reporting evidence and original checks remain separately dated.",
       "sources": [
         {
           "url": "https://www.parliament.act.gov.au/parliamentary-business/in-committees/committees-11th-assembly/legal-affairs/business-item-template-10th-assembly",
@@ -83876,6 +83876,13 @@
           "title": "Specific inquiry terms of reference",
           "access": "Ordinary PowerShell native HTTPS 200 on 16 December 2026; all relevant pages visually inspected",
           "supports": "Scope of the Bill inquiry; inconsistent reporting year retained separately"
+        },
+        {
+          "url": "https://www.parliament.act.gov.au/parliamentary-business/in-committees/committees-11th-assembly/legal-affairs/business-item-template-10th-assembly",
+          "title": "Specific inquiry commencement and invitation fields",
+          "checked": "2026-12-23",
+          "access": "Ordinary PowerShell Invoke-WebRequest HTTPS 200 decoded HTML body reviewed on 23 December 2026.",
+          "supports": "The commencement field is distinct from the submission invitation; no submission opening is stated."
         }
       ],
       "connections": [],
