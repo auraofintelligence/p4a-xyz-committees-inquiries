@@ -86897,6 +86897,50 @@
         "disclosure"
       ],
       "uncertaintyReason": "The visible 7 February cutoff conflicts with a later response-tool end value. No extension or project-specific disclosure commitment is verified."
+    },
+    {
+      "id": "wa-pilbara-networks-tranche-zero-2026",
+      "title": "Pilbara Networks Rules and Harmonised Technical Rules Tranche Zero exposure draft",
+      "jurisdiction": "wa",
+      "participationLevel": "state",
+      "kind": "government consultation",
+      "body": "Western Australian Coordinator of Energy, Energy Policy WA",
+      "place": "Western Australia",
+      "status": "open",
+      "purpose": "Comment on proposed connection, technical, system-information and operational changes for the North West Interconnected System.",
+      "method": "Email a written submission to energymarkets@deed.wa.gov.au. Late responses may not be considered.",
+      "opens": null,
+      "deadline": {
+        "date": "2027-02-08",
+        "time": "17:00",
+        "timezone": "AWST",
+        "precision": "date-time",
+        "note": "The specific Tranche Zero invitation explicitly states 5 pm AWST on 8 February 2027."
+      },
+      "eligibility": "Stakeholder written submissions are invited.",
+      "disclosure": "Submissions will be published on the department website unless confidentiality is specifically requested.",
+      "sourceUrl": "https://www.wa.gov.au/government/document-collections/evolution-of-the-pilbara-networks-rules",
+      "checked": "2026-12-23",
+      "verification": "The exact native page and current index expressly invite Tranche Zero feedback. The 21 December page-update date is not treated as submission opening. Historical 2025 material on this same page is a separate round.",
+      "sources": [
+        {
+          "url": "https://www.wa.gov.au/government/document-collections/evolution-of-the-pilbara-networks-rules",
+          "title": "Specific Tranche Zero exposure draft invitation",
+          "access": "Native HTTPS 200 directly read on 23 December 2026",
+          "supports": "Current scope, explicit AWST cutoff, email method and publication conditions"
+        },
+        {
+          "url": "https://www.wa.gov.au/organisation/energy-policy-wa/consultations-and-reviews",
+          "title": "Current Energy Policy WA index",
+          "access": "Native HTTPS 200 directly read on 23 December 2026",
+          "supports": "Open Tranche Zero invitation, separate from older 2025 consultation"
+        }
+      ],
+      "parliamentary": false,
+      "groups": [],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": []
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
