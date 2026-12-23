@@ -86696,6 +86696,59 @@
       "connections": [],
       "priority": 0,
       "relatedLinks": []
+    },
+    {
+      "id": "qld-oic-draft-missing-persons-guideline-2026",
+      "title": "Draft missing persons information-sharing guideline",
+      "jurisdiction": "qld",
+      "participationLevel": "state",
+      "kind": "government consultation",
+      "body": "Office of the Information Commissioner, Queensland",
+      "place": "Queensland",
+      "status": "unverified",
+      "purpose": "Comment on agency information-sharing guidance for missing-person searches. Individual missing-person cases are excluded.",
+      "method": "Indexed instructions give consultation@oic.qld.gov.au or Office of the Information Commissioner, PO Box 10143, Adelaide Street, Brisbane QLD 4000. Confirm current instructions before sending.",
+      "opens": null,
+      "deadline": {
+        "date": "2027-01-29",
+        "time": "17:00",
+        "timezone": null,
+        "precision": "date-time-zone-unconfirmed",
+        "note": "The live index confirms the date. The 5 pm hour is indexed-only, with no verified timezone."
+      },
+      "eligibility": "Targets agencies sharing and entities requesting missing-person information; current detailed eligibility is unverified.",
+      "disclosure": "Indexed OIC text says submissions are not published and personal-information reuse/disclosure is limited, subject to legal authorisation. Current terms require confirmation.",
+      "sourceUrl": "https://www.oic.qld.gov.au/engagement/missing-persons-guideline",
+      "checked": "2026-12-23",
+      "verification": "The official Queensland invitation index was read through the web reader. The exact OIC page was available only as an indexed body; native access was 403 and the direct reader failed. No current detailed acceptance claim is made.",
+      "sources": [
+        {
+          "url": "https://www.qld.gov.au/government/engage/have-your-say",
+          "title": "Queensland current invitation index",
+          "checked": "2026-12-23",
+          "access": "Official web-reader body reviewed on 23 December 2026; this is distinct from native access.",
+          "supports": "The new guideline consultation is listed with 29 January 2027 closing date."
+        },
+        {
+          "url": "https://www.oic.qld.gov.au/engagement/missing-persons-guideline",
+          "title": "Indexed specific OIC invitation",
+          "checked": "2026-12-23",
+          "access": "Official search-index body reviewed on 23 December 2026; direct reader unavailable and native PowerShell access 403.",
+          "supports": "Indexed method, target stakeholders, 5 pm cutoff and no-publication statement; current primary body blocked."
+        }
+      ],
+      "parliamentary": false,
+      "groups": [],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": [],
+      "uncertaintyFields": [
+        "status",
+        "deadline",
+        "method",
+        "disclosure"
+      ],
+      "uncertaintyReason": "The current exact invitation and its conditions could not be directly read. The lead remains visibly uncertain."
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
