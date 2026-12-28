@@ -106,6 +106,6 @@ There must be exactly zero em dashes in source and generated files. Validation r
 
 ## Rights and discovery
 
-The [Strange But True Public Source Licence](LICENCE.md) is retained unchanged. P4A and this section are public source, not open source. Third-party source material and fonts keep their own rights. [Attribution](content/attribution.md) records the reused theme and font licences.
+The [Strange But True Public Source Licence](LICENCE.md) applies to Luke’s original work in [P4A Committees and Inquiries](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries). Its credit names [p4a_xyz](https://github.com/auraofintelligence/p4a_xyz), the original P4A project. The licence text is unchanged. P4A and this section are public source, not open source. Third-party source material and fonts keep their own rights. [Attribution](content/attribution.md) records the reused theme and font licences.
 
 The human site map, `sitemap.xml`, `robots.txt` and `llms.txt` are generated together. The project crawler file follows P4A’s search and GPTBot choices. On the shared GitHub Pages hostname, only the host-root `robots.txt` controls crawling. Its matching project-path entries and sitemap must be published there as well. These cooperative directions do not enforce copyright or grant reuse or AI-training rights.
