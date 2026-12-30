@@ -9,6 +9,27 @@ from html_compaction import compact_optional_tags, compact_search_terms
 ROOT=Path(__file__).resolve().parents[1]
 
 class CompactionTests(unittest.TestCase):
+    def test_unambiguous_ampersands(self):
+        for source, expected in (
+            ('<title>Food &amp; water</title>', '<title>Food & water</title>'),
+            ('<a title="A &amp; B">C &amp; D</a>', '<a title="A & B">C & D</a>'),
+            ('<p>&amp;copy; &amp;#65; &amp;amp; &amp;X &amp;</p>', None),
+            ('<a href="?a=2&amp;b=3">link</a>', '<a href="?a=2&b=3">link</a>'),
+            ('<a href="?a=2&amp;copy=3">link</a>', None),
+            ("<a title=O&#x27;Brien>O&#x27;Brien</a>", "<a title=O&#x27;Brien>O'Brien</a>"),
+            ("<!doctype html>\n<html lang=en>", "<!doctype html><html lang=en>"),
+            ('<script>x="a &amp; b"</script><!-- &amp; -->', None),
+            ("<li>9 am at Agency&#x27;s deadline</li>", None),
+            ('<title-x><script>var x="A &amp; B";</script></title-x>', None),
+            ("<a title='x&#x27; <script>dummy</script>'>text</a>", None),
+            ('<textarea>a &amp; b</textarea><noscript>a &amp; b</noscript>', None),
+            ('<svg><title>A &amp; B</title></svg>', None),
+        ):
+            with self.subTest(source=source):
+                result = compact_optional_tags(source)
+                self.assertEqual(result, expected or source)
+                self.assertEqual(compact_optional_tags(result), result)
+
     def test_optional_boundaries(self):
         cases=[
             ('<select><option>a</option><option>b</option></select>', '<select><option>a<option>b</select>'),
