@@ -83244,9 +83244,9 @@
       "kind": "government consultation",
       "body": "Native Vegetation Council, South Australia",
       "place": "Pelican Lagoon, Kangaroo Island, South Australia",
-      "status": "open",
+      "status": "unverified",
       "purpose": "Provide local knowledge and views on the native-vegetation clearance application listed as Davies Road - Subdivision, for consideration by the Native Vegetation Council. The linked report concerns Lot 5 Davies Road, Pelican Lagoon.",
-      "method": "Identify the application in the linked official submission template. Email the completed form to nvc@sa.gov.au or post to Native Vegetation Branch, GPO Box 1047, Adelaide SA 5001. Late submissions may not be considered.",
+      "method": "Previously advertised. Identify the application in the linked official submission template. Email the completed form to nvc@sa.gov.au or post to Native Vegetation Branch, GPO Box 1047, Adelaide SA 5001. Late submissions may not be considered.",
       "opens": null,
       "deadline": {
         "date": "2026-12-31",
@@ -83261,13 +83261,20 @@
       "callUrl": "https://cdn.environment.sa.gov.au/environment/docs/DEW_Native-Vegetation-Consultations_Davies-Road-Subdivision.pdf",
       "guidanceUrl": "https://cdn.environment.sa.gov.au/environment/docs/Native-vegetation-submission-form.docx",
       "checked": "2026-12-04",
-      "verification": "The current official open-consultation table returned native HTTPS 200 on 4 December and lists this named application due 31 December. The official DOCX submission template was freshly read in memory. The linked application PDF was text-extracted to distinguish the site and round; no visual layout verification or assessment of environmental merits is claimed. The retrieved web-reader table, labelled crawled today, omits both Davies Road entries; the native table supplies the current evidence.",
+      "verification": "Status checked 1 January 2027.",
       "sources": [
         {
           "url": "https://www.environment.sa.gov.au/topics/native-vegetation/have-your-say-and-report-concerns/native-vegetation-consultations",
           "title": "Official current native-vegetation consultation table",
           "access": "native HTTPS 200 directly read",
-          "supports": "Separate named open application, date-only deadline and general method/anonymity instructions"
+          "supports": "Separate named open application, date-only deadline and general method/anonymity instructions",
+          "reviews": [
+            {
+              "checked": "2027-01-01",
+              "access": "Official public page checked directly",
+              "supports": "Still listed as open after 31 December. No extension or late acceptance confirmed."
+            }
+          ]
         },
         {
           "url": "https://cdn.environment.sa.gov.au/environment/docs/Native-vegetation-submission-form.docx",
@@ -83286,7 +83293,20 @@
       "groups": [],
       "connections": [],
       "priority": 0,
-      "relatedLinks": []
+      "relatedLinks": [],
+      "statusHistory": [
+        {
+          "status": "open",
+          "method": "Identify the application in the linked official submission template. Email the completed form to nvc@sa.gov.au or post to Native Vegetation Branch, GPO Box 1047, Adelaide SA 5001. Late submissions may not be considered.",
+          "checked": "2026-12-04",
+          "verification": "The current official open-consultation table returned native HTTPS 200 on 4 December and lists this named application due 31 December. The official DOCX submission template was freshly read in memory. The linked application PDF was text-extracted to distinguish the site and round; no visual layout verification or assessment of environmental merits is claimed. The retrieved web-reader table, labelled crawled today, omits both Davies Road entries; the native table supplies the current evidence."
+        }
+      ],
+      "statusChecked": "2027-01-01",
+      "uncertaintyReason": "Still listed as open after 31 December. No extension or late acceptance confirmed.",
+      "uncertaintyFields": [
+        "status"
+      ]
     },
     {
       "id": "sa-davies-road-dwelling-native-vegetation-2026",
