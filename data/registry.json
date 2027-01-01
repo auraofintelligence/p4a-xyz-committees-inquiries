@@ -76774,9 +76774,9 @@
       "kind": "government consultation",
       "body": "Queensland Department of Transport and Main Roads, project proponent",
       "place": "Sunshine Coast, Queensland",
-      "status": "open",
+      "status": "unverified",
       "purpose": "Comment on the environmental impacts of the proposed Wave rail stages 1 and 2 and measures proposed to manage them, under the Commonwealth Environment Protection and Biodiversity Conservation Act.",
-      "method": "Use TMR’s written comment form, email DraftPERthewaverail@tmr.qld.gov.au or post comments using the address on the invitation. Printed reports are available at the locations listed there.",
+      "method": "Original method. Use TMR’s written comment form, email DraftPERthewaverail@tmr.qld.gov.au or post comments using the address on the invitation. Printed reports are available at the locations listed there.",
       "opens": "2026-11-11",
       "deadline": {
         "date": "2026-12-23",
@@ -76789,13 +76789,22 @@
       "disclosure": "TMR uses contact details for feedback and verification. In-period comments go to the Commonwealth Minister, and the published final report summarises the comments and how they were addressed. TMR says statutory material may be summarised or published, and information may be shared with the National EPA.",
       "sourceUrl": "https://www.yoursay-projects.tmr.qld.gov.au/thewaverail/draft-public-environment-report",
       "checked": "2026-11-18",
-      "verification": "The primary invitation and supporting official sources listed here were checked on 18 November 2026.",
+      "verification": "Status and extensions checked 30 December 2026.",
       "sources": [
         {
           "url": "https://www.yoursay-projects.tmr.qld.gov.au/thewaverail/draft-public-environment-report",
           "title": "Official proponent consultation",
           "access": "directly read",
-          "supports": "Draft, comment methods, eligibility, deadline and privacy"
+          "supports": "Draft, comment methods, eligibility, deadline and privacy",
+          "reviews": [
+            {
+              "url": "https://www.yoursay-projects.tmr.qld.gov.au/thewaverail/draft-public-environment-report",
+              "title": "TMR invitation",
+              "checked": "2026-12-30",
+              "access": "Official page read directly on 30 December 2026",
+              "supports": "Published dates and current uncertainty"
+            }
+          ]
         },
         {
           "url": "https://epbcpublicportal.environment.gov.au/all-referrals/project-referral-summary/?id=f5d7dee5-bc5e-ef11-bfe4-00224810f0ef",
@@ -76808,6 +76817,13 @@
           "title": "Environment Protection and Biodiversity Conservation Act, sections 98 and 99",
           "access": "directly read",
           "supports": "Proponent comment process, Ministerial copies and summary requirements"
+        },
+        {
+          "url": "https://www.tmr.qld.gov.au/thewaverail",
+          "title": "Rail project overview",
+          "checked": "2026-12-30",
+          "access": "Official web reader on 30 December 2026. Direct request returned 403.",
+          "supports": "Review through 23 December. Later station design consultation is separate."
         }
       ],
       "parliamentary": false,
@@ -76815,7 +76831,23 @@
       "connections": [],
       "priority": 0,
       "relatedLinks": [],
-      "statusNote": "This is the Queensland proponent’s statutory invitation for a project undergoing Commonwealth assessment."
+      "statusNote": "This is the Queensland proponent’s statutory invitation for a project undergoing Commonwealth assessment.",
+      "statusChecked": "2026-12-30",
+      "uncertaintyReason": "The 23 December cutoff has passed. The invitation still describes submissions, but neither TMR page confirms late acceptance, an extension or closure.",
+      "uncertaintyFields": [
+        "status",
+        "method"
+      ],
+      "statusHistory": [
+        {
+          "status": "open",
+          "checked": "2026-11-18",
+          "verification": "The primary invitation and supporting official sources listed here were checked on 18 November 2026.",
+          "statusNote": "This is the Queensland proponent’s statutory invitation for a project undergoing Commonwealth assessment.",
+          "method": "Use TMR’s written comment form, email DraftPERthewaverail@tmr.qld.gov.au or post comments using the address on the invitation. Printed reports are available at the locations listed there.",
+          "reviewDetails": "The primary invitation and supporting official sources listed here were checked on 18 November 2026. Status and extensions rechecked on 30 December 2026."
+        }
+      ]
     },
     {
       "id": "vic-esc-symphony-transmission-licence-2026",
