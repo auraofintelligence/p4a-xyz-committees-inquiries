@@ -16987,9 +16987,9 @@
       "participationLevel": "council",
       "parliamentary": false,
       "kind": "Council consultation",
-      "status": "open",
+      "status": "unverified",
       "purpose": "Give feedback on the extended opening hours, programs and services being tested at Withers Community Library, including whether the hours meet community needs.",
-      "method": "Use the trial survey linked from the project page or talk to library staff during the trial. The linked survey destination loaded, but dynamic questions were not exposed in the source reader.",
+      "method": "Previously advertised. Use the trial survey linked from the project page or talk to library staff during the trial. The linked survey destination loaded, but dynamic questions were not exposed in the source reader.",
       "eligibility": "Library users and the wider community are invited to share their experience during the trial.",
       "disclosure": "The project FAQ says feedback is confidential and used to improve library services. The full survey field-level collection notice was not exposed in the source reader.",
       "deadline": {
@@ -17005,14 +17005,34 @@
           "url": "https://communityconnect.bunbury.wa.gov.au/withers-community-library-trial-community-engagement",
           "title": "Official source",
           "access": "Direct official page read",
-          "finding": ""
+          "finding": "",
+          "reviews": [
+            {
+              "checked": "2027-01-01",
+              "access": "Official public page checked directly",
+              "supports": "The survey link remains after the 31 December trial end. No separate cutoff or continued acceptance was confirmed."
+            }
+          ]
         }
       ],
       "checked": "2026-11-07",
       "groups": [],
       "connections": [],
       "priority": 0,
-      "verification": "Current invitation, trial dates, FAQ and survey destination read. Questionnaire fields were not exposed; the trial end has not been converted into a separate response deadline."
+      "verification": "Status checked 1 January 2027.",
+      "statusHistory": [
+        {
+          "status": "open",
+          "method": "Use the trial survey linked from the project page or talk to library staff during the trial. The linked survey destination loaded, but dynamic questions were not exposed in the source reader.",
+          "checked": "2026-11-07",
+          "verification": "Current invitation, trial dates, FAQ and survey destination read. Questionnaire fields were not exposed; the trial end has not been converted into a separate response deadline."
+        }
+      ],
+      "statusChecked": "2027-01-01",
+      "uncertaintyReason": "The survey link remains after the 31 December trial end. No separate cutoff or continued acceptance was confirmed.",
+      "uncertaintyFields": [
+        "status"
+      ]
     },
     {
       "id": "bunbury-continuing-business-feedback",
