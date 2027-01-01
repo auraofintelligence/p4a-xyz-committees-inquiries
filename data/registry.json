@@ -10226,9 +10226,9 @@
       "councilId": "qld-council-6660",
       "kind": "council consultation",
       "body": "Southern Downs Regional Council",
-      "status": "upcoming",
+      "status": "closed",
       "purpose": "Set priorities for waste reduction, recycling, resource recovery, service options, education and future investment, including community views on organics collection and costs.",
-      "method": "From 9 November complete the approximately ten-minute online survey through Council Have Your Say, scan the official promotional QR code, or obtain a printed copy from Council customer service centres or supervised waste facilities.",
+      "method": "Original method. From 9 November complete the approximately ten-minute online survey through Council Have Your Say, scan the official promotional QR code, or obtain a printed copy from Council customer service centres or supervised waste facilities.",
       "deadline": {
         "date": "2026-11-27",
         "time": "16:00",
@@ -10238,9 +10238,9 @@
       },
       "eligibility": "Southern Downs residents are invited to describe their current service use and future priorities.",
       "disclosure": "Council says the survey is anonymous and does not require names or contact details. It collects locality and postcode. Feedback informs a draft strategy, to be released for further community feedback in 2027.",
-      "sourceUrl": "https://www.sdrc.qld.gov.au/council/news-notices/latest-news/2026-news/2026-november/have-your-say-on-the-future-of-waste-services-and-recycling-on-the-southern-downs",
+      "sourceUrl": "https://haveyoursay.sdrc.qld.gov.au/waste-strategy",
       "checked": "2026-11-07",
-      "verification": "Fresh official Council announcement published and last edited 6 November 2026 read. The survey window is 9 November to 27 November at 4pm. The displayed short address links to Council engagement homepage; a standalone live survey URL was not yet confirmed.",
+      "verification": "30 December 2026. Council confirms the initial waste survey ended. A future draft strategy review would be separate.",
       "connections": [],
       "priority": 0,
       "groups": [],
@@ -10251,12 +10251,29 @@
           "title": "Official participation invitation",
           "supports": "Purpose, responsible council, invitation, method, published timing and participation conditions.",
           "access": "Fresh official page read"
+        },
+        {
+          "url": "https://haveyoursay.sdrc.qld.gov.au/waste-strategy",
+          "title": "Council update",
+          "checked": "2026-12-30",
+          "access": "Official page read directly on 30 December 2026",
+          "supports": "Closure of this round"
         }
       ],
       "topics": [
         "community",
         "environment",
         "waste"
+      ],
+      "statusChecked": "2026-12-30",
+      "statusHistory": [
+        {
+          "status": "upcoming",
+          "checked": "2026-11-07",
+          "verification": "Fresh official Council announcement published and last edited 6 November 2026 read. The survey window is 9 November to 27 November at 4pm. The displayed short address links to Council engagement homepage; a standalone live survey URL was not yet confirmed.",
+          "method": "From 9 November complete the approximately ten-minute online survey through Council Have Your Say, scan the official promotional QR code, or obtain a printed copy from Council customer service centres or supervised waste facilities.",
+          "reviewDetails": "Fresh official Council announcement published and last edited 6 November 2026 read. The survey window is 9 November to 27 November at 4pm. The displayed short address links to Council engagement homepage; a standalone live survey URL was not yet confirmed. Status and extensions rechecked on 30 December 2026."
+        }
       ]
     },
     {
