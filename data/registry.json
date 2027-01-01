@@ -87856,6 +87856,52 @@
       "topics": [
         "governance"
       ]
+    },
+    {
+      "id": "federal-ogtr-regulatory-cost-recovery-2026",
+      "title": "Gene technology licence charges",
+      "jurisdiction": "federal",
+      "participationLevel": "federal",
+      "kind": "government consultation",
+      "body": "Office of the Gene Technology Regulator",
+      "place": "Australia",
+      "status": "open",
+      "purpose": "Comment on the draft charging regulations for phased cost recovery from March 2027.",
+      "method": "Read the draft regulations and use the online response form on the consultation page.",
+      "opens": "2026-12-08",
+      "deadline": {
+        "date": "2027-01-15",
+        "time": null,
+        "timezone": null,
+        "precision": "date",
+        "note": "No closing hour or time zone is stated."
+      },
+      "eligibility": "All interested parties may comment.",
+      "disclosure": "The regulator says identifying information will be withheld. It does not specify whether other parts of responses will be public.",
+      "sourceUrl": "https://consultations.health.gov.au/ogtr/cost-recovery-exposure-draft-regulations/",
+      "checked": "2026-12-30",
+      "verification": "The invitation confirms the contribution window. Only public guidance was checked.",
+      "sources": [
+        {
+          "url": "https://consultations.health.gov.au/ogtr/cost-recovery-exposure-draft-regulations/",
+          "title": "Official consultation",
+          "checked": "2026-12-30",
+          "access": "Direct HTTPS and public reader",
+          "supports": "Scope, invitation, dates and participation routes"
+        },
+        {
+          "url": "https://consultations.health.gov.au/ogtr/cost-recovery-exposure-draft-regulations/consultation/",
+          "title": "Response form",
+          "checked": "2026-12-30",
+          "access": "Direct official page",
+          "supports": "Public form entry and deadline"
+        }
+      ],
+      "parliamentary": false,
+      "groups": [],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": []
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
