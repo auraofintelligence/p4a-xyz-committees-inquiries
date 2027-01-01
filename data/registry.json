@@ -87240,20 +87240,20 @@
       "place": "Queensland",
       "status": "open",
       "purpose": "Comment on the draft framework for criminal cases in Magistrates Courts, from commencement to appeals. Existing law remains in force.",
-      "method": "Use the linked form for responses without attachments; email Criminal-Procedure-R@justice.qld.gov.au; provide a video link; or post to Magistrates Court Criminal Procedure Reforms, Department of Justice, GPO Box 149, Brisbane QLD 4001.",
-      "opens": null,
+      "method": "Use the online form without attachments or email Criminal-Procedure-R@justice.qld.gov.au with supporting files. Submit videos by sharing link. Post to Magistrates Court Criminal Procedure Reforms, Department of Justice, GPO Box 149, Brisbane QLD 4001.",
+      "opens": "2026-12-22",
       "deadline": {
         "date": "2027-02-28",
-        "time": null,
-        "timezone": null,
-        "precision": "date",
-        "note": "The source prints a date without an hour or timezone."
+        "time": "23:59",
+        "timezone": "AEST",
+        "precision": "date-time",
+        "note": "Applies to all submission methods."
       },
-      "eligibility": "The department invites community members, court users, professionals, services and organisations.",
-      "disclosure": "Submissions may be published or quoted. Request withholding of personal details expressly. Legal disclosure exceptions and overseas storage/disclosure apply; the video form offers a publication opt-out.",
+      "eligibility": "All Queenslanders, court users, professionals, services and organisations. No legal expertise required.",
+      "disclosure": "Request named, unnamed or no publication. Indicate any personal details to withhold. Submissions may be quoted or disclosed by law. Overseas data handling applies. The video form offers a publication opt-out.",
       "sourceUrl": "https://www.justice.qld.gov.au/initiatives/magistrates-court-criminal-procedure-reforms/consultation",
-      "checked": "2026-12-23",
-      "verification": "Official invitation and privacy text were read through the web reader on 23 December. Native access was 403 and the online form was unavailable. The page warns of temporarily unavailable services during a cyber-incident investigation; no cause for any particular failed request is inferred.",
+      "checked": "2027-01-01",
+      "verification": "The online form and submission guidelines confirmed the deadline on 1 January 2027. The form was readable through the official web reader. Its direct link returned HTTP 403.",
       "sources": [
         {
           "url": "https://www.justice.qld.gov.au/initiatives/magistrates-court-criminal-procedure-reforms/consultation",
@@ -87261,6 +87261,20 @@
           "checked": "2026-12-23",
           "access": "Official web-reader body reviewed on 23 December 2026; this is distinct from native access.",
           "supports": "Draft scope, 28 February deadline, four methods, eligibility and published disclosure/overseas-data terms."
+        },
+        {
+          "url": "https://www.justice.qld.gov.au/initiatives/magistrates-court-criminal-procedure-reforms/online-consultation-form",
+          "title": "Online submission form and privacy notice",
+          "access": "Official web reader on 1 January 2027. Direct request returned HTTP 403.",
+          "supports": "Dates, form fields, publication choices and overseas data handling",
+          "checked": "2027-01-01"
+        },
+        {
+          "url": "https://www.publications.qld.gov.au/dataset/202f1e64-a1e2-4299-b24b-ac14d24e737d/resource/254aa47c-fd9e-4884-9738-552ef21e790a/download/submission-guidelines.pdf",
+          "title": "Departmental submission guidelines",
+          "access": "Official PDF read over HTTPS on 1 January 2027",
+          "supports": "Submission dates and time, eligibility, scope, video, email and postal instructions",
+          "checked": "2027-01-01"
         }
       ],
       "parliamentary": false,
@@ -87268,10 +87282,26 @@
       "connections": [],
       "priority": 0,
       "relatedLinks": [],
-      "uncertaintyFields": [
-        "detailCoverage"
-      ],
-      "uncertaintyReason": "The separate submission-guidelines document and working response form were not verified. Email and post alternatives are published."
+      "previousChecks": [
+        {
+          "method": "Use the linked form for responses without attachments; email Criminal-Procedure-R@justice.qld.gov.au; provide a video link; or post to Magistrates Court Criminal Procedure Reforms, Department of Justice, GPO Box 149, Brisbane QLD 4001.",
+          "opens": null,
+          "deadline": {
+            "date": "2027-02-28",
+            "time": null,
+            "timezone": null,
+            "precision": "date",
+            "note": "The source prints a date without an hour or timezone."
+          },
+          "disclosure": "Submissions may be published or quoted. Request withholding of personal details expressly. Legal disclosure exceptions and overseas storage/disclosure apply; the video form offers a publication opt-out.",
+          "checked": "2026-12-23",
+          "verification": "Official invitation and privacy text were read through the web reader on 23 December. Native access was 403 and the online form was unavailable. The page warns of temporarily unavailable services during a cyber-incident investigation; no cause for any particular failed request is inferred.",
+          "uncertaintyFields": [
+            "detailCoverage"
+          ],
+          "uncertaintyReason": "The separate submission-guidelines document and working response form were not verified. Email and post alternatives are published."
+        }
+      ]
     },
     {
       "id": "tas-landslip-hazard-determination-review-2026",
