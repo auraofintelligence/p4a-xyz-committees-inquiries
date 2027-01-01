@@ -9188,21 +9188,21 @@
       "councilId": "qld-council-7310",
       "kind": "community expression of interest",
       "body": "Western Downs Regional Council",
-      "status": "open",
+      "status": "unverified",
       "purpose": "Create a programme of community-led activities, events and experiences for the revitalised Thomas Jack Park Precinct.",
-      "method": "Complete the expression of interest form for an activity, event, workshop, performance, market or community initiative. The official tool lists closure on 15 November 2026 at 11:59pm.",
+      "method": "Council advertised an expression of interest form for proposed activities. The earlier form date was 15 November at 11:59 pm.",
       "deadline": {
         "date": "2026-11-15",
         "time": "23:59",
         "timezone": null,
         "precision": "datetime",
-        "note": "The official source does not state a timezone."
+        "note": "The 15 November timeline date and previously advertised hour are retained. The form data now shows 30 November. No timezone was confirmed."
       },
       "eligibility": "Residents, community groups, businesses, schools, artists, performers and event organisers are invited.",
       "disclosure": "The project invitation does not establish whether individual responses, names or comments will be published. Read the contribution tool privacy notice before supplying information.",
       "sourceUrl": "https://haveyoursay.wdrc.qld.gov.au/tjpp",
       "checked": "2026-11-07",
-      "verification": "Fresh official project detail and its published contribution tool configuration read. The current activity invitation is separate from construction information. Official rendered search also displays the 15 November 11:59pm closure.",
+      "verification": "Status and extensions checked 30 December 2026.",
       "connections": [],
       "priority": 0,
       "groups": [],
@@ -9212,13 +9212,38 @@
           "url": "https://haveyoursay.wdrc.qld.gov.au/tjpp",
           "title": "Official participation invitation",
           "supports": "Purpose, responsible council, invitation, method, published timing and participation conditions.",
-          "access": "Fresh official page read"
+          "access": "Fresh official page read",
+          "reviews": [
+            {
+              "url": "https://haveyoursay.wdrc.qld.gov.au/tjpp",
+              "title": "Council update",
+              "checked": "2026-12-30",
+              "access": "Official page read directly on 30 December 2026",
+              "supports": "Published dates and current uncertainty"
+            }
+          ]
         }
       ],
       "topics": [
         "community",
         "arts",
         "parks"
+      ],
+      "statusChecked": "2026-12-30",
+      "uncertaintyReason": "Council still invites ideas. The timeline lists 15 November and the form data now lists 30 November. Both dates have passed. Acceptance is unconfirmed.",
+      "uncertaintyFields": [
+        "status",
+        "method",
+        "deadline"
+      ],
+      "statusHistory": [
+        {
+          "status": "open",
+          "checked": "2026-11-07",
+          "verification": "Fresh official project detail and its published contribution tool configuration read. The current activity invitation is separate from construction information. Official rendered search also displays the 15 November 11:59pm closure.",
+          "method": "Complete the expression of interest form for an activity, event, workshop, performance, market or community initiative. The official tool lists closure on 15 November 2026 at 11:59pm.",
+          "reviewDetails": "Fresh official project detail and its published contribution tool configuration read. The current activity invitation is separate from construction information. Official rendered search also displays the 15 November 11:59pm closure. Status and extensions rechecked on 30 December 2026."
+        }
       ]
     },
     {
