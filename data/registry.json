@@ -87902,6 +87902,86 @@
       "connections": [],
       "priority": 0,
       "relatedLinks": []
+    },
+    {
+      "id": "sa-ai-royal-commission-stage-1-2026",
+      "title": "AI Royal Commission Stage 1 on society and public services",
+      "jurisdiction": "sa",
+      "participationLevel": "state",
+      "kind": "royal commission",
+      "body": "South Australian Royal Commission into Artificial Intelligence",
+      "place": "South Australia",
+      "status": "open",
+      "purpose": "Respond to either of the first two Issues Papers on AI’s social impacts, fair access, risks and safeguards, and how public services could use AI.",
+      "method": "Register on the Commission’s Stage 1 portal to write or upload a submission. Email submissions are excluded. The page separately offers voicemail for comments on 1800 984 262.",
+      "opens": null,
+      "deadline": {
+        "date": "2027-01-17",
+        "time": null,
+        "timezone": null,
+        "precision": "date",
+        "note": "The invitation gives a date without a closing hour or time zone."
+      },
+      "eligibility": "Individuals, communities, businesses and organisations can address selected questions or other matters within the terms of reference.",
+      "disclosure": "Written submissions are published by default. Mark confidential sections and explain why. The Commission decides individually and refers possible public administration misconduct to the Office for Public Integrity. Check separate voicemail conditions before recording.",
+      "sourceUrl": "https://engage.royalcommissionai.sa.gov.au/royal-commission-ai-stage-1",
+      "checked": "2026-12-30",
+      "verification": "The invitation covers two papers with one deadline. The timeline says submissions opened on 11 November, but the Commission announced the papers on 11 December. The opening date remains unconfirmed.",
+      "sources": [
+        {
+          "url": "https://engage.royalcommissionai.sa.gov.au/royal-commission-ai-stage-1",
+          "title": "Stage 1 invitation",
+          "access": "Official page read over HTTPS on 30 December 2026",
+          "supports": "Participation, timeline and voicemail"
+        },
+        {
+          "url": "https://www.royalcommissionai.sa.gov.au/news/issues-papers-released",
+          "title": "Commission announcement",
+          "access": "Official page read over HTTPS on 30 December 2026",
+          "supports": "New response round and January deadline"
+        },
+        {
+          "url": "https://www.royalcommissionai.sa.gov.au/_resources/documents/RCAI_IssuesPaper_AISociety_WebAW.pdf",
+          "title": "AI in society",
+          "access": "Official PDF read on 30 December 2026",
+          "supports": "Scope and response deadline on page 14"
+        },
+        {
+          "url": "https://www.royalcommissionai.sa.gov.au/_resources/documents/RCAI_IssuesPaper_BetterServices_WebAW.pdf",
+          "title": "Better services for people and the state",
+          "access": "Official PDF read on 30 December 2026",
+          "supports": "Scope and response deadline on page 17"
+        },
+        {
+          "url": "https://www.royalcommissionai.sa.gov.au/_resources/documents/Practice-Guideline-Providing-a-written-submission-to-the-Commisison.pdf",
+          "title": "Written submission guidance",
+          "access": "Official PDF read on 30 December 2026",
+          "supports": "Registration, online lodgement, publication and confidentiality"
+        }
+      ],
+      "parliamentary": false,
+      "groups": [],
+      "connections": [
+        {
+          "url": "https://p4a.xyz/pages/twinkle-ai-pdoom.html",
+          "title": "Twinkle 49 · AI futures",
+          "type": "twinkle",
+          "reason": "Both papers ask how to balance potential benefits and harms from AI."
+        },
+        {
+          "url": "https://p4a.xyz/pages/sovereignty-stack.html",
+          "title": "Sovereignty Stack",
+          "type": "system",
+          "reason": "Public service AI raises questions about oversight and control of data."
+        }
+      ],
+      "priority": 1,
+      "relatedLinks": [],
+      "uncertaintyFields": [
+        "opens",
+        "voicemailDisclosure"
+      ],
+      "uncertaintyReason": "The opening month conflicts with the release chronology. Voicemail disclosure terms have not been verified."
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
