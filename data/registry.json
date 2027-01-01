@@ -16918,9 +16918,9 @@
       "participationLevel": "council",
       "parliamentary": false,
       "kind": "Council consultation",
-      "status": "open",
+      "status": "unverified",
       "purpose": "Help improve the existing gallery awareness, exhibitions, visitor experience and public programs. The FAQ explicitly says this is not consultation on the proposed new regional art gallery.",
-      "method": "Choose the Community Survey or Public Program Participant Survey on the official page. Anonymous response links are supplied as well as account-based options. Both anonymous destinations were read without providing information, but their questionnaire fields were not exposed to the source reader.",
+      "method": "Previously advertised. Choose the Community Survey or Public Program Participant Survey on the official page. Anonymous response links are supplied as well as account-based options. Both anonymous destinations were read without providing information, but their questionnaire fields were not exposed to the source reader.",
       "eligibility": "Everyone is invited, including people who have never visited BRAG. The participant version is for people who have taken part in a public program.",
       "disclosure": "The FAQ says responses are confidential and will be reported without identifying individuals. Anonymous options are available. Account-based participation can involve account information.",
       "deadline": {
@@ -16936,7 +16936,14 @@
           "url": "https://communityconnect.bunbury.wa.gov.au/brag-community-survey",
           "title": "Official source",
           "access": "Direct official page read",
-          "finding": ""
+          "finding": "",
+          "reviews": [
+            {
+              "checked": "2027-01-01",
+              "access": "All three official URLs redirect to the community portal.",
+              "supports": "The invitation and both survey links now lead to the council portal. No extension beyond 31 December was found."
+            }
+          ]
         },
         {
           "url": "https://communityconnect.bunbury.wa.gov.au/take-survey-anonymously/NTU0Ng/ODM3MQ",
@@ -16955,7 +16962,20 @@
       "groups": [],
       "connections": [],
       "priority": 0,
-      "verification": "Current dated invitation, FAQ and both anonymous survey destinations read. Destination pages loaded but dynamic questionnaire fields were not exposed; acceptance beyond the displayed invitation was not independently exercised."
+      "verification": "Status checked 1 January 2027.",
+      "statusHistory": [
+        {
+          "status": "open",
+          "method": "Choose the Community Survey or Public Program Participant Survey on the official page. Anonymous response links are supplied as well as account-based options. Both anonymous destinations were read without providing information, but their questionnaire fields were not exposed to the source reader.",
+          "checked": "2026-11-07",
+          "verification": "Current dated invitation, FAQ and both anonymous survey destinations read. Destination pages loaded but dynamic questionnaire fields were not exposed; acceptance beyond the displayed invitation was not independently exercised."
+        }
+      ],
+      "statusChecked": "2027-01-01",
+      "uncertaintyReason": "The invitation and both survey links now lead to the council portal. No extension beyond 31 December was found.",
+      "uncertaintyFields": [
+        "status"
+      ]
     },
     {
       "id": "bunbury-withers-library-hours-trial-feedback-2026",
