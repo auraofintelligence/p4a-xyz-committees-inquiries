@@ -9896,21 +9896,21 @@
       "councilId": "qld-council-3360",
       "kind": "council consultation",
       "body": "Gladstone Regional Council",
-      "status": "open",
+      "status": "unverified",
       "purpose": "Help design how Council measures the effectiveness, impact and outcomes of its Access and Inclusion Action Plan 2024-2027.",
-      "method": "Review the draft evaluation framework and complete the currently open feedback form. The steering group EOI on the same page has a separate, conflicting status.",
+      "method": "The project page advertised an online form for feedback on the draft framework. The steering group had a separate application process.",
       "deadline": {
-        "date": "2026-12-03",
-        "time": "23:59",
+        "date": "2026-12-04",
+        "time": null,
         "timezone": null,
-        "precision": "datetime",
-        "note": "Use the contribution form cutoff of 3 December 2026 at 11:59pm. The same-page timeline says 4 December. The timezone is unstated; retain this conflict."
+        "precision": "date",
+        "note": "The 7 November check found 3 December at 11:59 pm on the form. The timeline and both form dates now show 4 December. No timezone was confirmed."
       },
       "eligibility": "Community members, including people with lived experience of access and inclusion barriers, are encouraged to give feedback.",
       "disclosure": "The platform notice says Council and contractors use details for the request and related functions. Data may be stored offshore and transferred within or outside Australia to AWS Comprehend for automatic analysis. Email may be retained as a public record. The invitation does not promise anonymous or unpublished individual feedback. Read the privacy policy before contributing.",
       "sourceUrl": "https://conversations.gladstone.qld.gov.au/access-and-inclusion-action-plan-evaluation-framework",
       "checked": "2026-11-07",
-      "verification": "Fresh official detail read and live rendered form checked during the browser check. The feedback form visibly says Open until 3 December 2026 at 11:59pm, while the timeline says 4 December. No input or consent was entered.",
+      "verification": "Status and extensions checked 30 December 2026.",
       "connections": [],
       "priority": 0,
       "groups": [],
@@ -9920,7 +9920,16 @@
           "url": "https://conversations.gladstone.qld.gov.au/access-and-inclusion-action-plan-evaluation-framework",
           "title": "Official participation invitation",
           "supports": "Purpose, responsible council, invitation, method, published timing and participation conditions.",
-          "access": "Fresh official page read"
+          "access": "Fresh official page read",
+          "reviews": [
+            {
+              "url": "https://conversations.gladstone.qld.gov.au/access-and-inclusion-action-plan-evaluation-framework",
+              "title": "Council update",
+              "checked": "2026-12-30",
+              "access": "Official page read directly on 30 December 2026",
+              "supports": "Published dates and current uncertainty"
+            }
+          ]
         },
         {
           "url": "https://conversations.gladstone.qld.gov.au/privacy-policy",
@@ -9934,9 +9943,22 @@
         "accessibility",
         "governance"
       ],
-      "uncertaintyReason": "The current feedback form closes 3 December at 11:59pm but the project timeline says 4 December.",
+      "uncertaintyReason": "The timeline marks the 4 December deadline complete, but the page still invites feedback. Current acceptance is unconfirmed.",
       "uncertaintyFields": [
-        "deadline"
+        "deadline",
+        "status",
+        "method"
+      ],
+      "statusChecked": "2026-12-30",
+      "statusHistory": [
+        {
+          "status": "open",
+          "checked": "2026-11-07",
+          "verification": "Fresh official detail read and live rendered form checked during the browser check. The feedback form visibly says Open until 3 December 2026 at 11:59pm, while the timeline says 4 December. No input or consent was entered.",
+          "method": "Review the draft evaluation framework and complete the currently open feedback form. The steering group EOI on the same page has a separate, conflicting status.",
+          "uncertaintyReason": "The current feedback form closes 3 December at 11:59pm but the project timeline says 4 December.",
+          "reviewDetails": "Fresh official detail read and live rendered form checked during the browser check. The feedback form visibly says Open until 3 December 2026 at 11:59pm, while the timeline says 4 December. No input or consent was entered. Status and extensions rechecked on 30 December 2026."
+        }
       ]
     },
     {
