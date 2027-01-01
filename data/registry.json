@@ -7008,21 +7008,22 @@
       "councilId": "qld-council-3430",
       "kind": "council consultation",
       "body": "City of Gold Coast",
-      "status": "open",
+      "status": "closed",
       "purpose": "Review proposed changes to invasive plant and animal listings, risk assessments, management priorities, responsibilities and reporting.",
-      "method": "Read the draft plan and summary of changes, then complete the current 2026 survey. The separate 2024 survey is closed.",
+      "method": "Original method. Read the draft plan and summary of changes, then complete the current 2026 survey. The separate 2024 survey is closed.",
       "deadline": {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "time": null,
         "timezone": null,
         "precision": "date",
-        "timezoneNote": "The published closing date has no confirmed cutoff time or timezone."
+        "timezoneNote": "The published closing date has no confirmed cutoff time or timezone.",
+        "note": "Council now gives 30 November. The 7 November check recorded 23 November."
       },
       "eligibility": "Community members with views on invasive plant and animal management. Optional prize-draw terms are separate from consultation participation.",
       "disclosure": "Personal details are voluntary. Council uses feedback for survey administration, analysis and reporting, and may engage contractors. The privacy notice does not promise that individual contributions will remain confidential. Review the collection notice before submitting.",
       "sourceUrl": "https://gchaveyoursay.com.au/biosecurity-2026",
       "checked": "2026-11-07",
-      "verification": "Fresh direct project and current survey pages were read. The homepage lists this under Open for feedback. No form was submitted.",
+      "verification": "30 December 2026. Council marks the 2026 survey closed. The updated dates show 3 to 30 November, replacing the earlier 23 November cutoff.",
       "connections": [],
       "priority": 0,
       "groups": [],
@@ -7032,7 +7033,16 @@
           "url": "https://gchaveyoursay.com.au/biosecurity-2026",
           "title": "Updated Draft Gold Coast Biosecurity Plan 2025-2032",
           "supports": "Current invitation, purpose and date-only closing date",
-          "access": "Direct official public page reviewed"
+          "access": "Direct official public page reviewed",
+          "reviews": [
+            {
+              "url": "https://gchaveyoursay.com.au/biosecurity-2026",
+              "title": "Council update",
+              "checked": "2026-12-30",
+              "access": "Official page read directly on 30 December 2026",
+              "supports": "Closure of this round"
+            }
+          ]
         },
         {
           "url": "https://gchaveyoursay.com.au/biosecurity-2026/surveys/survey",
@@ -7045,6 +7055,16 @@
           "title": "GC Have Your Say privacy",
           "supports": "Collection, use and disclosure conditions",
           "access": "Direct official public page reviewed"
+        }
+      ],
+      "statusChecked": "2026-12-30",
+      "statusHistory": [
+        {
+          "status": "open",
+          "checked": "2026-11-07",
+          "verification": "Fresh direct project and current survey pages were read. The homepage lists this under Open for feedback. No form was submitted.",
+          "method": "Read the draft plan and summary of changes, then complete the current 2026 survey. The separate 2024 survey is closed.",
+          "reviewDetails": "Fresh direct project and current survey pages were read. The homepage lists this under Open for feedback. No form was submitted. Status and extensions rechecked on 30 December 2026."
         }
       ]
     },
