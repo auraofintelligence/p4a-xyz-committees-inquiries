@@ -88030,6 +88030,54 @@
         "disclosure"
       ],
       "uncertaintyReason": "Publication terms are unclear."
+    },
+    {
+      "id": "sa-bar-association-professional-standards-2026",
+      "title": "South Australian Bar Association Professional Standards Scheme",
+      "jurisdiction": "sa",
+      "participationLevel": "state",
+      "kind": "government consultation",
+      "body": "Professional Standards Council of South Australia",
+      "place": "South Australia",
+      "status": "open",
+      "purpose": "Comment on member insurance, consumer protection and a $1.5 million cap per claim with applications for higher limits.",
+      "method": "Complete the survey, upload comments or email pscinfo@psc.gov.au.",
+      "opens": "2026-12-16",
+      "deadline": {
+        "date": "2027-01-20",
+        "time": "23:59",
+        "timezone": null,
+        "precision": "date-time-zone-unconfirmed",
+        "note": "Portal time, zone unstated. Email notice gives the date only."
+      },
+      "eligibility": "Public, including NSW residents under proposed mutual recognition.",
+      "disclosure": "Contact details are collected. Responses may go to the Professional Standards Authority and NSW analysis teams.",
+      "sourceUrl": "https://www.haveyoursay.nsw.gov.au/south-australian-bar-association-professional-standards-scheme",
+      "checked": "2026-12-30",
+      "verification": "Official scheme notice and NSW-hosted form.",
+      "sources": [
+        {
+          "url": "https://www.haveyoursay.nsw.gov.au/south-australian-bar-association-professional-standards-scheme",
+          "title": "Official scheme invitation",
+          "access": "Direct HTTPS 200 on 30 December 2026",
+          "supports": "Terms, portal cutoff, access and privacy"
+        },
+        {
+          "url": "https://www.psc.gov.au/news-and-publications/notifications",
+          "title": "Professional Standards Councils notices",
+          "access": "Direct HTTPS 200 on 30 December 2026",
+          "supports": "Responsible council, submission period and email"
+        }
+      ],
+      "parliamentary": false,
+      "groups": [],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": [],
+      "uncertaintyFields": [
+        "disclosure"
+      ],
+      "uncertaintyReason": "Publication terms are unclear."
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
