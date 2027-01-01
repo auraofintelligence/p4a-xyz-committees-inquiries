@@ -10978,9 +10978,9 @@
       "id": "charters-towers-cbd-masterplan-2026",
       "title": "Shape the Charters Towers CBD Master Plan",
       "kind": "Council master-plan consultation",
-      "status": "open",
+      "status": "closed",
       "purpose": "Help set priorities for the town centre's public spaces, heritage, accessibility, business activity and future investment.",
-      "method": "Complete the community, business, CBD property-owner or student and young-person survey linked on the project page. Hard-copy survey options are advertised in Council's news notice.",
+      "method": "Original method. Complete the community, business, CBD property-owner or student and young-person survey linked on the project page. Hard-copy survey options are advertised in Council's news notice.",
       "eligibility": "Traditional Owners, residents, businesses, property owners, community groups, visitors and anyone interested in the CBD. Use the survey suited to your circumstances.",
       "disclosure": "Council will report what it heard and how feedback affected the plan. Individual response and personal-detail publication terms were not visible in the reviewed project text.",
       "body": "Charters Towers Regional Council",
@@ -11013,10 +11013,29 @@
           "url": "https://haveyoursay.charterstowers.qld.gov.au/charters-towers-cbd-masterplan",
           "title": "Official participation invitation",
           "access": "Direct official source read",
-          "supports": "Purpose, method and stated participation conditions"
+          "supports": "Purpose, method and stated participation conditions",
+          "reviews": [
+            {
+              "url": "https://haveyoursay.charterstowers.qld.gov.au/charters-towers-cbd-masterplan",
+              "title": "Council update",
+              "checked": "2026-12-30",
+              "access": "Official page read directly on 30 December 2026",
+              "supports": "Closure of this round"
+            }
+          ]
         }
       ],
-      "verification": "The updated 29 October project page and its four survey links were directly read through direct official requests. It explicitly gives Monday 30 November 2026. An older news item has an inconsistent weekday; the updated project resolves it."
+      "verification": "30 December 2026. Council confirms all four survey channels closed on 30 November.",
+      "statusChecked": "2026-12-30",
+      "statusHistory": [
+        {
+          "status": "open",
+          "checked": "2026-11-07",
+          "verification": "The updated 29 October project page and its four survey links were directly read through direct official requests. It explicitly gives Monday 30 November 2026. An older news item has an inconsistent weekday; the updated project resolves it.",
+          "method": "Complete the community, business, CBD property-owner or student and young-person survey linked on the project page. Hard-copy survey options are advertised in Council's news notice.",
+          "reviewDetails": "The updated 29 October project page and its four survey links were directly read through direct official requests. It explicitly gives Monday 30 November 2026. An older news item has an inconsistent weekday; the updated project resolves it. Status and extensions rechecked on 30 December 2026."
+        }
+      ]
     },
     {
       "id": "charters-towers-cbd-visioning-2026-business",
