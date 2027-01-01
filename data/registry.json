@@ -82306,7 +82306,7 @@
       "place": "New South Wales",
       "status": "open",
       "purpose": "Comment or provide information on the proposed not-threatened determination for Thersites mitchellae, Mitchell's rainforest snail. This is a preliminary determination, not a final listing decision.",
-      "method": "Email scientific.committee@environment.nsw.gov.au or post a submission to the committee at Locked Bag 5022, Parramatta NSW 2124.",
+      "method": "Sign your submission and provide a return address. Use Word or PDF for email. Email scientific.committee@environment.nsw.gov.au or post a submission to the committee at Locked Bag 5022, Parramatta NSW 2124.",
       "opens": "2026-10-09",
       "deadline": {
         "date": "2027-01-01",
@@ -82319,13 +82319,27 @@
       "disclosure": "Publication, confidentiality and detailed response-tool collection conditions were not confirmed from the readable invitation. Check the official response notice before contributing.",
       "sourceUrl": "https://www.nsw.gov.au/have-your-say/threatened-species-determination",
       "checked": "2026-12-04",
-      "verification": "The named official invitation was read through ordinary native HTTPS on 4 December 2026 after enumeration of the public NSW finder. Only this contribution round is represented; no approval, final listing, operational road change, attendance or completed event is inferred. Literal dates, times and source conflicts are preserved.",
+      "verification": "Submission instructions rechecked 30 December 2026.",
       "sources": [
         {
           "url": "https://www.nsw.gov.au/have-your-say/threatened-species-determination",
           "title": "Specific official NSW Government invitation",
           "access": "Ordinary native HTTPS 200 on 4 December 2026",
-          "supports": "Named invitation, scope, method, eligibility and literal deadline or stated uncertainty"
+          "supports": "Named invitation, scope, method, eligibility and literal deadline or stated uncertainty",
+          "reviews": [
+            {
+              "url": "https://www.nsw.gov.au/have-your-say/threatened-species-determination",
+              "title": "Specific snail invitation recheck",
+              "access": "Direct HTTPS 200 on 30 December 2026",
+              "supports": "Email, postal address and 1 January cutoff"
+            }
+          ]
+        },
+        {
+          "url": "https://www.environment.nsw.gov.au/topics/animals-and-plants/threatened-species/nsw-threatened-species-scientific-committee/determinations/preliminary-determinations",
+          "title": "NSW Scientific Committee guidance",
+          "access": "Direct HTTPS 200 on 30 December 2026",
+          "supports": "Exhibition dates, signature, return address and email format"
         }
       ],
       "parliamentary": false,
@@ -82336,7 +82350,17 @@
       "uncertaintyFields": [
         "disclosure"
       ],
-      "uncertaintyReason": "Unconfirmed fields are identified in the method, deadline and disclosure notes. Unprinted times/timezones and unread response-tool conditions are not inferred."
+      "uncertaintyReason": "Check disclosure terms before responding.",
+      "scopedReviewChecked": "2026-12-30",
+      "methodChecked": "2026-12-30",
+      "methodReviewHistory": [
+        {
+          "verified": "2026-12-04",
+          "previousMethod": "Email scientific.committee@environment.nsw.gov.au or post a submission to the committee at Locked Bag 5022, Parramatta NSW 2124.",
+          "verification": "The named official invitation was read through ordinary native HTTPS on 4 December 2026 after enumeration of the public NSW finder. Only this contribution round is represented; no approval, final listing, operational road change, attendance or completed event is inferred. Literal dates, times and source conflicts are preserved. The specific invitation and committee directions checked on 30 December 2026 confirm the 1 January cutoff and how to submit.",
+          "priorUncertainty": "Unconfirmed fields are identified in the method, deadline and disclosure notes. Unprinted times/timezones and unread response-tool conditions are not inferred."
+        }
+      ]
     },
     {
       "id": "nsw-armidale-railway-amendment-2026",
