@@ -27308,9 +27308,9 @@
       "councilId": "vic-lga-345",
       "kind": "council consultation",
       "body": "Mildura Rural City Council",
-      "status": "open",
+      "status": "unverified",
       "purpose": "Nominate streets and register interest in more neighbourhood shade and habitat.",
-      "method": "Complete the project-specific nomination or feedback form and read its conditions.",
+      "method": "Previously advertised. Complete the project-specific nomination or feedback form and read its conditions.",
       "deadline": {
         "date": "2026-12-31",
         "time": null,
@@ -27322,13 +27322,20 @@
       "disclosure": "Whether names or individual responses will be published was not established. Read the contribution form collection notice and privacy policy before supplying personal information.",
       "sourceUrl": "https://yoursay.mildura.vic.gov.au/coolit",
       "checked": "2026-11-07",
-      "verification": "Fresh official project detail read on 7 November 2026. The specific invitation, contribution route and stated timing were checked. No response, registration or consent was made.",
+      "verification": "Status checked 1 January 2027.",
       "sources": [
         {
           "url": "https://yoursay.mildura.vic.gov.au/coolit",
           "title": "Official project invitation",
           "supports": "Purpose, responsible body, actual contribution method, published timing and stated conditions.",
-          "access": "Fresh ordinary public HTTPS detail read"
+          "access": "Fresh ordinary public HTTPS detail read",
+          "reviews": [
+            {
+              "checked": "2027-01-01",
+              "access": "Official public page checked directly",
+              "supports": "The active form still gives 31 December. No extension confirmed."
+            }
+          ]
         }
       ],
       "connections": [],
@@ -27337,6 +27344,19 @@
       "place": "Mildura Rural",
       "topics": [
         "community"
+      ],
+      "statusHistory": [
+        {
+          "status": "open",
+          "method": "Complete the project-specific nomination or feedback form and read its conditions.",
+          "checked": "2026-11-07",
+          "verification": "Fresh official project detail read on 7 November 2026. The specific invitation, contribution route and stated timing were checked. No response, registration or consent was made."
+        }
+      ],
+      "statusChecked": "2027-01-01",
+      "uncertaintyReason": "The active form still gives 31 December. No extension confirmed.",
+      "uncertaintyFields": [
+        "status"
       ]
     },
     {
