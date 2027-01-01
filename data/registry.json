@@ -80026,34 +80026,67 @@
       "place": "Tasmania",
       "status": "open",
       "purpose": "Comment on the laws, regulations and model rules governing incorporated not-for-profit organisations and how they can better support organisations and volunteers.",
-      "method": "Use the submission template available through the Institute, email law.reform@utas.edu.au, or post to Tasmania Law Reform Institute, PO Box 844, Sandy Bay TAS 7006. Respond to some or all of the issues-paper questions.",
+      "method": "Use the template or send a written response to Law.Reform@utas.edu.au or Tasmania Law Reform Institute, School of Law, University of Tasmania, PO Box 844, Sandy Bay TAS 7006. Alternatively request a phone, online or in-person discussion, alone or in a group.",
       "opens": null,
       "deadline": {
-        "date": "2026-12-24",
+        "date": "2027-02-12",
         "time": null,
         "timezone": null,
         "precision": "date",
-        "note": "The official invitation gives Thursday 24 December 2026 without a closing hour or timezone."
+        "note": "No hour or time zone is given."
       },
-      "eligibility": "Tasmanians are invited to share views, especially people with experience volunteering in not-for-profit organisations. The invitation does not state an age restriction.",
-      "disclosure": "The invitation expressly says responses can be provided confidentially. It does not state the default publication rule or how confidentiality is to be requested; those details remain unverified.",
-      "sourceUrl": "https://www.utas.edu.au/about/news-and-stories/articles/2026/community-input-sought-on-not-for-profits-rules",
+      "eligibility": "Members of the public, volunteers, associations, advisers and agencies can contribute. Answer some or all questions.",
+      "disclosure": "Specify public, anonymous or confidential treatment. Public responses can be quoted by name. Anonymous responses may be quoted without attribution. Confidential responses may be aggregated without direct quotation. Comments cannot be removed after the report goes to publication.",
+      "sourceUrl": "https://www.utas.edu.au/research/institutes-and-centres/tasmania-law-reform-institute/modernisation-of-associations-incorporation-act-1964-tas",
       "guidanceUrl": "https://www.utas.edu.au/research/institutes-and-centres/tasmania-law-reform-institute",
       "checked": "2026-12-02",
-      "verification": "The official University of Tasmania invitation was opened as a retrieved body on 2 December, labelled crawled today. It gives the 24 December deadline, partial-question responses, template/email/post routes and availability of confidentiality. The submission template and response tool were not independently read. This is an Institute law-reform consultation, not a parliamentary inquiry.",
+      "verification": "The specific invitation read on 30 December 2026 gives 12 February 2027. The template and live tools remain unchecked.",
       "sources": [
         {
           "url": "https://www.utas.edu.au/about/news-and-stories/articles/2026/community-input-sought-on-not-for-profits-rules",
           "title": "Official Institute consultation announcement",
           "access": "official retrieved body read; native attempt separately recorded",
           "supports": "Purpose, invited audience, date-only deadline, methods and limited confidentiality statement"
+        },
+        {
+          "url": "https://www.utas.edu.au/research/institutes-and-centres/tasmania-law-reform-institute/modernisation-of-associations-incorporation-act-1964-tas",
+          "title": "Associations Incorporation Act consultation",
+          "access": "Official page read over HTTPS on 30 December 2026",
+          "supports": "Specific deadline, written and discussion options and privacy choices",
+          "checked": "2026-12-30"
+        },
+        {
+          "url": "https://www.utas.edu.au/research/institutes-and-centres/tasmania-law-reform-institute",
+          "title": "Institute overview",
+          "access": "Official reader copy checked on 30 December 2026. Direct request returned HTTP 403.",
+          "supports": "Earlier 24 December deadline remains visible",
+          "checked": "2026-12-30"
         }
       ],
       "parliamentary": false,
       "groups": [],
       "connections": [],
       "priority": 0,
-      "relatedLinks": []
+      "relatedLinks": [],
+      "uncertaintyFields": [
+        "deadline"
+      ],
+      "uncertaintyReason": "The older announcement and overview still say 24 December 2026.",
+      "updateChecked": "2026-12-30",
+      "reviewHistory": [
+        {
+          "checked": "2026-12-02",
+          "verification": "The official University of Tasmania invitation was opened as a retrieved body on 2 December, labelled crawled today. It gives the 24 December deadline, partial-question responses, template/email/post routes and availability of confidentiality. The submission template and response tool were not independently read. This is an Institute law-reform consultation, not a parliamentary inquiry.",
+          "method": "Use the submission template available through the Institute, email law.reform@utas.edu.au, or post to Tasmania Law Reform Institute, PO Box 844, Sandy Bay TAS 7006. Respond to some or all of the issues-paper questions.",
+          "deadline": {
+            "date": "2026-12-24",
+            "time": null,
+            "timezone": null,
+            "precision": "date",
+            "note": "The official invitation gives Thursday 24 December 2026 without a closing hour or timezone."
+          }
+        }
+      ]
     },
     {
       "id": "sa-bowhill-centre-pivot-native-vegetation-2026",
