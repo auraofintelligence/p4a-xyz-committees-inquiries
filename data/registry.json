@@ -75592,9 +75592,9 @@
       "kind": "government consultation",
       "body": "Northern Territory Department of Housing, Local Government and Community Development",
       "place": "Northern Territory",
-      "status": "open",
+      "status": "unverified",
       "purpose": "Review training access, relevance, ongoing learning, recognition of equivalent training and flexible pathways, including in remote and regional communities.",
-      "method": "Read the consultation paper and take the survey linked on the official project page.",
+      "method": "Previously advertised. Read the consultation paper and take the survey linked on the official project page.",
       "opens": "2026-11-09",
       "deadline": {
         "date": "2026-12-31",
@@ -75603,24 +75603,51 @@
         "precision": "date",
         "note": "The project specifies close of business but gives no numeric hour or timezone."
       },
-      "eligibility": "The survey seeks local government sector views, particularly council members, local authority members and council staff.",
+      "eligibility": "The survey seeks local government sector views, particularly council members, local authority members and council staff. The survey requires registration.",
       "disclosure": "The invitation links the sector survey. The project page does not specify public disclosure or anonymity for individual responses.",
       "sourceUrl": "https://haveyoursay.nt.gov.au/review-of-the-local-government-learning-and-development-framework",
       "checked": "2026-11-18",
-      "verification": "The primary invitation and supporting official sources listed here were checked on 18 November 2026.",
+      "verification": "Status checked 1 January 2027.",
       "sources": [
         {
           "url": "https://haveyoursay.nt.gov.au/review-of-the-local-government-learning-and-development-framework",
           "title": "Official framework review invitation",
           "access": "directly read",
-          "supports": "Scope, sector participants, survey and closing wording"
+          "supports": "Scope, sector participants, survey and closing wording",
+          "reviews": [
+            {
+              "checked": "2027-01-01",
+              "access": "Official public page checked directly",
+              "supports": "The 31 December cutoff has passed. The project still says open. No extension or continuing acceptance was confirmed."
+            }
+          ]
+        },
+        {
+          "url": "https://haveyoursay.nt.gov.au/review-of-the-local-government-learning-and-development-framework/surveys/questions-for-consultation",
+          "checked": "2027-01-01",
+          "title": "Survey access",
+          "access": "Direct public page",
+          "supports": "Registration required"
         }
       ],
       "parliamentary": false,
       "groups": [],
       "connections": [],
       "priority": 0,
-      "relatedLinks": []
+      "relatedLinks": [],
+      "statusHistory": [
+        {
+          "status": "open",
+          "method": "Read the consultation paper and take the survey linked on the official project page.",
+          "checked": "2026-11-18",
+          "verification": "The primary invitation and supporting official sources listed here were checked on 18 November 2026."
+        }
+      ],
+      "statusChecked": "2027-01-01",
+      "uncertaintyReason": "The 31 December cutoff has passed. The project still says open. No extension or continuing acceptance was confirmed.",
+      "uncertaintyFields": [
+        "status"
+      ]
     },
     {
       "id": "federal-critical-minerals-naracoorte-hearing-2026-11-19",
