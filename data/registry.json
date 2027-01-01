@@ -9971,19 +9971,19 @@
       "body": "Gladstone Regional Council",
       "status": "unverified",
       "purpose": "Recruit community members to review evidence and outcomes, give lived-experience insights and recommendations, and work with Council on evaluating the Access and Inclusion Action Plan.",
-      "method": "The prose offers an EOI form and a downloadable form to email to communities@gladstone.qld.gov.au. The online EOI is visibly disabled and says closed 5 November, while the timeline advertises opening 6 November and closing 4 December. Verify the advertised alternative application route before applying.",
+      "method": "Council advertised an online application or a downloadable form to email to communities@gladstone.qld.gov.au. Check whether this route still accepts applications.",
       "deadline": {
         "date": "2026-12-04",
         "time": null,
         "timezone": null,
         "precision": "date",
-        "note": "The timeline advertises 4 December 2026, with no hour or timezone. The disabled online form instead closed 5 November 2026 at 11:59pm. Both are preserved."
+        "note": "The timeline and both form dates now show 4 December. The 7 November check found an earlier online cutoff of 5 November at 11:59 pm. No timezone was confirmed."
       },
       "eligibility": "A voluntary group of community members and Council representatives. Evaluation experience is not required. Approximately monthly meetings January to June 2027, six meetings total. Check the linked terms for further conditions.",
       "disclosure": "The platform notice says Council and contractors use details for the request and related functions. Data may be stored offshore and transferred within or outside Australia to AWS Comprehend for automatic analysis. Email may be retained as a public record. The invitation does not promise anonymous or unpublished individual feedback. Read the privacy policy before contributing.",
       "sourceUrl": "https://conversations.gladstone.qld.gov.au/access-and-inclusion-action-plan-evaluation-framework",
       "checked": "2026-11-07",
-      "verification": "Fresh official page and live rendered EOI checked. The online form, project timeline and continuing download/email invitation conflict. This is not classified as wholly closed or confirmed open.",
+      "verification": "Status and extensions checked 30 December 2026.",
       "connections": [],
       "priority": 0,
       "groups": [],
@@ -9993,7 +9993,16 @@
           "url": "https://conversations.gladstone.qld.gov.au/access-and-inclusion-action-plan-evaluation-framework",
           "title": "Official participation invitation",
           "supports": "Purpose, responsible council, invitation, method, published timing and participation conditions.",
-          "access": "Fresh official page read"
+          "access": "Fresh official page read",
+          "reviews": [
+            {
+              "url": "https://conversations.gladstone.qld.gov.au/access-and-inclusion-action-plan-evaluation-framework",
+              "title": "Council update",
+              "checked": "2026-12-30",
+              "access": "Official page read directly on 30 December 2026",
+              "supports": "Published dates and current uncertainty"
+            }
+          ]
         },
         {
           "url": "https://conversations.gladstone.qld.gov.au/privacy-policy",
@@ -10007,7 +10016,23 @@
         "accessibility",
         "governance"
       ],
-      "uncertaintyReason": "The online EOI form is closed, but the timeline and downloadable/email application invitation advertise a later round."
+      "uncertaintyReason": "The page still offers an email route. Both form dates now align with the completed 4 December timeline. Late applications are unconfirmed.",
+      "statusChecked": "2026-12-30",
+      "uncertaintyFields": [
+        "status",
+        "method",
+        "deadline"
+      ],
+      "statusHistory": [
+        {
+          "status": "unverified",
+          "checked": "2026-11-07",
+          "verification": "Fresh official page and live rendered EOI checked. The online form, project timeline and continuing download/email invitation conflict. This is not classified as wholly closed or confirmed open.",
+          "method": "The prose offers an EOI form and a downloadable form to email to communities@gladstone.qld.gov.au. The online EOI is visibly disabled and says closed 5 November, while the timeline advertises opening 6 November and closing 4 December. Verify the advertised alternative application route before applying.",
+          "uncertaintyReason": "The online EOI form is closed, but the timeline and downloadable/email application invitation advertise a later round.",
+          "reviewDetails": "Fresh official page and live rendered EOI checked. The online form, project timeline and continuing download/email invitation conflict. This is not classified as wholly closed or confirmed open. Status and extensions rechecked on 30 December 2026."
+        }
+      ]
     },
     {
       "id": "gladstone-mount-larcom-community-plan-2026",
