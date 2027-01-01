@@ -9172,9 +9172,9 @@
       "councilId": "qld-council-2080",
       "kind": "council consultation",
       "body": "Cairns Regional Council",
-      "status": "open",
+      "status": "closed",
       "purpose": "Review staged improvements to recreation, accessibility, walking paths, parking, amenities, play, sport and bike facilities while retaining the park masterplan vision.",
-      "method": "Use the Give feedback form linked on the project page after reviewing the proposed improvements.",
+      "method": "Original method. Use the Give feedback form linked on the project page after reviewing the proposed improvements.",
       "deadline": {
         "date": "2026-12-13",
         "time": null,
@@ -9186,7 +9186,7 @@
       "disclosure": "The project invitation does not establish whether individual responses, names or comments will be published. Read the contribution tool privacy notice before supplying information.",
       "sourceUrl": "https://haveyoursay.cairns.qld.gov.au/barron-waters-park-improvement-plan",
       "checked": "2026-11-07",
-      "verification": "Fresh official project page read on 7 November 2026. The specific current invitation and contribution method were verified; no response was submitted.",
+      "verification": "30 December 2026. Council confirms feedback has closed and will be reviewed. No revised cutoff was verified.",
       "connections": [],
       "priority": 0,
       "groups": [],
@@ -9196,13 +9196,32 @@
           "url": "https://haveyoursay.cairns.qld.gov.au/barron-waters-park-improvement-plan",
           "title": "Official participation invitation",
           "supports": "Purpose, responsible council, invitation, method, published timing and participation conditions.",
-          "access": "Fresh official page read"
+          "access": "Fresh official page read",
+          "reviews": [
+            {
+              "url": "https://haveyoursay.cairns.qld.gov.au/barron-waters-park-improvement-plan",
+              "title": "Council update",
+              "checked": "2026-12-30",
+              "access": "Official page read directly on 30 December 2026",
+              "supports": "Closure of this round"
+            }
+          ]
         }
       ],
       "topics": [
         "community",
         "accessibility",
         "parks"
+      ],
+      "statusChecked": "2026-12-30",
+      "statusHistory": [
+        {
+          "status": "open",
+          "checked": "2026-11-07",
+          "verification": "Fresh official project page read on 7 November 2026. The specific current invitation and contribution method were verified; no response was submitted.",
+          "method": "Use the Give feedback form linked on the project page after reviewing the proposed improvements.",
+          "reviewDetails": "Fresh official project page read on 7 November 2026. The specific current invitation and contribution method were verified; no response was submitted. Status and extensions rechecked on 30 December 2026."
+        }
       ]
     },
     {
