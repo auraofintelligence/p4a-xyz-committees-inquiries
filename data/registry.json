@@ -80063,7 +80063,7 @@
       "kind": "government consultation",
       "body": "Native Vegetation Council, South Australia",
       "place": "South Australia",
-      "status": "open",
+      "status": "unverified",
       "purpose": "Provide local knowledge and views on the named application to clear native vegetation, for consideration in the Native Vegetation Council assessment process.",
       "method": "Identify the application in the linked official submission template. Email the completed form to nvc@sa.gov.au or post to Native Vegetation Branch, GPO Box 1047, Adelaide SA 5001. Late submissions may not be considered.",
       "opens": null,
@@ -80074,25 +80074,43 @@
         "precision": "date",
         "note": "The current application table gives this date without a closing hour or timezone. No opening date is derived from the general 28-day process."
       },
-      "eligibility": "Any person can make a written representation about the clearance application. The specific application is listed in the current open-consultation table.",
+      "eligibility": "Any person may make a written representation. Acceptance after the original deadline is unconfirmed.",
       "disclosure": "The Council receives the full submission including contributor details. The hub says contributors can request anonymity if copies are requested. The template says some or all of a submission may be supplied to the applicant or public on request while personal information is withheld. These statements do not promise that the submission itself is confidential.",
       "sourceUrl": "https://www.environment.sa.gov.au/topics/native-vegetation/have-your-say-and-report-concerns/native-vegetation-consultations",
       "callUrl": "https://cdn.environment.sa.gov.au/environment/docs/Native-Veg/59564_DataReport_V1_SchmidtNVDataReportS28231126_Redacted.pdf",
       "guidanceUrl": "https://cdn.environment.sa.gov.au/environment/docs/Native-vegetation-submission-form.docx",
       "checked": "2026-12-02",
-      "verification": "The current official open-consultation table and participation instructions returned native HTTPS 200 on 2 December. The linked official DOCX template was read in memory and confirms the email/post method and disclosure notice. This record covers this named response round only; earlier closed Barn Hill rounds remain distinct. The application data-report contents were not newly reviewed.",
+      "verification": "Status and extensions checked 30 December 2026.",
       "sources": [
         {
           "url": "https://www.environment.sa.gov.au/topics/native-vegetation/have-your-say-and-report-concerns/native-vegetation-consultations",
           "title": "Official current native-vegetation consultation table",
           "access": "native HTTPS 200 directly read",
-          "supports": "Named open round, date-only deadline, method and general anonymity instructions"
+          "supports": "Named open round, date-only deadline, method and general anonymity instructions",
+          "reviews": [
+            {
+              "url": "https://www.environment.sa.gov.au/topics/native-vegetation/have-your-say-and-report-concerns/native-vegetation-consultations",
+              "title": "Bowhill application status",
+              "access": "Official page read over HTTPS on 30 December 2026",
+              "supports": "The listed deadline has passed. The current table still includes this application.",
+              "checked": "2026-12-30"
+            }
+          ]
         },
         {
           "url": "https://cdn.environment.sa.gov.au/environment/docs/Native-vegetation-submission-form.docx",
           "title": "Official native-vegetation submission template",
           "access": "native HTTPS 200; DOCX text read in memory",
-          "supports": "Any-person written representation, email/post route, optional subject questions and disclosure notice"
+          "supports": "Any-person written representation, email/post route, optional subject questions and disclosure notice",
+          "reviews": [
+            {
+              "url": "https://cdn.environment.sa.gov.au/environment/docs/Native-vegetation-submission-form.docx",
+              "title": "Lodgement and late comments",
+              "access": "Official DOCX read on 30 December 2026",
+              "supports": "Late submissions may be disregarded.",
+              "checked": "2026-12-30"
+            }
+          ]
         },
         {
           "url": "https://cdn.environment.sa.gov.au/environment/docs/Native-Veg/59564_DataReport_V1_SchmidtNVDataReportS28231126_Redacted.pdf",
@@ -80105,7 +80123,22 @@
       "groups": [],
       "connections": [],
       "priority": 0,
-      "relatedLinks": []
+      "relatedLinks": [],
+      "statusChecked": "2026-12-30",
+      "uncertaintyReason": "The 25 December deadline has passed. The Native Vegetation Council still lists Bowhill among open applications with that date. Its template warns that late comments may be disregarded. Neither closure nor an extension was confirmed.",
+      "uncertaintyFields": [
+        "acceptance"
+      ],
+      "priorStatusEvidence": "The 25 December deadline has passed. The Native Vegetation Council still lists Bowhill among open applications with that date. Its template warns that late comments may be disregarded. Neither closure nor an extension was confirmed.",
+      "statusHistory": [
+        {
+          "status": "open",
+          "checked": "2026-12-02",
+          "verification": "The current official open-consultation table and participation instructions returned native HTTPS 200 on 2 December. The linked official DOCX template was read in memory and confirms the email/post method and disclosure notice. This record covers this named response round only; earlier closed Barn Hill rounds remain distinct. The application data-report contents were not newly reviewed.",
+          "method": "Identify the application in the linked official submission template. Email the completed form to nvc@sa.gov.au or post to Native Vegetation Branch, GPO Box 1047, Adelaide SA 5001. Late submissions may not be considered.",
+          "reviewDetails": "The current official open-consultation table and participation instructions returned native HTTPS 200 on 2 December. The linked official DOCX template was read in memory and confirms the email/post method and disclosure notice. This record covers this named response round only; earlier closed Barn Hill rounds remain distinct. The application data-report contents were not newly reviewed. Review on 30 December 2026 (previous check 2026-12-02). The 25 December deadline has passed. The Native Vegetation Council still lists Bowhill among open applications with that date. Its template warns that late comments may be disregarded. Neither closure nor an extension was confirmed."
+        }
+      ]
     },
     {
       "id": "federal-treasury-budget-tax-additional-drafts-2026",
