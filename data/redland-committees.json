@@ -83,7 +83,9 @@
     {
       "url": "https://www.redland.qld.gov.au/About-Council/Council-meetings/Council-meeting-schedule",
       "label": "Council meeting schedule",
-      "note": "Directly read on 20 November. The prior advertised General Meeting was 18 November 2026 at 9:30 am. The next published General Meeting is 16 December 2026 at 9:30 am. The page also publishes the 2027 schedule. No timezone is explicitly stated. Council meeting participation and committee inquiry hearings remain separate routes."
+      "note": "On 1 January the official schedule listed a General Meeting for 20 January 2027 at 9:30 am in Cleveland. No time zone was printed. Council speaking applications are separate from committee hearings.",
+      "priorNote": "Directly read on 20 November. The prior advertised General Meeting was 18 November 2026 at 9:30 am. The next published General Meeting is 16 December 2026 at 9:30 am. The page also publishes the 2027 schedule. No timezone is explicitly stated. Council meeting participation and committee inquiry hearings remain separate routes.",
+      "scheduleChecked": "2027-01-01"
     }
   ]
 }
