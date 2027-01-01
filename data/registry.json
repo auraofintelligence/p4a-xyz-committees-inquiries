@@ -76894,9 +76894,9 @@
       "kind": "government consultation",
       "body": "Environment Protection Authority Victoria",
       "place": "Victoria",
-      "status": "unverified",
+      "status": "closed",
       "purpose": "Comment on the EPA’s update to its guidance on clean-up and management of contaminated groundwater, including priorities for practical guidance.",
-      "method": "Complete the official survey or upload a Word or PDF submission via the project links. Leave out confidential, commercially sensitive and private information.",
+      "method": "Former method. Complete the official survey or upload a Word or PDF submission via the project links. Leave out confidential, commercially sensitive and private information.",
       "opens": "2026-11-12",
       "deadline": {
         "date": "2026-12-18",
@@ -76909,13 +76909,20 @@
       "disclosure": "Personal details are optional. The EPA says it will publish submissions, survey responses and submitter names unless clearly marked against publication.",
       "sourceUrl": "https://engage.vic.gov.au/guidance-for-the-clean-up-and-management-of-contaminated-groundwater-publication-2001-update",
       "checked": "2026-11-18",
-      "verification": "The primary invitation and supporting official sources listed here were checked on 18 November 2026. Scoped 23 December 2026 access check: The recorded 18 December cutoff has elapsed. The exact invitation and response form could not be reread, and the native DNS failure persisted after one bounded retry. Continuing acceptance or an extension is unverified; closure is not asserted.",
+      "verification": "1 January 2027. Engage Victoria lists this round as closed for review. Both response tools ended on 18 December.",
       "sources": [
         {
           "url": "https://engage.vic.gov.au/guidance-for-the-clean-up-and-management-of-contaminated-groundwater-publication-2001-update",
           "title": "Official project invitation",
           "access": "directly read",
-          "supports": "Proposal, audience and consultation dates"
+          "supports": "Proposal, audience and consultation dates",
+          "reviews": [
+            {
+              "checked": "2027-01-01",
+              "access": "Official public page checked directly",
+              "supports": "Engage Victoria lists this round as closed for review. Both response tools ended on 18 December."
+            }
+          ]
         },
         {
           "url": "https://engage.vic.gov.au/project/guidance-for-the-clean-up-and-management-of-contaminated-groundwater-publication-2001-update/survey/6887",
@@ -76934,6 +76941,13 @@
           "title": "Specific official invitation recheck",
           "access": "Native DNS lookup failed with getaddrinfo 11001 on 23 December 2026, including one bounded retry; no readable web-reader body",
           "supports": "Access gap only; current acceptance, extension and closure were not established"
+        },
+        {
+          "url": "https://engage.vic.gov.au/",
+          "title": "Engage Victoria",
+          "access": "Official page read directly",
+          "checked": "2027-01-01",
+          "supports": "Reviewing feedback list"
         }
       ],
       "parliamentary": false,
@@ -76941,13 +76955,22 @@
       "connections": [],
       "priority": 0,
       "relatedLinks": [],
-      "statusChecked": "2026-12-23",
-      "statusNote": "The recorded 18 December cutoff has elapsed. The exact invitation and response form could not be reread, and the native DNS failure persisted after one bounded retry. Continuing acceptance or an extension is unverified; closure is not asserted.",
-      "uncertaintyFields": [
-        "status",
-        "method"
-      ],
-      "uncertaintyReason": "The recorded 18 December cutoff has elapsed. The exact invitation and response form could not be reread, and the native DNS failure persisted after one bounded retry. Continuing acceptance or an extension is unverified; closure is not asserted."
+      "statusChecked": "2027-01-01",
+      "statusHistory": [
+        {
+          "status": "unverified",
+          "method": "Complete the official survey or upload a Word or PDF submission via the project links. Leave out confidential, commercially sensitive and private information.",
+          "checked": "2026-11-18",
+          "statusChecked": "2026-12-23",
+          "uncertaintyReason": "The recorded 18 December cutoff has elapsed. The exact invitation and response form could not be reread, and the native DNS failure persisted after one bounded retry. Continuing acceptance or an extension is unverified; closure is not asserted.",
+          "uncertaintyFields": [
+            "status",
+            "method"
+          ],
+          "statusNote": "The recorded 18 December cutoff has elapsed. The exact invitation and response form could not be reread, and the native DNS failure persisted after one bounded retry. Continuing acceptance or an extension is unverified; closure is not asserted.",
+          "verification": "The primary invitation and supporting official sources listed here were checked on 18 November 2026. Scoped 23 December 2026 access check: The recorded 18 December cutoff has elapsed. The exact invitation and response form could not be reread, and the native DNS failure persisted after one bounded retry. Continuing acceptance or an extension is unverified; closure is not asserted."
+        }
+      ]
     },
     {
       "id": "sunshine-coast-birtinya-parking-permit-area-2026",
