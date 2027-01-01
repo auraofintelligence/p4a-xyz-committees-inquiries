@@ -76928,7 +76928,7 @@
       "place": "New South Wales",
       "status": "open",
       "purpose": "Comment on the proposed vulnerable listing of Leionema praetermissum and proposed listing of fire regimes that cause biodiversity decline as a key threatening process.",
-      "method": "Email written feedback to scientific.committee@dcceew.nsw.gov.au or send it by post to the Committee using the address on the official invitation.",
+      "method": "Sign your submission and provide a return address. Use Word or PDF for email. Email written feedback to scientific.committee@dcceew.nsw.gov.au or send it by post to the Committee using the address on the official invitation.",
       "opens": "2026-11-16",
       "deadline": {
         "date": "2027-02-08",
@@ -76941,20 +76941,43 @@
       "disclosure": "The invitation does not state whether individual written submissions or contributor details will be published.",
       "sourceUrl": "https://www.nsw.gov.au/have-your-say/threatened-species-determinations-nov-2026",
       "checked": "2026-11-18",
-      "verification": "The primary invitation and supporting official sources listed here were checked on 18 November 2026.",
+      "verification": "Submission instructions rechecked 30 December 2026.",
       "sources": [
         {
           "url": "https://www.nsw.gov.au/have-your-say/threatened-species-determinations-nov-2026",
           "title": "Official preliminary determinations consultation",
           "access": "directly read",
-          "supports": "Proposed listings, written submission methods and cutoff"
+          "supports": "Proposed listings, written submission methods and cutoff",
+          "reviews": [
+            {
+              "url": "https://www.nsw.gov.au/have-your-say/threatened-species-determinations-nov-2026",
+              "title": "Specific invitation recheck",
+              "access": "Direct HTTPS 200 on 30 December 2026",
+              "supports": "Existing deadline, email and postal address"
+            }
+          ]
+        },
+        {
+          "url": "https://www.environment.nsw.gov.au/topics/animals-and-plants/threatened-species/nsw-threatened-species-scientific-committee/determinations/preliminary-determinations",
+          "title": "NSW Scientific Committee guidance",
+          "access": "Direct HTTPS 200 on 30 December 2026",
+          "supports": "Signature, return address and email format"
         }
       ],
       "parliamentary": false,
       "groups": [],
       "connections": [],
       "priority": 0,
-      "relatedLinks": []
+      "relatedLinks": [],
+      "scopedReviewChecked": "2026-12-30",
+      "methodChecked": "2026-12-30",
+      "methodReviewHistory": [
+        {
+          "verified": "2026-11-18",
+          "previousMethod": "Email written feedback to scientific.committee@dcceew.nsw.gov.au or send it by post to the Committee using the address on the official invitation.",
+          "verification": "The primary invitation and supporting official sources listed here were checked on 18 November 2026. Checked 30 December 2026. The invitation retains the recorded cutoff and the committee gives additional submission instructions."
+        }
+      ]
     },
     {
       "id": "sa-inner-west-code-amendment-2026",
