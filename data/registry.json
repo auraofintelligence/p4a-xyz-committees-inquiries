@@ -87393,6 +87393,48 @@
         "disclosure"
       ],
       "uncertaintyReason": "The Saturday cutoff hour and publication of responses are unclear."
+    },
+    {
+      "id": "mildura-rural-budget-priorities-2027-28",
+      "title": "Mildura 2027-28 budget priorities",
+      "jurisdiction": "vic",
+      "participationLevel": "council",
+      "kind": "council consultation",
+      "body": "Mildura Rural City Council",
+      "place": "Mildura Rural",
+      "status": "open",
+      "purpose": "Help set spending and service priorities for the annual budget and financial sustainability strategy.",
+      "method": "Use the online budget activities. Council also offers a paper survey on request or written input by email.",
+      "opens": "2026-11-23",
+      "deadline": {
+        "date": "2027-01-04",
+        "time": null,
+        "timezone": null,
+        "precision": "date",
+        "note": "The council timeline gives no closing hour or time zone."
+      },
+      "eligibility": "Council invites community input. No narrower eligibility condition was stated.",
+      "disclosure": "Council describes the online activities as anonymous and plans to share a feedback summary. It does not guarantee anonymity for email.",
+      "sourceUrl": "https://yoursay.mildura.vic.gov.au/2027-28-budget",
+      "checked": "2027-01-01",
+      "verification": "The dated timeline separates this first round from the planned May consultation on the draft budget.",
+      "sources": [
+        {
+          "url": "https://yoursay.mildura.vic.gov.au/2027-28-budget",
+          "title": "Council budget consultation",
+          "access": "Direct HTTPS 200 on 1 January 2027",
+          "supports": "Survey options, timing, anonymity and later draft stage"
+        }
+      ],
+      "parliamentary": false,
+      "groups": [],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": [],
+      "councilId": "vic-lga-345",
+      "topics": [
+        "governance"
+      ]
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
