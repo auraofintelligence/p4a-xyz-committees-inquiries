@@ -82389,9 +82389,9 @@
       "kind": "government consultation",
       "body": "Independent Pricing and Regulatory Tribunal",
       "place": "New South Wales",
-      "status": "unverified",
+      "status": "closed",
       "purpose": "Comment on the Issues Paper and Sydney Desalination Plant pricing proposal for prices applying from 1 July 2027.",
-      "method": "Use the official IPART submission route. The 8 December deadline applies to other stakeholders; the separate deadline for Sydney Desalination Plant itself was 24 November. The public hearing on 15 December is a different participation method.",
+      "method": "This round has closed. Former method: Use the official IPART submission route. The 8 December deadline applies to other stakeholders; the separate deadline for Sydney Desalination Plant itself was 24 November. The public hearing on 15 December is a different participation method.",
       "opens": null,
       "deadline": {
         "date": "2026-12-08",
@@ -82404,13 +82404,21 @@
       "disclosure": "The linked IPART page opens an OpenForms response tool. Its detailed collection statement and publication/confidentiality options were not readable in the inspected wrapper; check those conditions before responding.",
       "sourceUrl": "https://www.ipart.nsw.gov.au/review/water-metro-pricing/sydney-desalination-prices-1-july-2027",
       "checked": "2026-12-04",
-      "verification": "The specific official invitation and linked public response page were read through ordinary native HTTPS on 4 December 2026. No response, registration, consent or contact occurred. Both the current IPART review body and NSW invitation explicitly give 8 December for stakeholder written submissions. The 15 December catalogue date belongs to a separately advertised public hearing. Scoped 16 December current-acceptance check: The native 200 specific IPART review still gives 8 December for other-stakeholder written submissions. No current acceptance or extension after that deadline was confirmed.",
+      "verification": "30 December 2026. IPART confirms written submissions on the issues paper have closed. The 8 December deadline remains on record. A later draft report consultation is planned for April 2027.",
       "sources": [
         {
           "url": "https://www.ipart.nsw.gov.au/review/water-metro-pricing/sydney-desalination-prices-1-july-2027",
           "title": "Official IPART price-review invitation",
           "access": "Ordinary native HTTPS 200 on 4 December 2026",
-          "supports": "Written deadline, scope, audience and separate hearing date"
+          "supports": "Written deadline, scope, audience and separate hearing date",
+          "reviews": [
+            {
+              "url": "https://www.ipart.nsw.gov.au/review/water-metro-pricing/sydney-desalination-prices-1-july-2027",
+              "title": "Official consultation status",
+              "access": "Direct HTTPS 200 on 30 December 2026",
+              "supports": "IPART confirms written submissions on the issues paper have closed. The 8 December deadline remains on record. A later draft report consultation is planned for April 2027."
+            }
+          ]
         },
         {
           "url": "https://www.nsw.gov.au/have-your-say/sydney-desalination-plant-water-prices",
@@ -82431,12 +82439,22 @@
       "priority": 0,
       "relatedLinks": [],
       "uncertaintyFields": [
-        "disclosure",
-        "status"
+        "disclosure"
       ],
-      "uncertaintyReason": "The native 200 specific IPART review still gives 8 December for other-stakeholder written submissions. No current acceptance or extension after that deadline was confirmed.",
-      "statusChecked": "2026-12-16",
-      "statusNote": "The native 200 specific IPART review still gives 8 December for other-stakeholder written submissions. No current acceptance or extension after that deadline was confirmed."
+      "uncertaintyReason": "The detailed OpenForms publication and confidentiality options remain unverified.",
+      "statusChecked": "2026-12-30",
+      "statusHistory": [
+        {
+          "status": "unverified",
+          "checked": "2026-12-04",
+          "verification": "The specific official invitation and linked public response page were read through ordinary native HTTPS on 4 December 2026. No response, registration, consent or contact occurred. Both the current IPART review body and NSW invitation explicitly give 8 December for stakeholder written submissions. The 15 December catalogue date belongs to a separately advertised public hearing. Scoped 16 December current-acceptance check: The native 200 specific IPART review still gives 8 December for other-stakeholder written submissions. No current acceptance or extension after that deadline was confirmed.",
+          "statusNote": "The native 200 specific IPART review still gives 8 December for other-stakeholder written submissions. No current acceptance or extension after that deadline was confirmed.",
+          "method": "Use the official IPART submission route. The 8 December deadline applies to other stakeholders; the separate deadline for Sydney Desalination Plant itself was 24 November. The public hearing on 15 December is a different participation method.",
+          "uncertaintyReason": "The native 200 specific IPART review still gives 8 December for other-stakeholder written submissions. No current acceptance or extension after that deadline was confirmed.",
+          "statusChecked": "2026-12-16",
+          "reviewDetails": "The specific official invitation and linked public response page were read through ordinary native HTTPS on 4 December 2026. No response, registration, consent or contact occurred. Both the current IPART review body and NSW invitation explicitly give 8 December for stakeholder written submissions. The 15 December catalogue date belongs to a separately advertised public hearing. Scoped 16 December current-acceptance check: The native 200 specific IPART review still gives 8 December for other-stakeholder written submissions. No current acceptance or extension after that deadline was confirmed. Checked 30 December 2026. IPART confirms written submissions on the issues paper have closed. The 8 December deadline remains on record. A later draft report consultation is planned for April 2027."
+        }
+      ]
     },
     {
       "id": "nsw-sydney-desalination-prices-hearing-2026-12-15",
