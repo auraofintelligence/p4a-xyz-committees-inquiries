@@ -12,7 +12,9 @@ The section menu offers Inquiries & participation, All committees and Parliament
 
 The searchable Index and the human site map both link to Parliament calendars. Each parliament has a schedule for chamber sittings and committee hearings with official programs, downloads where verified, and a separate check date. Update verified dates and source links in `data/parliament-calendars.json`. Mark reserve or optional sitting days as provisional. Calendar highlights use the parliament's local date.
 
-**Scoped README update 23 December 2026. Latest documented bounded publication: [23 December review](content/research-notes.md#23-december-scheduled-participation-publications). Source head [57f67596ae3f](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/commit/57f67596ae3ffd39ec446634494bb62e6d001926). Broad dates and historical counts below retain their stated dates.**
+**[1 January 2027 participation review](content/research-notes.md#1-january-2027-participation-review).** The directory contains 1,983 records. The [additional source notes](content/research-notes.md#additional-source-notes) list 25 items awaiting directory space. The dated baselines below retain their original scope.
+
+**Scoped README update 23 December 2026. Earlier publication: [23 December review](content/research-notes.md#23-december-scheduled-participation-publications). Source head [57f67596ae3f](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/commit/57f67596ae3ffd39ec446634494bb62e6d001926). Broad dates and historical counts below retain their stated dates.**
 
 ## Three complementary P4A workspaces
 

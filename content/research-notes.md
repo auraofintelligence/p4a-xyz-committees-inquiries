@@ -1,5 +1,537 @@
 # Participation source review
 
+## 1 January 2027 participation review
+
+The directory now contains **1,983 participation records**. The 52 releases added seven invitations, archived 21 closed rounds, marked acceptance uncertain for 13 records, corrected ten other records and fixed the South Australian committee directory link. A closed round can be part of a continuing inquiry. Committee directories, proceedings and standing participation routes remain separate.
+
+The original 8 November registry, 7 November directory and 19 November calendar snapshots retain their dates. The focused checks below were made on 30 December 2026 and 1 January 2027. Submission openings are recorded only where the invitation supports them. No submissions, enrolments or outreach occurred.
+
+### Time-sensitive changes
+
+- [Redland City Council](https://auraofintelligence.github.io/p4a-xyz-committees-inquiries/opportunities/redland-council-public-participation/) advertises a General Meeting at 9:30 am on 20 January. Its preceding Monday rule gives a speaking application deadline of noon on 18 January. Approval is required. The sources print no time zone.
+- [Tasmania’s freshwater crayfish permit](https://auraofintelligence.github.io/p4a-xyz-committees-inquiries/opportunities/tas-crayfish-permit-comments-2026/) has a Saturday 2 January cutoff. The instructions mention close of business without a clock time or alternative date.
+- [Mildura’s budget priorities](https://auraofintelligence.github.io/p4a-xyz-committees-inquiries/opportunities/mildura-rural-budget-priorities-2027-28/) close on 4 January. A later draft budget consultation is separate.
+- [Queensland’s draft Criminal Procedure Bill](https://auraofintelligence.github.io/p4a-xyz-committees-inquiries/opportunities/qld-magistrates-court-criminal-procedure-draft-bill-2026/) accepts responses through 11:59 pm AEST on 28 February. The departmental guidelines and online form confirm this time.
+
+### Coverage and limitations
+
+This review used official sources and public copies of official pages. The checks were targeted. No national completeness or continuing acceptance is implied.
+
+- **Commonwealth.** Six committee feeds responded. Some Senate items were old and four feeds returned no items. The submission and hearing indexes, estimates pages and some individual inquiries returned HTTP 403. An empty feed cannot establish that there are no new hearings. Departmental calls are separate.
+- **New South Wales.** The official inquiry table and timeline confirm the 16 December Singleton Civic Centre venue. The 20 January Griffith venue and detailed programmes remain unverified. The finder repeated its first 12 results. The EV regulation page remained inaccessible. No extension was confirmed.
+- **Queensland.** The Parliament and calendar pages restricted direct access. January dates found only in search results remain leads. The Wave review still advertises the elapsed deadline. No extension was verified.
+- **Victoria.** The Engage Victoria project and review listings confirm that both EPA groundwater response tools closed. Older parliamentary and committee pages limit coverage.
+- **South Australia.** The replacement committee directory opened. Its complete dynamic inventory was unverified. The AI Commission scoping and Stage 1 rounds are separate. The Native Vegetation Council still listed some elapsed rounds as open.
+- **Western Australia.** The energy pricing addendum has the original 21 January deadline. Parliamentary access restrictions prevented a fresh complete review of the inquiry and hearing programmes.
+- **Tasmania.** The specific incorporated associations invitation lists 12 February, while its overview still shows 24 December. Fauna permit notices require individual checks.
+- **Australian Capital Territory.** The Assembly and YourSay pages were reviewed. February hearing programmes and conflicting domestic violence status information remain unresolved.
+- **Northern Territory.** The parliamentary reader displayed older results. The local government learning survey requires registration and still refers to the elapsed 31 December deadline.
+- **Redland and Minjerribah.** The official meeting schedule and participation procedure were readable through a public reader. Some direct requests returned HTTP 403. The City Plan, petitions, visitor feedback and local community routes were checked separately. A council process cannot establish Traditional Owner consent.
+- **Other Queensland councils.** Individual invitations and participation tools were checked. Some portals exposed only a page shell and Logan timed out. Coverage was selective.
+
+### Additional source notes
+
+The full proposed build measured 30,232,597 raw bytes. The 30,000,000-byte limit remains unchanged. The following 25 items are research notes awaiting directory capacity. They are excluded from the 1,983 directory records. Check the linked official invitation before acting.
+
+[Commonwealth](#commonwealth-source-notes) · [Tasmania](#tasmania-source-notes) · [New South Wales](#new-south-wales-source-notes) · [Victoria](#victoria-source-notes) · [South Australia](#south-australia-source-notes) · [Western Australia](#western-australia-source-notes) · [Quilpie Shire](#quilpie-shire-source-notes)
+
+#### Commonwealth source notes
+
+##### Families, carers and kin workshop availability poll
+
+**Published cutoff 8 January 2027.** No closing hour or time zone is stated. Opened 17 December 2026.
+
+**National Suicide Prevention Office**
+
+Help the office plan a January workshop on what people receiving care, families, carers and kin need.
+
+The poll lists the general public, families, carers, community groups and health workers. It does not guarantee a workshop place. Select all suitable dates in the online poll. The January options are 12, 19, 21, 27 and 28. These are proposals, with no time zone stated.
+
+The invitation and first form page do not explain whether responses will be identifiable or published.
+
+Checked 1 January 2027. The invitation and public form confirm the deadline. Only public guidance was reviewed.
+
+[Official page](<https://consultations.health.gov.au/national-mental-health-commission/carers-project-out-of-session-workshop/>) · [Availability poll](<https://consultations.health.gov.au/national-mental-health-commission/carers-project-out-of-session-workshop/consultation/>)
+
+##### Public comments on clinical trial application DIR 232
+
+**Published cutoff 8 January 2027.** No closing hour or time zone is stated. Opened 20 November 2026.
+
+**Office of the Gene Technology Regulator**
+
+Comment on the regulator’s draft assessment of health and environmental risks for a proposed clinical trial.
+
+The regulator invites the public and local governments to comment. Use the online comment form linked from the DIR 232 invitation.
+
+The form asks for a name and email. The regulator will withhold identifying details and include de-identified summaries in the final plan.
+
+Checked 1 January 2027. The invitation and public form confirm the deadline. Only public guidance was reviewed.
+
+[Official page](<https://consultations.health.gov.au/ogtr/dir-232-consultation/>) · [Public response form](<https://consultations.health.gov.au/ogtr/dir-232-consultation/consultation/>)
+
+##### Public comments on cotton application DIR 228
+
+**Published cutoff 27 January 2027.** No closing hour or time zone is stated. Opened 2 December 2026.
+
+**Office of the Gene Technology Regulator**
+
+Comment on the regulator’s draft assessment of health and environmental risks for a proposed commercial release of cotton.
+
+The regulator invites the public and local governments to comment. Use the online comment form linked from the DIR 228 invitation.
+
+The form asks for a name and email. The regulator will withhold identifying details and include de-identified summaries in the final plan.
+
+Checked 1 January 2027. The invitation and public form confirm the deadline. Only public guidance was reviewed.
+
+[Official page](<https://consultations.health.gov.au/ogtr/dir-228-consultation/>) · [Public response form](<https://consultations.health.gov.au/ogtr/dir-228-consultation/consultation/>)
+
+##### Public comments on canola application DIR 226
+
+**Published cutoff 27 January 2027.** No closing hour or time zone is stated. Opened 7 December 2026.
+
+**Office of the Gene Technology Regulator**
+
+Comment on the regulator’s draft assessment of health and environmental risks for a proposed commercial release of canola.
+
+The regulator invites the public and local governments to comment. Use the online comment form linked from the DIR 226 invitation.
+
+The form asks for a name and email. The regulator will withhold identifying details and include de-identified summaries in the final plan.
+
+Checked 1 January 2027. The invitation and public form confirm the deadline. Only public guidance was reviewed.
+
+[Official page](<https://consultations.health.gov.au/ogtr/dir-226-consultation/>) · [Public response form](<https://consultations.health.gov.au/ogtr/dir-226-consultation/consultation/>)
+
+##### Proposed default prescribing of PBS biosimilars
+
+**Published cutoff 31 January 2027.** The department extended the paper’s 17 January deadline to 31 January. No closing hour or time zone is stated. Opened 1 December 2026.
+
+**Department of Health, Disability and Ageing**
+
+Comment on barriers, impacts and safeguards for people starting a biological medicine under the Pharmaceutical Benefits Scheme.
+
+The public, carers, health workers, community groups, agencies and industry can respond. Choose the survey or a written submission through the online form. Address any or all of the questions.
+
+Send confidential material separately to pbsbiosimilars@health.gov.au marked “in confidence”. The department applies its privacy policy to personal information.
+
+Checked 1 January 2027. The invitation and public form confirm the deadline. Only public guidance was reviewed.
+
+[Official page](<https://consultations.health.gov.au/technology-assessment-access-division/options-to-increase-appropriate-biosimilar-use/>) · [Public response form](<https://consultations.health.gov.au/technology-assessment-access-division/options-to-increase-appropriate-biosimilar-use/consultation/>) · [Consultation paper, page 7](<https://consultations.health.gov.au/technology-assessment-access-division/options-to-increase-appropriate-biosimilar-use/user_uploads/consultation-paper-december-2026-1.pdf>)
+
+##### Child return proceedings and the grave risk exception
+
+**Published cutoff 3 February 2027.** No closing hour or time zone is stated. Opened 7 December 2026.
+
+**Attorney-General's Department**
+
+Review proposed changes covering family violence, separation, protective measures and what information courts receive in international child return cases.
+
+The department seeks views from people with lived experience, court and legal professionals, service providers, agencies, researchers and advocates. Read the exposure draft and submit through the online form linked from the invitation.
+
+Choose whether to allow publication. Consent can include your supplied name or organisation and response. De-identified aggregate results may appear either way.
+
+Checked 30 December 2026. The invitation confirms the contribution window. Only public guidance was checked.
+
+[Official page](<https://consultations.ag.gov.au/international-relations/family-law-child-abduction-convention/>) · [Publication consent](<https://consultations.ag.gov.au/international-relations/family-law-child-abduction-convention/consultation/>)
+
+##### National Medicines Record
+
+**Published cutoff 5 February 2027.** No closing hour or time zone is stated. Opened 11 December 2026.
+
+**Department of Health, Disability and Ageing and Australian Digital Health Agency**
+
+Help define the medicines information people need, who can access it and how to keep it accurate and useful.
+
+Patients, carers, clinicians, organisations and others interested in medicines safety can respond. Use the online questions or email NMR@health.gov.au. Ask for any extension before the deadline. Interviews have a separate expression of interest.
+
+The form requires privacy acknowledgement. Responses can go to the Agency. Publication and naming require consent. Published responses are accessible overseas.
+
+The form mentions anonymity but also says personal details are required. Check before relying on anonymous submission.
+
+Checked 30 December 2026. The invitation confirms the contribution window. Only public guidance was checked.
+
+[Official page](<https://consultations.health.gov.au/medicare-benefits-and-digital-health-division/national-medicines-record/>) · [Response privacy statement](<https://consultations.health.gov.au/medicare-benefits-and-digital-health-division/national-medicines-record/consultation/>) · [Twinkle 07 · Health](<https://p4a.xyz/pages/twinkle-health.html>)
+
+##### NDIS evidence on chiropractic, osteopathy and play therapy
+
+**Published cutoff 7 February 2027 at 11:59 pm AEDT.** The invitation states 11:59 pm AEDT. Opened 17 December 2026.
+
+**NDIS Evidence Advisory Committee, Department of Health, Disability and Ageing**
+
+Give evidence on the benefits, risks and value of these supports to inform advice on NDIS funding.
+
+Participants, carers, families, providers, researchers and others with relevant experience can respond. Use the survey, book an Auslan interview or request a secure video link. Email Easy Read or written responses to disabilityevidence@health.gov.au using the published questions.
+
+Individuals giving written evidence should complete the privacy notice. Organisations must omit personal identifiers. The department may share de-identified material with researchers and publish summaries.
+
+Checked 30 December 2026. The invitation confirms the contribution window. Only public guidance was checked.
+
+[Official page](<https://consultations.health.gov.au/evidence-advisory-committee-eac/december2026/>) · [Privacy notice](<https://consultations.health.gov.au/evidence-advisory-committee-eac/december2026/user_uploads/privacy-notice-eac-public-consultation-2026-2027-fillable.pdf>) · [Twinkle 34 · NDIS](<https://p4a.xyz/pages/twinkle-ndis-scams.html>)
+
+##### Identity verification services statutory reviews
+
+**Published cutoff 15 February 2027.** No closing hour or time zone is stated. Opened 18 December 2026.
+
+**Attorney-General's Department**
+
+Describe experiences of identity checks and comment on privacy, safeguards, penalties and how the law works in practice.
+
+Members of the public, businesses, government and industry may contribute. Use the online submission form or email IVSActReviews@ag.gov.au. Address either review under the published terms.
+
+The form allows pseudonyms or anonymity. Email identifies the sender. Choose whether to allow publication. Responses may go to the reviewer and agencies. De-identified summaries may be published.
+
+Checked 30 December 2026. The invitation confirms the contribution window. Only public guidance was checked.
+
+[Official page](<https://consultations.ag.gov.au/national-security/statutory-reviews-of-the-ivs-act/>) · [Terms of reference](<https://www.ag.gov.au/national-security/publications/terms-reference-identity-verification-services-act-2023-reviews>) · [Privacy notice](<https://consultations.ag.gov.au/national-security/statutory-reviews-of-the-ivs-act/user_uploads/pcn-ivs-act-reviews.pdf>) · [Publication consent](<https://consultations.ag.gov.au/national-security/statutory-reviews-of-the-ivs-act/consultation/>) · [Sovereignty Stack](<https://p4a.xyz/pages/sovereignty-stack.html>)
+
+##### Register interest in the future of in-home aged care
+
+**Published cutoff 31 March 2027.** No closing hour or time zone is stated. Opened 16 December 2026.
+
+**Department of Health, Disability and Ageing**
+
+Help shape access to care at home and how services for older people work together.
+
+Anyone in Australia can register free of charge, including older people, families, carers, workers, providers and advocates. Register online for updates and local workshops. Initial consultation is planned for late January 2027. Individual workshop dates are unconfirmed.
+
+The form requires full name, email and postcode. It also asks about access needs. The department uses the information for follow-up under its privacy policy.
+
+Checked 1 January 2027. The invitation and public form confirm the deadline. Only public guidance was reviewed.
+
+[Official page](<https://consultations.health.gov.au/home-support-and-assessment-branch/chsp-consultation-registration/>) · [Registration form](<https://consultations.health.gov.au/home-support-and-assessment-branch/chsp-consultation-registration/consultation/>) · [Consultation overview](<https://consultations.health.gov.au/ageing-and-aged-care/in-home-aged-care-consultations/>)
+
+#### Tasmania source notes
+
+##### Wild platypus research permit comments
+
+**Timing unconfirmed.** The invitation says 4 January without a year. General instructions say before close of business without a numeric hour or time zone. Opening date unverified.
+
+**Scientific Research Permits, Department of Natural Resources and Environment Tasmania**
+
+Comment on the relevance, methods and ecological sustainability of the proposed study of wild platypus health and habitat use.
+
+Community members can comment. Animal ethics committees assess welfare concerns. Email Scientific.Permits@nre.tas.gov.au with your name and contact details. The department also lists post and fax.
+
+Name and contact details are required. Publication and confidentiality arrangements were not stated.
+
+Confirm the year for 4 January and the treatment of individual responses.
+
+Checked 1 January 2027. The department lists this call as open. The 21 December 2026 notice omits the closing year.
+
+[Official page](<https://nre.tas.gov.au/wildlife-management/forms-permits-and-fees/scientific-permits-for-fauna/scientific-permits-(fauna)-applications-for-public-comment/platypus-(ornithorhynchus-anatinus)>) · [Public comments on fauna permit applications](<https://nre.tas.gov.au/wildlife-management/forms-permits-and-fees/scientific-permits-for-fauna/scientific-permits-(fauna)-applications-for-public-comment>)
+
+##### Tasmanian wedge-tailed eagle research permit comments
+
+**Published cutoff 13 January 2027.** Comments must arrive before close of business. No hour or time zone is stated. Opening date unverified.
+
+**Scientific Research Permits, Department of Natural Resources and Environment Tasmania**
+
+Comment on the relevance, methods and ecological sustainability of the University of Tasmania proposal to study breeding behaviour by monitoring eagle nests.
+
+Community members can comment. Animal ethics committees assess welfare concerns. Email Scientific.Permits@nre.tas.gov.au with your name and contact details. The department also lists post and fax.
+
+Name and contact details are required. Publication and confidentiality arrangements were not stated.
+
+Public disclosure of individual comments is unclear.
+
+Checked 1 January 2027. The individual notice and department listing agree on the date. Neither supplies an opening date.
+
+[Official page](<https://nre.tas.gov.au/wildlife-management/forms-permits-and-fees/scientific-permits-for-fauna/scientific-permits-(fauna)-applications-for-public-comment/tasmanian-wedge-tailed-eagle-(aquila-audax-fleayi)>) · [Public comments on fauna permit applications](<https://nre.tas.gov.au/wildlife-management/forms-permits-and-fees/scientific-permits-for-fauna/scientific-permits-(fauna)-applications-for-public-comment>)
+
+##### Animal welfare regulations for livestock processors
+
+**Consultation paused.** The department has paused consultation. Revised dates have not been published. Opening date unverified.
+
+**Department of Natural Resources and Environment Tasmania**
+
+Review the proposal to make voluntary animal handling guidelines enforceable at Tasmanian livestock processing premises.
+
+Public input is invited when the round resumes. The proposal covers processing premises, excluding farms, transport and home slaughter. Wait for the revised notice. The usual instructions describe an online form or a written response in Word or a similar format.
+
+Names and submissions are generally public. Specify any material you want withheld and explain why. Information access laws may apply.
+
+Checked 1 January 2027. The specific notice dated 24 December pauses the consultation over the holiday period, despite older open wording.
+
+[Official page](<https://nre.tas.gov.au/biosecurity-tasmania/tasmanian-livestock-processing-taskforce/animal-welfare-(livestock-processing)-regulations-consultation>)
+
+#### New South Wales source notes
+
+##### Digitally generated electoral material policy
+
+**Conflicting dates. The commission index gives 11 January 2027 at 5 pm.** The commission index says Monday 11 January 2027 at 5 pm. The detail page prints 2026, before opening. No time zone is given. Check before relying on the date. Opened 9 December 2026.
+
+**NSW Electoral Commission**
+
+Comment on how the commission should enforce the new rules on misleading digital depictions and labelling of AI-generated election material. The legislation itself is outside scope.
+
+Voters, political participants, community groups and other stakeholders may respond. Use the interim feedback email link on the invitation. The commission expects the feedback form back on 4 January 2027.
+
+Give your name, email and any organisation and role. Anonymous input is generally refused. Publication may identify organisations and representatives or an individual by initial and surname. Confidential input may be quoted without identifiers.
+
+The two official pages disagree on the year. The form is temporarily unavailable and the email address was masked in the retrieved copy.
+
+Checked 1 January 2027. The current consultation index gives the year used here. The specific notice last updated 31 December reports the form outage and alternative email route.
+
+[Official page](<https://elections.nsw.gov.au/integrity-and-regulation/consultation/have-your-say-on-the-regulation-of-digitally-generated-electoral-material-policy>) · [Current consultations](<https://elections.nsw.gov.au/integrity-and-regulation/consultation>) · [Consultation privacy notice](<https://elections.nsw.gov.au/about-us/privacy/privacy-collection-notices/consultations>) · [Twinkle 49 · AI futures](<https://p4a.xyz/pages/twinkle-ai-pdoom.html>)
+
+##### Data centre electricity infrastructure guidelines
+
+**Published cutoff 25 January 2027 at 5 pm AEDT.** NSW Energy specifies 5 pm AEDT. Opened 23 December 2026.
+
+**NSW Department of Climate Change, Energy, the Environment and Water**
+
+Comment on proposed electricity connection and compliance rules for data centres, including renewable energy, firming, demand flexibility and costs to other customers.
+
+The public, councils, industry and consumer groups may respond. Email network.economicpolicy@dcceew.nsw.gov.au. The agency also lists an information webinar on 15 January 2027.
+
+Feedback will inform the final guidelines. Publication and confidentiality terms for this round are unclear.
+
+The invitation does not state how individual responses will be published.
+
+Checked 30 December 2026. The two official pages agree on the submission window. The older submissions on the energy page belong to a separate round.
+
+[Official page](<https://www.nsw.gov.au/have-your-say/data-centres-electricity-infrastructure>) · [NSW Energy consultation](<https://www.energy.nsw.gov.au/nsw-plans-and-progress/regulation-and-policy/public-consultations/data-centres>) · [Twinkle 06: Power bills](<https://p4a.xyz/pages/twinkle-power.html>)
+
+##### Threatened species determinations for five NSW plants
+
+**Published cutoff 12 March 2027 at 5 pm.** The invitation gives 5 pm without a time zone. Opened 18 December 2026.
+
+**NSW Threatened Species Scientific Committee**
+
+Comment on proposed endangered listings for Patersonia rosea, Anetholea anisata, Xerochrysum berarngutta and Grevillea juniperina subsp. juniperina, and a critically endangered listing for Grevillea molyneuxii.
+
+Anyone may comment or provide relevant information. Sign your submission and provide a return address. Use Word or PDF for email. Email scientific.committee@dcceew.nsw.gov.au or post to the committee at Locked Bag 5022, Parramatta NSW 2124.
+
+The committee requires a signature and return address. Publication and confidentiality terms are unclear.
+
+The invitation does not state how individual responses will be published.
+
+Checked 30 December 2026. The official invitation and committee list match on the five proposals and their exhibition period.
+
+[Official page](<https://www.nsw.gov.au/have-your-say/threatened-species-determinations-18-dec-2026>) · [NSW Scientific Committee guidance](<https://www.environment.nsw.gov.au/topics/animals-and-plants/threatened-species/nsw-threatened-species-scientific-committee/determinations/preliminary-determinations>)
+
+##### Statutory review of the RSL NSW Act 2018
+
+**Published cutoff 31 March 2027.** The paper says close of business without a clock time or time zone. Opened 20 December 2026.
+
+**NSW Department of Communities and Justice**
+
+Assess whether the Act still serves its objectives and suggest changes for the review report to the Minister for Veterans.
+
+Interested stakeholders may contribute. No membership restriction was stated. Email rslnswactreview@dcj.nsw.gov.au. Address the consultation questions or any aspect of the Act.
+
+DCJ plans to publish submissions online and encourages named responses. State when submitting if you do not want publication.
+
+Checked 30 December 2026. The submission period starts on 20 December. The paper predates that window.
+
+[Official page](<https://www.nsw.gov.au/have-your-say/review-of-rsl-nsw-act-2018>) · [Consultation paper, page 5](<https://www.nsw.gov.au/sites/default/files/noindex/2026-12/tab-a1-final-consultation-paper-for-statutory-review-of-rsl-nsw-act-2018-002_0.pdf>)
+
+#### Victoria source notes
+
+##### Vegetation management rules near powerlines
+
+**Published cutoff 1 March 2027 at 12 pm.** The invitation specifies midday without a time zone. Opening date unverified.
+
+**Energy Safe Victoria**
+
+Review draft electrical safety rules for non-electrical workers managing vegetation near overhead lines. Comment on clearances, equipment and practical impacts.
+
+Workers, supervisors and managers are particularly encouraged to respond. Email consultation@energysafe.vic.gov.au or use the linked survey. Online briefings are listed for 1 February at 7 pm and 4 February at 4 pm without a time zone.
+
+Written submissions will be published unless you request confidentiality for all or part. Process questions and answers will appear without names. Survey collection terms were not verified.
+
+Separate survey privacy terms were not verified.
+
+Checked 1 January 2027. The regulator publishes a written submission deadline. The information sessions are separate.
+
+[Official page](<https://www.energysafe.vic.gov.au/about-us/regulatory-framework/consultations/vegetation-management-rules-consultation>)
+
+##### Name a place in Victoria
+
+**Standing route.** The project timeline lists nominations as ongoing. Opened 23 July 2024.
+
+**Geographic Names Victoria, Department of Transport and Planning**
+
+Suggest someone whose contribution to a Victorian community could be honoured in the name of a road, park or other place. Suitable names go to local councils for consideration.
+
+Victorians can suggest a person with a lasting local legacy. Naming a place after a living person requires a Registrar exemption. First Peoples naming involves the Traditional Owner Corporation and next of kin. Use the Get started form under Participate. No account is required. Describe the person's life, local ties and contribution. You can propose a name before the family agrees, but the council needs that agreement before using it.
+
+The form requires contact details and acknowledgement of the privacy notice. Get consent before sharing family contacts. Details may go to naming authorities, other agencies and service providers. Approved names appear in the Gazette and VICNAMES, with biographical information recorded in VICNAMES.
+
+Checked 1 January 2027. The project timeline dates the start of nominations. The Get started form is open. The earlier round 1 form is closed.
+
+[Official page](<https://engage.vic.gov.au/name-a-place>) · [Participation options](<https://engage.vic.gov.au/project/name-a-place/participate>) · [Get started nomination form](<https://engage.vic.gov.au/project/name-a-place/survey/6623>) · [Privacy collection notice](<https://engage.vic.gov.au/project/name-a-place/page/pcn-2024>)
+
+#### South Australia source notes
+
+##### Whyalla Jenkins subdivision native vegetation clearance
+
+**Published cutoff 21 January 2027.** The invitation gives a date without a closing hour or time zone. Opening date unverified.
+
+**Native Vegetation Council, South Australia**
+
+Comment on the proposed clearance of native vegetation for the Robinson Street subdivision.
+
+Anyone may comment in writing. Answer the questions relevant to you. Name the application in the submission form. Email nvc@sa.gov.au or post it to Native Vegetation Branch, GPO Box 1047, Adelaide SA 5001. Late comments may be disregarded.
+
+The Council sees your full response. The applicant or public may receive excerpts or the full text on request, with personal information withheld. You can request anonymity.
+
+Checked 30 December 2026. The current invitation table and submission form confirm the deadline and participation rules. The linked report was available. The standard consultation length does not establish an opening date.
+
+[Official page](<https://www.environment.sa.gov.au/topics/native-vegetation/have-your-say-and-report-concerns/native-vegetation-consultations>) · [Written submission form](<https://cdn.environment.sa.gov.au/environment/docs/Native-vegetation-submission-form.docx>) · [Robinson Street assessment report](<https://cdn.environment.sa.gov.au/environment/docs/Native-Veg/DEW_Native-Vegetation-Consultation_Robinson-St-Whyalla-Jenkins-NVC-Assessment-Report-V1.1.pdf>)
+
+##### Playford Alive East Aboriginal heritage authorisations
+
+**Published cutoff 14 February 2027.** The invitation gives a date without a closing hour or time zone. Opening date unverified.
+
+**Minister for Aboriginal Affairs, through Aboriginal Affairs and Reconciliation, Attorney-General's Department**
+
+Advise the Minister on heritage impacts, safeguards and conditions for Renewal SA’s development, including proposed relocation and management of Aboriginal heritage.
+
+Traditional Owners and interested Aboriginal parties concerned with heritage in the Playford area. Participation does not imply consent. Send views to AAR.HeritageSubmissions@sa.gov.au or Aboriginal Affairs and Reconciliation (AAR), GPO Box 464, Adelaide SA 5001. The department also mentions a community meeting without a verified date.
+
+The applicant, State Aboriginal Heritage Committee and Minister may see submissions. Discuss confidential cultural information with AAR. Fairness to the applicant may require disclosure.
+
+The opening year and meeting date were not confirmed. Use the written contacts because the telephone numbers differ.
+
+Checked 30 December 2026. YourSAy marks the consultation open. Its opening label gives 22 December without a year. The department and information pack agree on the deadline and written routes. Telephone details differ across pages.
+
+[Official page](<https://yoursay.sa.gov.au/playford-alive-east>) · [Attorney-General’s Department application list](<https://www.agd.sa.gov.au/aboriginal-affairs-and-reconciliation/aboriginal-heritage/current-applications-under-the-aboriginal-heritage-act-1988>) · [Playford Alive East consultation pack](<https://www.agd.sa.gov.au/documents/aar/current-applications-under-the-aha-1988/AAR-Consultation-Information-Pack_Playford-Alive-East.pdf>)
+
+#### Western Australia source notes
+
+##### Electricity Networks Access Code amendments
+
+**Published cutoff 10 February 2027 at 5 pm AWST.** The public invitation and consultation paper give the same time. Opening date unverified.
+
+**Energy Policy WA, Department of Energy and Economic Diversification**
+
+Comment on capital charges, interim network pricing for 2027-28 and passing financing savings on to network users.
+
+Public feedback is invited. No membership requirement is stated. Email EPWA-info@deed.wa.gov.au or post to Energy Policy WA, PO Box Z5044, St Georges Terrace, Perth WA 6831.
+
+Submissions may be published. Mark confidential material and separate it where possible. Freedom of information obligations still apply.
+
+Checked 1 January 2027. The page update date does not establish when submissions opened.
+
+[Official page](<https://www.wa.gov.au/government/document-collections/electricity-networks-access-code-amendments-consultation-now-open>) · [Access Code consultation paper, section 1.3](<https://www.wa.gov.au/system/files/2026-12/electricitynetworksaccesscode2004_amendments_capitalchargesscheme_consultationdraft_15december2026_0.pdf>) · [Twinkle 06 · Power bills](<https://p4a.xyz/pages/twinkle-power.html>)
+
+##### Western Australian Residential Design Codes review
+
+**Published cutoff 26 February 2027 at 5 pm AWST.** Late submissions may be disregarded. Opened 24 October 2026.
+
+**Western Australian Planning Commission**
+
+Comment on the draft housing design rules and guidance, including subdivision, density, infill, apartments and simpler assessment.
+
+Community members, local governments, industry and other stakeholders may respond. Use the short or detailed online feedback form. Attach written comments through the form or post to Western Australian Planning Commission, Locked Bag 2506, Perth WA 6001.
+
+The forms collect personal information. The Commission receives individual details confidentially and a summary of themes. Its FAQ says individual submissions and contact details will remain unpublished.
+
+Checked 1 January 2027. This statewide consultation is separate from local council feedback and the subdivision policy repeal.
+
+[Official page](<https://haveyoursay.dplh.wa.gov.au/r-codes-review>) · [State announcement](<https://www.wa.gov.au/government/announcements/draft-residential-design-codes-open-consultation>) · [Review questions and answers](<https://haveyoursay.dplh.wa.gov.au/r-codes-review/widgets/495929/faqs>) · [Short form](<https://haveyoursay.dplh.wa.gov.au/r-codes-review/surveys/r-codes-review-online-feedback-form>) · [Detailed form](<https://haveyoursay.dplh.wa.gov.au/r-codes-review/surveys/r-codes-review-online-feedback-form1>) · [Twinkle 05 · Housing](<https://p4a.xyz/pages/twinkle-housing.html>)
+
+##### Proposed repeal of residential subdivision policy 2.2
+
+**Published cutoff 26 February 2027 at 5 pm AWST.** The project publishes the full consultation period. Opened 24 October 2026.
+
+**Department of Planning, Lands and Heritage and Western Australian Planning Commission**
+
+Identify requirements missed or duplicated when transferring residential subdivision provisions into the draft subdivision policy and Residential Design Codes.
+
+Stakeholders may comment on the transfer of provisions and proposed repeal. Broader changes to policy wording are outside scope. Check the explanatory notes and draft policies. Respond through the separate online feedback form.
+
+Completing the form consents to collection of personal information for feedback. You can agree to receive the outcome.
+
+Further disclosure and publication conditions could not be verified from the collection notice.
+
+Checked 1 January 2027. This invitation has its own form and scope alongside the design codes review.
+
+[Official page](<https://haveyoursay.dplh.wa.gov.au/op2-2repeal>) · [Subdivision policy feedback form](<https://haveyoursay.dplh.wa.gov.au/op2-2repeal/surveys/feedbackform1>) · [Policy repeal questions and answers](<https://haveyoursay.dplh.wa.gov.au/op2-2repeal/widgets/498292/faqs>) · [Collection notice](<https://haveyoursay.dplh.wa.gov.au/109726/widgets/498290/documents/335082>) · [Housing simulations](<https://p4a.xyz/pages/housing-simulations.html>)
+
+#### Quilpie Shire source notes
+
+##### Quilpie proposed local and subordinate laws
+
+**Published cutoff 19 February 2027 before 5 pm.** Council asks to receive submissions before 5 pm and gives no time zone. Opened 18 December 2026.
+
+**Quilpie Shire Council**
+
+Comment on administration, animal management, community and environmental protection, council facilities and roads. The council also lists its competition review.
+
+Anyone may support or object in writing. State your grounds and supporting facts. Email admin@quilpie.qld.gov.au, post to PO Box 57, Quilpie Qld 4480 or deliver to 50 Brolga Street, Quilpie.
+
+The invitation gives no specific publication or confidentiality rules. Avoid unnecessary personal details.
+
+No specific disclosure policy was verified. The general privacy page was inaccessible.
+
+Checked 1 January 2027. Council gives the consultation opening separately from its 15 December resolution.
+
+[Official page](<https://www.quilpie.qld.gov.au/Council/Local-Laws/Public-Consultation-on-Proposed-New-Local-Laws>) · [Council consultation notice](<https://www.quilpie.qld.gov.au/News-Events/News/Public-Consultation-on-Proposed-New-Local-Laws>)
+
+### 1 January delivery receipts
+
+The 30 December [markup maintenance deployment](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/actions/runs/52698640728) initially returned HTTP 503 for one Dubbo page. On 1 January a fresh check returned HTTP 200 and the exact expected 7,312 bytes. That completed the 2,867 HTML comparisons for commit d4c66391e4f628f242d121e23dffecfd1f7cde2e. The original failure remains in the private audit.
+
+The 52 factual releases passed 468 local checks and their own Pages workflows. All 185 public file checks matched the expected raw bytes. The final factual build was 29,996,320 bytes. The table excludes this later documentation commit. The stylesheet and both fonts matched their expected byte counts, hashes and MIME types before and after publication. Both fonts permitted the Pages origin. The navigation configuration points to this workspace.
+
+The provider URLs can change. Static verification does not establish interactive acceptance. Cloud browser review remains outstanding for selectors, filtering, archive navigation, desktop and mobile layouts, font rendering and keyboard interaction.
+
+| Change | Commit | Pages | HTTP files | Site bytes | Verified UTC |
+| --- | --- | --- | ---: | ---: | --- |
+| Update participation details for Mitchell's rainforest snail preliminary determination | [2e66a30d5016](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/commit/2e66a30d501683a9d64020ccd7207000c8ccc67e) | [Passed](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/actions/runs/53102722669) | 2 | 29,896,859 | 2027-01-01 06:49:14 |
+| Confirm Redland’s 20 January meeting and Monday application rule | [5d7a73e7ad9e](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/commit/5d7a73e7ad9e14f728d729d218c5f580aeb7d9bd) | [Passed](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/actions/runs/53102998628) | 1 | 29,896,697 | 2027-01-01 06:51:38 |
+| Confirm Queensland draft criminal procedure Bill submission window and privacy options | [1326969fbdf1](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/commit/1326969fbdf1c1b80e348e35f4fb720126589f29) | [Passed](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/actions/runs/53103250209) | 2 | 29,896,920 | 2027-01-01 06:54:17 |
+| Add Freshwater crayfish research permit comments | [6a8446ba1d4e](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/commit/6a8446ba1d4eb0ead53f5ea549ce86e089c03e17) | [Passed](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/actions/runs/53103525200) | 5 | 29,906,453 | 2027-01-01 06:56:41 |
+| Add Mildura 2027-28 budget priorities | [6b02ce16e478](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/commit/6b02ce16e478e21565e249615a61cab5c49dbf3a) | [Passed](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/actions/runs/53103755956) | 5 | 29,914,701 | 2027-01-01 06:59:06 |
+| Confirm the Singleton venue for the NSW firearms hearing | [b6e1ae057ff1](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/commit/b6e1ae057ff184798ef27224dbea63cb60dfa382) | [Passed](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/actions/runs/53104013497) | 2 | 29,914,707 | 2027-01-01 07:01:54 |
+| Flag uncertain acceptance for Northern Territory local government learning and development framework | [bb46d3166209](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/commit/bb46d3166209b7830f9fab6d98d0e7d2180c8f51) | [Passed](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/actions/runs/53104309747) | 2 | 29,915,506 | 2027-01-01 07:04:18 |
+| Archive the closed round for Parks of Western and Central Kangaroo Island management plan draft amendment | [7c328a01356d](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/commit/7c328a01356d98ca6afb1453380f514adb0d30bb) | [Passed](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/actions/runs/53104562749) | 4 | 29,915,472 | 2027-01-01 07:07:19 |
+| Flag uncertain acceptance for Davies Road subdivision native-vegetation clearance comments | [7f3a5ef0412d](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/commit/7f3a5ef0412d240dca293b39813ec38113b8f057) | [Passed](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/actions/runs/53104870590) | 2 | 29,915,486 | 2027-01-01 07:09:57 |
+| Flag uncertain acceptance for Davies Road dwelling native-vegetation clearance comments | [85703bd21002](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/commit/85703bd21002ba775178d9eb080860a90cd3be2d) | [Passed](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/actions/runs/53105153275) | 2 | 29,915,500 | 2027-01-01 07:12:39 |
+| Flag uncertain acceptance for Cool It community tree nominations | [fd9997bf357f](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/commit/fd9997bf357ff04573dc3e7f6670bf85dc8f2c16) | [Passed](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/actions/runs/53105438081) | 3 | 29,915,809 | 2027-01-01 07:15:03 |
+| Flag uncertain acceptance for Council website review | [29982ad8f69d](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/commit/29982ad8f69d4a369ac6fdc082ab6f88805793f0) | [Passed](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/actions/runs/53105700813) | 3 | 29,915,805 | 2027-01-01 07:17:26 |
+| Flag uncertain acceptance for Bunbury Regional Art Gallery: community and participant feedback | [e1d69bc8f701](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/commit/e1d69bc8f701b370b9b6f38d708565a7a7e37bc2) | [Passed](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/actions/runs/53105949427) | 3 | 29,916,348 | 2027-01-01 07:20:04 |
+| Flag uncertain acceptance for Withers Community Library: extended-hours trial feedback | [da24fb58dad0](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/commit/da24fb58dad065ec1eba527ab5b2742c5ad36295) | [Passed](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/actions/runs/53106235561) | 3 | 29,916,747 | 2027-01-01 07:22:45 |
+| Archive the closed round for Help Shape Bunbury's Reconciliation Journey | [25c168e0486f](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/commit/25c168e0486f6f5f661829254618cb08c214075a) | [Passed](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/actions/runs/53106512008) | 4 | 29,918,497 | 2027-01-01 07:25:25 |
+| Archive the closed round for Victorian EPA contaminated groundwater guidance update | [588bdc2c3797](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/commit/588bdc2c37974e25db48cd1dadb6f311e22d860d) | [Passed](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/actions/runs/53106792076) | 4 | 29,917,430 | 2027-01-01 07:28:07 |
+| Archive the contribution round for Royal Commission into Artificial Intelligence - Scoping Paper | [df3ba64d0c0a](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/commit/df3ba64d0c0ad00ec6c84edd583b651025540c2f) | [Passed](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/actions/runs/53107071068) | 4 | 29,917,567 | 2027-01-01 07:30:54 |
+| Flag uncertain acceptance for The Wave rail stages 1 and 2 draft environmental report | [8c5f2d395a16](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/commit/8c5f2d395a162312cc5f09dcde12da1219736a93) | [Passed](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/actions/runs/53107363565) | 2 | 29,918,426 | 2027-01-01 07:33:33 |
+| Archive the contribution round for Woollahra Station Activation environmental review | [d272ac00e78c](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/commit/d272ac00e78cc3264a544129974b574dac13563f) | [Passed](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/actions/runs/53107640152) | 4 | 29,918,137 | 2027-01-01 07:35:57 |
+| Flag uncertain acceptance for Electric Vehicles Revenue Arrangements Regulation consultation | [580fbca31bb2](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/commit/580fbca31bb29761ac198df5b7fe566808343579) | [Passed](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/actions/runs/53107889278) | 2 | 29,918,503 | 2027-01-01 07:38:20 |
+| Flag uncertain acceptance for Bowhill centre-pivot native-vegetation clearance comments | [bce03683acb2](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/commit/bce03683acb2e3a14c6381cdd9c88d5f9fd1005c) | [Passed](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/actions/runs/53108122170) | 2 | 29,918,845 | 2027-01-01 07:40:58 |
+| Update participation details for Benchmark Reserve Capacity Prices procedure change CEPC_2026_01 | [f557b08fec59](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/commit/f557b08fec5929712028cf1a619525f1e31d8120) | [Passed](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/actions/runs/53108396590) | 2 | 29,918,765 | 2027-01-01 07:43:37 |
+| Update participation details for Tasmanian not-for-profit incorporated associations law review | [a0ddad7b4e81](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/commit/a0ddad7b4e81146342e307f1e0bdc78414258595) | [Passed](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/actions/runs/53108655950) | 3 | 29,919,681 | 2027-01-01 07:46:01 |
+| Correct the SA Parliament committee directory link | [6415d4427e23](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/commit/6415d4427e2379d419bc2ed492b1f1cad958a44b) | [Passed](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/actions/runs/53108899359) | 1 | 29,919,683 | 2027-01-01 07:48:22 |
+| Add consultation on proposed gene technology licence charges | [ac5a8339c41b](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/commit/ac5a8339c41bea9caf30b04e555dd78841ecaa09) | [Passed](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/actions/runs/53109133670) | 5 | 29,927,987 | 2027-01-01 07:51:01 |
+| Add AI Royal Commission Stage 1 on society and public services | [8c4e31397306](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/commit/8c4e313973065a6acf354a3a83106482b5b392af) | [Passed](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/actions/runs/53109406992) | 5 | 29,939,566 | 2027-01-01 07:53:42 |
+| Add Queensland Law Society Professional Standards Scheme | [d768b9eada6f](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/commit/d768b9eada6ff2ac27b51cb8450d23d0a2368465) | [Passed](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/actions/runs/53109663220) | 5 | 29,948,420 | 2027-01-01 07:56:06 |
+| Add South Australian Bar Association Professional Standards Scheme | [e4ab54c7c02c](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/commit/e4ab54c7c02cfbca3b61aad80f4edcbb3d1ee0e4) | [Passed](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/actions/runs/53109902281) | 5 | 29,957,350 | 2027-01-01 07:59:03 |
+| Add Law Society of South Australia Professional Standards Scheme | [251401f8837d](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/commit/251401f8837d459d9767faf468615f30bd038a8c) | [Passed](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/actions/runs/53110190795) | 5 | 29,966,188 | 2027-01-01 08:01:43 |
+| Archive the contribution round for Rowes Bay to Pallarenda draft Shoreline Erosion Management Plan | [6751b313b57a](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/commit/6751b313b57affabb1ccce589ce1cedd014d0ca5) | [Passed](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/actions/runs/53110510411) | 6 | 29,973,505 | 2027-01-01 08:04:40 |
+| Archive the contribution round for Business and property-owner CBD visioning session | [c97ee1e39097](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/commit/c97ee1e3909701b3e99eab783e714d08d0db1e67) | [Passed](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/actions/runs/53110802868) | 6 | 29,980,980 | 2027-01-01 08:07:11 |
+| Archive the contribution round for Community CBD visioning session | [f425099d4e9c](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/commit/f425099d4e9c7037a1f3d1f70c4d1a14f2cec29e) | [Passed](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/actions/runs/53111068208) | 4 | 29,981,078 | 2027-01-01 08:09:56 |
+| Flag uncertain acceptance for Help redesign Ernie Organ Park | [69b64bbcdb46](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/commit/69b64bbcdb46eaa7c03680644179a40722352e69) | [Passed](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/actions/runs/53111353652) | 3 | 29,981,597 | 2027-01-01 08:12:25 |
+| Flag uncertain acceptance for Thomas Jack Park Precinct: propose community activities | [9b673b0972bf](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/commit/9b673b0972bfbdc7d1b9d863bbdf8329d242ab51) | [Passed](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/actions/runs/53111613153) | 3 | 29,981,956 | 2027-01-01 08:14:55 |
+| Archive the contribution round for Gladys Moncrieff Park Upgrade | [7cd92d1047f6](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/commit/7cd92d1047f659fbf5ce6cef567bc18310401838) | [Passed](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/actions/runs/53111885242) | 6 | 29,989,209 | 2027-01-01 08:17:43 |
+| Archive the contribution round for Runaway Bay Pump Track Upgrade | [8f2f6818bf1f](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/commit/8f2f6818bf1fc73fb04163311603dd3e4c93e016) | [Passed](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/actions/runs/53112177365) | 4 | 29,989,268 | 2027-01-01 08:20:29 |
+| Archive the contribution round for Tugun Pump Track Upgrade | [dfaf2db47160](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/commit/dfaf2db471609d0d2fd84dc14686f0a44c22b95f) | [Passed](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/actions/runs/53112472039) | 4 | 29,989,288 | 2027-01-01 08:23:15 |
+| Archive the contribution round for Southern Downs waste and recycling services survey | [13079abcbb0b](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/commit/13079abcbb0b5579106cc7f3afbcaf4845e4089f) | [Passed](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/actions/runs/53112757979) | 4 | 29,986,711 | 2027-01-01 08:26:01 |
+| Archive the contribution round for Shape the Charters Towers CBD Master Plan | [1e7f3325f741](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/commit/1e7f3325f741fc6488b340f5686f083f37a82d26) | [Passed](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/actions/runs/53113048802) | 4 | 29,986,550 | 2027-01-01 08:28:34 |
+| Archive the contribution round for Updated Draft Gold Coast Biosecurity Plan 2025-2032 | [db5b3e5031f4](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/commit/db5b3e5031f458396625d03067ac7d328dc97d03) | [Passed](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/actions/runs/53113313607) | 4 | 29,986,512 | 2027-01-01 08:31:20 |
+| Flag uncertain acceptance for Arts and Culture Strategy consultation: register interest | [35f16398467a](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/commit/35f16398467a19dd75c88a4797efdf2324e8a102) | [Passed](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/actions/runs/53113633346) | 3 | 29,985,942 | 2027-01-01 08:33:49 |
+| Archive the contribution round for Mobile Library service survey | [2693b8177792](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/commit/2693b8177792f1de7bb14f45962011a972f2a054) | [Passed](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/actions/runs/53113882280) | 6 | 29,992,916 | 2027-01-01 08:36:48 |
+| Archive the contribution round for Bushland Beach Shoreline Erosion Management Plan | [fcfb3f7de12f](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/commit/fcfb3f7de12f9fc0495d427fc3f8020b6071846e) | [Passed](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/actions/runs/53114203883) | 4 | 29,993,038 | 2027-01-01 08:39:54 |
+| Archive the contribution round for Cungulla Shoreline Erosion Management Plan review | [894731de6f3f](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/commit/894731de6f3f045182530669fa341db1dc1b44d2) | [Passed](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/actions/runs/53114507806) | 4 | 29,993,126 | 2027-01-01 08:42:19 |
+| Archive the contribution round for Toolakea Shoreline Erosion Management Plan | [c39dd456dce9](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/commit/c39dd456dce9e4423894aa7bbdcb5d4434624d6b) | [Passed](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/actions/runs/53114744852) | 4 | 29,990,490 | 2027-01-01 08:45:03 |
+| Flag uncertain acceptance for Access and Inclusion Action Plan: evaluation framework feedback | [9ad9d1834b4b](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/commit/9ad9d1834b4b2bf57424f5111fe1a42b8cd79d8b) | [Passed](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/actions/runs/53115016472) | 3 | 29,990,307 | 2027-01-01 08:47:45 |
+| Flag uncertain acceptance for Access and Inclusion Evaluation Steering Group: EOI status conflict | [1896c96e0232](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/commit/1896c96e0232f2b3617653431ae04f2d03e8921d) | [Passed](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/actions/runs/53115287878) | 3 | 29,989,880 | 2027-01-01 08:50:09 |
+| Archive the contribution round for Renewable Energy Community Benefit System Policy review | [a255e300ca3d](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/commit/a255e300ca3d7af16758f997f9a67143ef5e4b29) | [Passed](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/actions/runs/53115532358) | 6 | 29,994,401 | 2027-01-01 08:52:53 |
+| Archive the contribution round for Sydney Desalination Plant price review: written submissions | [3659690d8c21](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/commit/3659690d8c21dbb797e8c7e7bcc921bd250a5424) | [Passed](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/actions/runs/53115800459) | 4 | 29,993,823 | 2027-01-01 08:55:18 |
+| Archive the contribution round for Barron Waters / Burrawungal Park Improvement Plan | [cc3d13c4e918](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/commit/cc3d13c4e9187dc4a30274fe58aee5734c7277de) | [Passed](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/actions/runs/53116042872) | 4 | 29,995,851 | 2027-01-01 08:57:44 |
+| Update participation details for NSW threatened species preliminary determinations | [5534072eb5e6](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/commit/5534072eb5e6905468f66883c893d49b677c8d3d) | [Passed](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/actions/runs/53116274474) | 2 | 29,996,314 | 2027-01-01 09:00:13 |
+| Update participation details for 27 November threatened-species preliminary determinations | [d57cfeef02ba](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/commit/d57cfeef02ba9b9e9e3694695610eb9b20134986) | [Passed](https://github.com/auraofintelligence/p4a-xyz-committees-inquiries/actions/runs/53116541411) | 2 | 29,996,320 | 2027-01-01 09:02:38 |
+
 ## 23 December scheduled participation publications
 
 The registry contains **1,976 participation records** after this bounded official-source review. The reviewed record changes are 20 additions (19 open invitations and one uncertain lead), 18 explicitly closed contribution rounds, four corrections separating inquiry commencement from submission opening, and four post-deadline acceptance-uncertainty updates. These are record changes, not a census of accepting inquiries.
