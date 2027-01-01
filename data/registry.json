@@ -82109,9 +82109,9 @@
       "kind": "government consultation",
       "body": "Transport for NSW",
       "place": "Woollahra, New South Wales",
-      "status": "open",
+      "status": "closed",
       "purpose": "Comment on the REF for a new accessible station on the T4 Eastern Suburbs Line, including construction, access, traffic, heritage and environmental impacts.",
-      "method": "Use the official online submission form or the email/post routes on the project. Include an email or postal address for a formal response in the Submissions Report.",
+      "method": "This round has closed. Former method: Use the official online submission form or the email/post routes on the project. Include an email or postal address for a formal response in the Submissions Report.",
       "opens": "2026-12-03",
       "deadline": {
         "date": "2026-12-24",
@@ -82124,7 +82124,7 @@
       "disclosure": "The specific submission page says submissions may be public, withholding requests must be explicit, automatic email disclaimers are insufficient, anonymous summaries may be used and legal/Parliamentary disclosure can apply. The project collection notice also permits sharing with technical specialists, project consultants and DCS analysis teams.",
       "sourceUrl": "https://www.nsw.gov.au/have-your-say/woollahra-station-activation",
       "checked": "2026-12-04",
-      "verification": "The named official invitation was read through ordinary native HTTPS on 4 December 2026 after enumeration of the public NSW finder. Only this contribution round is represented; no approval, final listing, operational road change, attendance or completed event is inferred. Literal dates, times and source conflicts are preserved. Scoped 16 December deadline check: the native HTTPS 200 invitation redirects to the specific Woollahra project, which repeats 24 December as the exhibition end and midnight Thursday 24 December as the response cutoff.",
+      "verification": "30 December 2026. Transport for NSW marks consultation closed and is reviewing responses. The extended 24 December cutoff stands. No further extension was found.",
       "sources": [
         {
           "url": "https://www.nsw.gov.au/have-your-say/woollahra-station-activation",
@@ -82142,7 +82142,15 @@
           "url": "https://www.haveyoursay.nsw.gov.au/woollahra-station",
           "title": "Specific official Woollahra project invitation",
           "access": "Ordinary native HTTPS 200 on 16 December 2026",
-          "supports": "Extended public-exhibition and contribution cutoff, midnight 24 December 2026; no timezone stated"
+          "supports": "Extended public-exhibition and contribution cutoff, midnight 24 December 2026; no timezone stated",
+          "reviews": [
+            {
+              "url": "https://www.haveyoursay.nsw.gov.au/woollahra-station",
+              "title": "Official consultation status",
+              "access": "Direct HTTPS 200 on 30 December 2026",
+              "supports": "Transport for NSW marks consultation closed and is reviewing responses. The extended 24 December cutoff stands. No further extension was found."
+            }
+          ]
         }
       ],
       "parliamentary": false,
@@ -82150,8 +82158,18 @@
       "connections": [],
       "priority": 0,
       "relatedLinks": [],
-      "statusChecked": "2026-12-16",
-      "statusNote": "The specific project now gives 24 December for the exhibition and submission cutoff, extending the earlier 17 December date."
+      "statusChecked": "2026-12-30",
+      "statusHistory": [
+        {
+          "status": "open",
+          "checked": "2026-12-04",
+          "verification": "The named official invitation was read through ordinary native HTTPS on 4 December 2026 after enumeration of the public NSW finder. Only this contribution round is represented; no approval, final listing, operational road change, attendance or completed event is inferred. Literal dates, times and source conflicts are preserved. Scoped 16 December deadline check: the native HTTPS 200 invitation redirects to the specific Woollahra project, which repeats 24 December as the exhibition end and midnight Thursday 24 December as the response cutoff.",
+          "statusNote": "The specific project now gives 24 December for the exhibition and submission cutoff, extending the earlier 17 December date.",
+          "method": "Use the official online submission form or the email/post routes on the project. Include an email or postal address for a formal response in the Submissions Report.",
+          "statusChecked": "2026-12-16",
+          "reviewDetails": "The named official invitation was read through ordinary native HTTPS on 4 December 2026 after enumeration of the public NSW finder. Only this contribution round is represented; no approval, final listing, operational road change, attendance or completed event is inferred. Literal dates, times and source conflicts are preserved. Scoped 16 December deadline check: the native HTTPS 200 invitation redirects to the specific Woollahra project, which repeats 24 December as the exhibition end and midnight Thursday 24 December as the response cutoff. Checked 30 December 2026. Transport for NSW marks consultation closed and is reviewing responses. The extended 24 December cutoff stands. No further extension was found."
+        }
+      ]
     },
     {
       "id": "nsw-nesa-years11-12-draft-syllabuses-2026",
