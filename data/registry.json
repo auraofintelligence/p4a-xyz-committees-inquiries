@@ -8678,9 +8678,9 @@
       "councilId": "qld-council-4770",
       "kind": "council survey",
       "body": "Mackay Regional Council",
-      "status": "open",
+      "status": "closed",
       "purpose": "Improve Mobile Library services, stop locations and schedules based on residents experiences and needs.",
-      "method": "Complete the online survey linked on the project page. Hard-copy surveys are available on request from the Mobile Library or a library branch. The consultation runs from 9am on 1 November to 11:59pm on 30 November 2026.",
+      "method": "Original method. Complete the online survey linked on the project page. Hard-copy surveys are available on request from the Mobile Library or a library branch. The consultation runs from 9am on 1 November to 11:59pm on 30 November 2026.",
       "deadline": {
         "date": "2026-11-30",
         "time": "23:59",
@@ -8692,7 +8692,7 @@
       "disclosure": "Council says personal details are not used in survey results, but questions may capture identifying information. Participation accepts that information may be publicly displayed and analysed by authorised staff and relevant consultants. Other personal information uses and disclosures are limited by the published notice.",
       "sourceUrl": "https://www.connectingmackay.com.au/mobile-library-survey",
       "checked": "2026-11-07",
-      "verification": "Fresh official project page read on 7 November 2026. The specific current invitation and contribution method were verified; no response was submitted.",
+      "verification": "30 December 2026. Council has closed the survey for review. It retains the 30 November cutoff.",
       "connections": [],
       "priority": 0,
       "groups": [],
@@ -8702,12 +8702,31 @@
           "url": "https://www.connectingmackay.com.au/mobile-library-survey",
           "title": "Official participation invitation",
           "supports": "Purpose, responsible council, invitation, method, published timing and participation conditions.",
-          "access": "Fresh official page read"
+          "access": "Fresh official page read",
+          "reviews": [
+            {
+              "url": "https://www.connectingmackay.com.au/mobile-library-survey",
+              "title": "Council update",
+              "checked": "2026-12-30",
+              "access": "Official page read directly on 30 December 2026",
+              "supports": "Closure of this round"
+            }
+          ]
         }
       ],
       "topics": [
         "community",
         "libraries"
+      ],
+      "statusChecked": "2026-12-30",
+      "statusHistory": [
+        {
+          "status": "open",
+          "checked": "2026-11-07",
+          "verification": "Fresh official project page read on 7 November 2026. The specific current invitation and contribution method were verified; no response was submitted.",
+          "method": "Complete the online survey linked on the project page. Hard-copy surveys are available on request from the Mobile Library or a library branch. The consultation runs from 9am on 1 November to 11:59pm on 30 November 2026.",
+          "reviewDetails": "Fresh official project page read on 7 November 2026. The specific current invitation and contribution method were verified; no response was submitted. Status and extensions rechecked on 30 December 2026."
+        }
       ]
     },
     {
