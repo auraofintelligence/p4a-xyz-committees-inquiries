@@ -87344,6 +87344,55 @@
         "nativeSourceAccess"
       ],
       "uncertaintyReason": "The full official invitation was readable through the web reader, but the native request returned a 403 access challenge."
+    },
+    {
+      "id": "tas-crayfish-permit-comments-2026",
+      "title": "Freshwater crayfish research permit comments",
+      "jurisdiction": "tas",
+      "participationLevel": "state",
+      "kind": "government consultation",
+      "body": "Scientific Research Permits, Department of Natural Resources and Environment Tasmania",
+      "place": "Tasmania",
+      "status": "open",
+      "purpose": "Comment on the relevance, methods and ecological sustainability of the University of Tasmania proposal to study freshwater crayfish distribution and conservation needs.",
+      "method": "Email Scientific.Permits@nre.tas.gov.au with your name and contact details. The department also lists post and fax.",
+      "opens": null,
+      "deadline": {
+        "date": "2027-01-02",
+        "time": null,
+        "timezone": null,
+        "precision": "date",
+        "note": "The department says before close of business, but 2 January falls on Saturday. No hour, time zone or alternative date is given."
+      },
+      "eligibility": "Community members can comment. Animal ethics committees assess welfare concerns.",
+      "disclosure": "Name and contact details are required. Publication and confidentiality arrangements were not stated.",
+      "sourceUrl": "https://nre.tas.gov.au/wildlife-management/forms-permits-and-fees/scientific-permits-for-fauna/scientific-permits-(fauna)-applications-for-public-comment/freshwater-crayfish-(astacopsis-spp-)",
+      "checked": "2027-01-01",
+      "verification": "The individual notice and department listing agree on the date. Neither supplies an opening date.",
+      "sources": [
+        {
+          "url": "https://nre.tas.gov.au/wildlife-management/forms-permits-and-fees/scientific-permits-for-fauna/scientific-permits-(fauna)-applications-for-public-comment/freshwater-crayfish-(astacopsis-spp-)",
+          "title": "Freshwater crayfish permit invitation",
+          "access": "Direct HTTPS 200 on 1 January 2027",
+          "supports": "Research scope, contact and closing date as printed"
+        },
+        {
+          "url": "https://nre.tas.gov.au/wildlife-management/forms-permits-and-fees/scientific-permits-for-fauna/scientific-permits-(fauna)-applications-for-public-comment",
+          "title": "Public comments on fauna permit applications",
+          "access": "Direct HTTPS 200 on 1 January 2027",
+          "supports": "Written comments, required details and timing"
+        }
+      ],
+      "parliamentary": false,
+      "groups": [],
+      "connections": [],
+      "priority": 0,
+      "relatedLinks": [],
+      "uncertaintyFields": [
+        "deadline",
+        "disclosure"
+      ],
+      "uncertaintyReason": "The Saturday cutoff hour and publication of responses are unclear."
     }
   ],
   "navigationPolicy": "Select a responsible jurisdiction first. Australia is federal only; each state participation view is state level only. All committees is a separate view within each parliament. Councils have a state/territory chooser and individual council profiles. There is no combined human opportunity view. Current and uncertain records are visible by default. Closed rounds stay in the responsible parliament or council archive.",
