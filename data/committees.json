@@ -49,7 +49,7 @@
     },
     {
       "jurisdiction": "sa",
-      "sourceUrl": "https://www.parliament.sa.gov.au/en/Committees/Committees-List",
+      "sourceUrl": "https://www.parliament.sa.gov.au/en/Committees/Committees-Detail",
       "checked": "2026-11-07",
       "listedCount": 21,
       "note": "All 19 current committee entries and current/future inquiry folders were enumerated through the Parliament’s official public API. Its house field identifies administration and does not always establish the full membership composition.",
