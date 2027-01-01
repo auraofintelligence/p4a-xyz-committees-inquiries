@@ -10898,9 +10898,9 @@
       "id": "charters-towers-cbd-visioning-2026-business",
       "title": "Business and property-owner CBD visioning session",
       "kind": "Council master-plan workshop",
-      "status": "upcoming",
+      "status": "closed",
       "purpose": "Share ideas for the future of the Charters Towers CBD.",
-      "method": "RSVP through the project page by 11 November, then attend the Arthur Titley Centre session on 18 November.",
+      "method": "Original method. RSVP through the project page by 11 November, then attend the Arthur Titley Centre session on 18 November.",
       "eligibility": "Business owners and operators, CBD property owners and others with an interest in the town centre.",
       "disclosure": "Ideas are shared in a group session. Council intends to report consultation themes; identifiable response publication and photography terms were not confirmed.",
       "body": "Charters Towers Regional Council",
@@ -10926,17 +10926,36 @@
           "url": "https://haveyoursay.charterstowers.qld.gov.au/charters-towers-cbd-masterplan",
           "title": "Official participation invitation",
           "access": "Direct official source read",
-          "supports": "Purpose, method and stated participation conditions"
+          "supports": "Purpose, method and stated participation conditions",
+          "reviews": [
+            {
+              "url": "https://haveyoursay.charterstowers.qld.gov.au/charters-towers-cbd-masterplan",
+              "title": "Council update",
+              "checked": "2026-12-30",
+              "access": "Official page read directly on 30 December 2026",
+              "supports": "Closure of this round"
+            }
+          ]
         }
       ],
-      "verification": "The updated official project text directly publishes both sessions, the venue and the RSVP date.",
+      "verification": "30 December 2026. Council confirms the 18 November morning business session has concluded. The earlier deadline was for registration.",
       "event": {
         "date": "2026-11-18",
         "starts": "07:00",
         "ends": "08:30",
         "timezone": null,
         "note": "No explicit timezone is published."
-      }
+      },
+      "statusChecked": "2026-12-30",
+      "statusHistory": [
+        {
+          "status": "upcoming",
+          "checked": "2026-11-07",
+          "verification": "The updated official project text directly publishes both sessions, the venue and the RSVP date.",
+          "method": "RSVP through the project page by 11 November, then attend the Arthur Titley Centre session on 18 November.",
+          "reviewDetails": "The updated official project text directly publishes both sessions, the venue and the RSVP date. Status and extensions rechecked on 30 December 2026."
+        }
+      ]
     },
     {
       "id": "charters-towers-cbd-visioning-2026-community",
