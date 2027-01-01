@@ -86239,9 +86239,9 @@
       "kind": "government consultation",
       "body": "South Australian National Parks and Wildlife Service, Department for Environment and Water",
       "place": "Western and Central Kangaroo Island, South Australia",
-      "status": "open",
+      "status": "closed",
       "purpose": "Comment on amendments to park management zoning, maps, rebuilt facilities and conservation priorities across 15 parks and wilderness protection areas.",
-      "method": "Read the draft and use the YourSAy survey, which requires login, email DEWProtectedAreaManagement@sa.gov.au with Parks of Western and Central KI Management Plan Draft Amendment in the subject, or post a written response to the Department for Environment and Water, GPO Box 1047, Adelaide SA 5001. The page provides both Park Planning and Visitor Experience Branch and Protected Area Policy Unit postal attention details.",
+      "method": "Former method. Read the draft and use the YourSAy survey, which requires login, email DEWProtectedAreaManagement@sa.gov.au with Parks of Western and Central KI Management Plan Draft Amendment in the subject, or post a written response to the Department for Environment and Water, GPO Box 1047, Adelaide SA 5001. The page provides both Park Planning and Visitor Experience Branch and Protected Area Policy Unit postal attention details.",
       "opens": "2026-09-30",
       "deadline": {
         "date": "2026-12-31",
@@ -86254,20 +86254,36 @@
       "disclosure": "Submissions may be published on the department website unless confidentiality is requested. Published responses exclude personal names and contact details but include group or organisation names. Confidential responses may still be accessed under Freedom of Information laws.",
       "sourceUrl": "https://yoursay.sa.gov.au/western-ki-management-plan-amendment",
       "checked": "2026-12-18",
-      "verification": "The native official invitation returned HTTPS 200 on 18 December 2026. Its lifecycle marks Open active and its date panel gives 30 September to 31 December 2026. The public eligibility, written response routes and project-specific disclosure notice were read. The first survey page requires signup or login; no response, registration or later survey branch was attempted.",
+      "verification": "1 January 2027. YourSAy confirms the 31 December feedback round has closed for evaluation.",
       "sources": [
         {
           "url": "https://yoursay.sa.gov.au/western-ki-management-plan-amendment",
           "title": "Official Kangaroo Island park management plan amendment invitation",
           "access": "Native HTTPS 200 directly read on 18 December 2026",
-          "supports": "Active Open lifecycle; 30 September opening and 31 December 2026 closing dates; public eligibility; survey login barrier; email and postal response routes; publication opt-out and Freedom of Information qualification"
+          "supports": "Active Open lifecycle; 30 September opening and 31 December 2026 closing dates; public eligibility; survey login barrier; email and postal response routes; publication opt-out and Freedom of Information qualification",
+          "reviews": [
+            {
+              "checked": "2027-01-01",
+              "access": "Official public page checked directly",
+              "supports": "YourSAy confirms the 31 December feedback round has closed for evaluation."
+            }
+          ]
         }
       ],
       "parliamentary": false,
       "groups": [],
       "connections": [],
       "priority": 0,
-      "relatedLinks": []
+      "relatedLinks": [],
+      "statusHistory": [
+        {
+          "status": "open",
+          "method": "Read the draft and use the YourSAy survey, which requires login, email DEWProtectedAreaManagement@sa.gov.au with Parks of Western and Central KI Management Plan Draft Amendment in the subject, or post a written response to the Department for Environment and Water, GPO Box 1047, Adelaide SA 5001. The page provides both Park Planning and Visitor Experience Branch and Protected Area Policy Unit postal attention details.",
+          "checked": "2026-12-18",
+          "verification": "The native official invitation returned HTTPS 200 on 18 December 2026. Its lifecycle marks Open active and its date panel gives 30 September to 31 December 2026. The public eligibility, written response routes and project-specific disclosure notice were read. The first survey page requires signup or login; no response, registration or later survey branch was attempted."
+        }
+      ],
+      "statusChecked": "2027-01-01"
     },
     {
       "id": "tas-crown-lands-miscellaneous-amendments-bill-2026",
