@@ -9081,9 +9081,9 @@
       "councilId": "qld-council-3220",
       "kind": "council consultation",
       "body": "Fraser Coast Regional Council",
-      "status": "open",
+      "status": "unverified",
       "purpose": "Identify community priorities and ideas for the future design and features of Ernie Organ Park in Torquay.",
-      "method": "Contribute to the public online ideas questions, or attend Play Date in the Park on Sunday 8 November 2026, 10am to 1pm, at Ernie Organ Park. Online engagement closes 13 November.",
+      "method": "Original method. Contribute to the public online ideas questions, or attend Play Date in the Park on Sunday 8 November 2026, 10am to 1pm, at Ernie Organ Park. Online engagement closes 13 November.",
       "deadline": {
         "date": "2026-11-13",
         "time": null,
@@ -9095,7 +9095,7 @@
       "disclosure": "Online contributions are publicly displayed with screen names and dates, and can receive agree/disagree votes. Do not include private or identifying experiences in an idea. Arrangements for recording comments at the park event were not established.",
       "sourceUrl": "https://haveyoursay.frasercoast.qld.gov.au/play-date-park-ernie-organ-park-redevelopment",
       "checked": "2026-11-07",
-      "verification": "Fresh official detail read including live public ideas dated 7 November 2026, registration prompt, event details and date-only online closure.",
+      "verification": "Status and extensions checked 30 December 2026.",
       "connections": [],
       "priority": 0,
       "groups": [],
@@ -9105,13 +9105,38 @@
           "url": "https://haveyoursay.frasercoast.qld.gov.au/play-date-park-ernie-organ-park-redevelopment",
           "title": "Official participation invitation",
           "supports": "Purpose, responsible council, invitation, method, published timing and participation conditions.",
-          "access": "Fresh official page read"
+          "access": "Fresh official page read",
+          "reviews": [
+            {
+              "url": "https://haveyoursay.frasercoast.qld.gov.au/play-date-park-ernie-organ-park-redevelopment",
+              "title": "Council update",
+              "checked": "2026-12-30",
+              "access": "Official page read directly on 30 December 2026",
+              "supports": "Published dates and current uncertainty"
+            }
+          ]
         }
       ],
       "topics": [
         "community",
         "parks",
         "accessibility"
+      ],
+      "statusChecked": "2026-12-30",
+      "uncertaintyReason": "Council marks the 13 November closing stage complete, but the board shows later activity. No revised cutoff or ongoing acceptance was verified.",
+      "uncertaintyFields": [
+        "status",
+        "method",
+        "deadline"
+      ],
+      "statusHistory": [
+        {
+          "status": "open",
+          "checked": "2026-11-07",
+          "verification": "Fresh official detail read including live public ideas dated 7 November 2026, registration prompt, event details and date-only online closure.",
+          "method": "Contribute to the public online ideas questions, or attend Play Date in the Park on Sunday 8 November 2026, 10am to 1pm, at Ernie Organ Park. Online engagement closes 13 November.",
+          "reviewDetails": "Fresh official detail read including live public ideas dated 7 November 2026, registration prompt, event details and date-only online closure. Status and extensions rechecked on 30 December 2026."
+        }
       ]
     },
     {
