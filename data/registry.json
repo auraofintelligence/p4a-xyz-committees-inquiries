@@ -83649,7 +83649,7 @@
       "place": "New South Wales",
       "status": "open",
       "purpose": "Comment on three proposed determinations: Natural Temperate Grassland ecological community, eastern deserts fat-tailed gecko and Prasophyllum canobolense. These are preliminary proposals, not final listing decisions.",
-      "method": "Email scientific.committee@dcceew.nsw.gov.au or post comments to the committee at Locked Bag 5022, Parramatta NSW 2124.",
+      "method": "Sign your submission and provide a return address. Use Word or PDF for email. Email scientific.committee@dcceew.nsw.gov.au or post comments to the committee at Locked Bag 5022, Parramatta NSW 2124.",
       "opens": "2026-11-27",
       "deadline": {
         "date": "2027-02-19",
@@ -83662,13 +83662,27 @@
       "disclosure": "Publication, confidentiality and detailed response-tool collection conditions were not confirmed from the readable invitation. Check the official response notice before contributing.",
       "sourceUrl": "https://www.nsw.gov.au/have-your-say/threatened-species-determinations-27-nov-2026",
       "checked": "2026-12-04",
-      "verification": "The named official invitation was read through ordinary native HTTPS on 4 December 2026 after enumeration of the public NSW finder. Only this contribution round is represented; no approval, final listing, operational road change, attendance or completed event is inferred. Literal dates, times and source conflicts are preserved.",
+      "verification": "Submission instructions rechecked 30 December 2026.",
       "sources": [
         {
           "url": "https://www.nsw.gov.au/have-your-say/threatened-species-determinations-27-nov-2026",
           "title": "Specific official NSW Government invitation",
           "access": "Ordinary native HTTPS 200 on 4 December 2026",
-          "supports": "Named invitation, scope, method, eligibility and literal deadline or stated uncertainty"
+          "supports": "Named invitation, scope, method, eligibility and literal deadline or stated uncertainty",
+          "reviews": [
+            {
+              "url": "https://www.nsw.gov.au/have-your-say/threatened-species-determinations-27-nov-2026",
+              "title": "Specific invitation recheck",
+              "access": "Direct HTTPS 200 on 30 December 2026",
+              "supports": "Existing deadline, email and postal address"
+            }
+          ]
+        },
+        {
+          "url": "https://www.environment.nsw.gov.au/topics/animals-and-plants/threatened-species/nsw-threatened-species-scientific-committee/determinations/preliminary-determinations",
+          "title": "NSW Scientific Committee guidance",
+          "access": "Direct HTTPS 200 on 30 December 2026",
+          "supports": "Signature, return address and email format"
         }
       ],
       "parliamentary": false,
@@ -83679,7 +83693,17 @@
       "uncertaintyFields": [
         "disclosure"
       ],
-      "uncertaintyReason": "Unconfirmed fields are identified in the method, deadline and disclosure notes. Unprinted times/timezones and unread response-tool conditions are not inferred."
+      "uncertaintyReason": "Check disclosure terms before responding.",
+      "scopedReviewChecked": "2026-12-30",
+      "methodChecked": "2026-12-30",
+      "methodReviewHistory": [
+        {
+          "verified": "2026-12-04",
+          "previousMethod": "Email scientific.committee@dcceew.nsw.gov.au or post comments to the committee at Locked Bag 5022, Parramatta NSW 2124.",
+          "verification": "The named official invitation was read through ordinary native HTTPS on 4 December 2026 after enumeration of the public NSW finder. Only this contribution round is represented; no approval, final listing, operational road change, attendance or completed event is inferred. Literal dates, times and source conflicts are preserved. Checked 30 December 2026. The invitation retains the recorded cutoff and the committee gives additional submission instructions.",
+          "priorUncertainty": "Unconfirmed fields are identified in the method, deadline and disclosure notes. Unprinted times/timezones and unread response-tool conditions are not inferred."
+        }
+      ]
     },
     {
       "id": "nsw-clarence-river-water-sharing-plan-2026",
