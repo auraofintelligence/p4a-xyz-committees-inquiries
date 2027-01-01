@@ -4589,9 +4589,9 @@
       "councilId": "wa-council-51190",
       "kind": "council consultation",
       "body": "City of Bunbury, developing its RAP with Marrak Holdings",
-      "status": "open",
+      "status": "closed",
       "purpose": "Identify priorities and actions for the next Reconciliation Action Plan, including culture, heritage, relationships and partnerships.",
-      "method": "Complete the official survey; anonymous completion is offered.",
+      "method": "Former method. Complete the official survey; anonymous completion is offered.",
       "deadline": {
         "date": "2026-11-23",
         "time": null,
@@ -4602,7 +4602,7 @@
       "disclosure": "Survey responses are strictly confidential and may be anonymous. Project team, Marrak Holdings and RAP Working Group review them; findings reported as a community summary.",
       "sourceUrl": "https://communityconnect.bunbury.wa.gov.au/help-shape-bunburys-reconciliation-journey",
       "checked": "2026-11-07",
-      "verification": "Official page gives Monday 23 November 2026, with no clock time.",
+      "verification": "1 January 2027. Council confirms the survey is closed. The 23 November cutoff is unchanged.",
       "connections": [],
       "priority": 0,
       "groups": [],
@@ -4612,9 +4612,25 @@
           "url": "https://communityconnect.bunbury.wa.gov.au/help-shape-bunburys-reconciliation-journey",
           "title": "Official project invitation",
           "supports": "Official page gives Monday 23 November 2026, with no clock time.",
-          "access": "Direct official page reviewed"
+          "access": "Direct official page reviewed",
+          "reviews": [
+            {
+              "checked": "2027-01-01",
+              "access": "Official public page checked directly",
+              "supports": "Council confirms the survey is closed. The 23 November cutoff is unchanged."
+            }
+          ]
         }
-      ]
+      ],
+      "statusHistory": [
+        {
+          "status": "open",
+          "method": "Complete the official survey; anonymous completion is offered.",
+          "checked": "2026-11-07",
+          "verification": "Official page gives Monday 23 November 2026, with no clock time."
+        }
+      ],
+      "statusChecked": "2027-01-01"
     },
     {
       "id": "onkaparinga-road-network-plan",
