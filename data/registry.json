@@ -3057,7 +3057,7 @@
       "publicity": "The committee decides publication. Request publication with/without name, or partial/full confidentiality with reasons; a request is considered, not guaranteed. Hearing invitations are decided by the committee.",
       "sourceUrl": "https://www.parliament.nsw.gov.au/parliamentary-business/committees/inquiry-details?committeeInquiryId=3216",
       "sourceDateChecked": "2026-11-06",
-      "verification": "direct official page; Both are the two results on the official open-submissions index, and each direct page says it is receiving submissions. Scoped 2 December venue reconciliation: the current official retrieved page names Dubbo RSL for the advertised 1 December hearing. The earlier date and all other events are retained. No hearing completion or transcript contents are asserted.",
+      "verification": "Parliament confirmed the Singleton venue on the inquiry page read on 1 January 2027. The 20 January Griffith venue remains unconfirmed.",
       "evidenceNote": "Both are the two results on the official open-submissions index, and each direct page says it is receiving submissions.",
       "guidanceUrl": "https://www.parliament.nsw.gov.au/_media/documents/lc/lc-committees/Factsheet_Making-a-submission.pdf",
       "checked": "2026-11-06",
@@ -3073,7 +3073,16 @@
           "url": "https://www.parliament.nsw.gov.au/parliamentary-business/committees/inquiry-details?committeeInquiryId=3216",
           "title": "Official inquiry or participation invitation",
           "access": "Primary source reviewed; any unresolved field is noted above",
-          "supports": "Purpose, responsible body, participation route and source-specific conditions"
+          "supports": "Purpose, responsible body, participation route and source-specific conditions",
+          "reviews": [
+            {
+              "url": "https://www.parliament.nsw.gov.au/parliamentary-business/committees/inquiry-details?committeeInquiryId=3216",
+              "title": "NSW Parliament hearings",
+              "checked": "2027-01-01",
+              "access": "Official reader. Native HTTP 403.",
+              "supports": "16 December venue, schedule and transcript links"
+            }
+          ]
         },
         {
           "url": "https://www.parliament.nsw.gov.au/_media/documents/lc/lc-committees/Factsheet_Making-a-submission.pdf",
@@ -3112,7 +3121,7 @@
         },
         {
           "date": "2026-12-16",
-          "label": "Hearing - Venue to be announced, Singleton"
+          "label": "Hearing - Singleton Civic Centre, 12 Queen St, Singleton NSW 2330"
         },
         {
           "date": "2027-01-20",
@@ -3123,7 +3132,17 @@
           "label": "Hearing - Macquarie Room, Parliament House, Sydney"
         }
       ],
-      "hearingVenueChecked": "2026-12-02"
+      "hearingVenueChecked": "2027-01-01",
+      "hearingVenueHistory": [
+        {
+          "previous": {
+            "date": "2026-12-16",
+            "label": "Hearing - Venue to be announced, Singleton"
+          },
+          "earlierVenueCheck": "2026-12-02",
+          "verification": "direct official page; Both are the two results on the official open-submissions index, and each direct page says it is receiving submissions. Scoped 2 December venue reconciliation: the current official retrieved page names Dubbo RSL for the advertised 1 December hearing. The earlier date and all other events are retained. No hearing completion or transcript contents are asserted."
+        }
+      ]
     },
     {
       "id": "tas-lc-elections-2026",

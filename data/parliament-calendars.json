@@ -134,7 +134,7 @@
       "dates": [
         {"start": "2026-12-01", "title": "Firearms Legislation Amendment (Reforms Repeal) Bill", "note": "Dubbo RSL.", "url": "https://www.parliament.nsw.gov.au/parliamentary-business/committees/inquiry-details?committeeInquiryId=3216"},
         {"start": "2026-12-07", "title": "Firearms bill hearing", "note": "Macquarie Room, Sydney."},
-        {"start": "2026-12-16", "title": "Firearms bill hearing", "note": "Singleton. Venue pending."},
+        {"start": "2026-12-16", "title": "Firearms bill hearing", "note": "Singleton Civic Centre, 12 Queen St. Venue checked 1 January 2027.", "venueChecked": "2027-01-01", "previousVenueNote": "Singleton. Venue pending.", "url": "https://www.parliament.nsw.gov.au/parliamentary-business/committees/inquiry-details?committeeInquiryId=3216"},
         {"start": "2027-01-20", "title": "Firearms bill hearing", "note": "Griffith. Venue pending."},
         {"start": "2027-02-02", "title": "Firearms bill hearing", "note": "Macquarie Room, Sydney."}
       ],
