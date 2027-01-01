@@ -39552,9 +39552,9 @@
       "councilId": "nsw-council-11520",
       "kind": "council consultation",
       "body": "City of Canada Bay Council",
-      "status": "open",
+      "status": "unverified",
       "purpose": "Share website tasks, navigation needs and assistive-technology requirements.",
-      "method": "Complete the public website user survey. An optional competition asks for contact details separately within the form.",
+      "method": "Previously advertised. Complete the public website user survey. An optional competition asks for contact details separately within the form.",
       "deadline": {
         "date": "2026-12-31",
         "time": null,
@@ -39566,7 +39566,7 @@
       "disclosure": "The reviewed portal policy says personal information is used by Council and its members, staff and agents unless law authorises or requires otherwise. Social Pinpoint also processes site information. The invitation does not promise that individual submissions will be confidential.",
       "sourceUrl": "https://www.collaborate.canadabay.nsw.gov.au/council-website-review",
       "checked": "2026-11-07",
-      "verification": "Current Open directory listing and full active blank 2026 survey read. The form configuration gives 31 December 2026; no human closing hour was published.",
+      "verification": "Status checked 1 January 2027.",
       "connections": [],
       "priority": 0,
       "groups": [],
@@ -39576,10 +39576,30 @@
           "url": "https://www.collaborate.canadabay.nsw.gov.au/council-website-review",
           "title": "Official participation invitation",
           "supports": "Purpose, responsible body, published participation methods and dates",
-          "access": "Direct official page read"
+          "access": "Direct official page read",
+          "reviews": [
+            {
+              "checked": "2027-01-01",
+              "access": "Official public page checked directly",
+              "supports": "Form settings still show 31 December. Continued acceptance and competition terms remain unverified."
+            }
+          ]
         }
       ],
-      "uncertaintyReason": "The date comes from the public response tool configuration; the detail has no separate written deadline. Optional competition terms were linked but not separately reviewed."
+      "uncertaintyReason": "Form settings still show 31 December. Continued acceptance and competition terms remain unverified.",
+      "statusHistory": [
+        {
+          "status": "open",
+          "method": "Complete the public website user survey. An optional competition asks for contact details separately within the form.",
+          "checked": "2026-11-07",
+          "uncertaintyReason": "The date comes from the public response tool configuration; the detail has no separate written deadline. Optional competition terms were linked but not separately reviewed.",
+          "verification": "Current Open directory listing and full active blank 2026 survey read. The form configuration gives 31 December 2026; no human closing hour was published."
+        }
+      ],
+      "statusChecked": "2027-01-01",
+      "uncertaintyFields": [
+        "status"
+      ]
     },
     {
       "id": "canada-bay-community-engagement-strategy-2026",
