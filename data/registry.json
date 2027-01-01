@@ -7123,9 +7123,9 @@
       "councilId": "qld-council-3430",
       "kind": "council consultation",
       "body": "City of Gold Coast",
-      "status": "open",
+      "status": "closed",
       "purpose": "Comment on the proposed pump track upgrade and facilities for different riding abilities.",
-      "method": "Review the concept and complete the online survey.",
+      "method": "Original method. Review the concept and complete the online survey.",
       "deadline": {
         "date": "2026-11-16",
         "time": null,
@@ -7137,7 +7137,7 @@
       "disclosure": "Personal details are voluntary. Council uses feedback for survey administration, analysis and reporting, and may engage contractors. The privacy notice does not promise that individual contributions will remain confidential. Review the collection notice before submitting.",
       "sourceUrl": "https://gchaveyoursay.com.au/tugun-pump-track",
       "checked": "2026-11-07",
-      "verification": "Fresh direct project and current survey pages were read. The homepage lists this under Open for feedback. No form was submitted.",
+      "verification": "30 December 2026. Council marks the Tugun survey closed after the 16 November deadline.",
       "connections": [],
       "priority": 0,
       "groups": [],
@@ -7147,7 +7147,16 @@
           "url": "https://gchaveyoursay.com.au/tugun-pump-track",
           "title": "Tugun Pump Track Upgrade",
           "supports": "Current invitation, purpose and date-only closing date",
-          "access": "Direct official public page reviewed"
+          "access": "Direct official public page reviewed",
+          "reviews": [
+            {
+              "url": "https://gchaveyoursay.com.au/tugun-pump-track",
+              "title": "Council update",
+              "checked": "2026-12-30",
+              "access": "Official page read directly on 30 December 2026",
+              "supports": "Closure of this round"
+            }
+          ]
         },
         {
           "url": "https://gchaveyoursay.com.au/tugun-pump-track/surveys/survey",
@@ -7160,6 +7169,16 @@
           "title": "GC Have Your Say privacy",
           "supports": "Collection, use and disclosure conditions",
           "access": "Direct official public page reviewed"
+        }
+      ],
+      "statusChecked": "2026-12-30",
+      "statusHistory": [
+        {
+          "status": "open",
+          "checked": "2026-11-07",
+          "verification": "Fresh direct project and current survey pages were read. The homepage lists this under Open for feedback. No form was submitted.",
+          "method": "Review the concept and complete the online survey.",
+          "reviewDetails": "Fresh direct project and current survey pages were read. The homepage lists this under Open for feedback. No form was submitted. Status and extensions rechecked on 30 December 2026."
         }
       ]
     },
