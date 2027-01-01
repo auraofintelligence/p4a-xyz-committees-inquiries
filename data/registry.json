@@ -3314,23 +3314,23 @@
       "jurisdiction": "sa",
       "level": "state-territory",
       "kind": "royal commission",
-      "status": "unverified",
+      "status": "closed",
       "purpose": "Help choose inquiry priorities across AI, public services, innovation, work, education and trust. Data centres, national security, copyright and primarily Commonwealth matters are outside this commission's scope.",
       "body": "South Australian Royal Commission into Artificial Intelligence",
-      "method": "Register and write/upload through the official online submission tool. Written submissions are not accepted by email.",
+      "method": "Former method. Register and write or upload via the submission tool. No email submissions.",
       "deadline": {
         "date": "2026-11-30",
         "time": null,
         "timezone": null,
         "precision": "date",
-        "timezoneNote": "Official Scoping Paper requests submissions by30 November 2026; no time or timezone is stated there. Do not reuse third-party11:59pm claims."
+        "timezoneNote": "The Scoping Paper gave 30 November 2026 without an hour or time zone. The response form displayed 4 December. Both dates have passed."
       },
       "eligibility": "South Australians, other Australians and international perspectives relevant to AI's impacts in South Australia. Online registration required.",
       "publicity": "Written submissions are published by default. Request anonymity or partial/full confidentiality with reasons; considered case by case. Registration username is public on platform.",
       "sourceUrl": "https://www.royalcommissionai.sa.gov.au/news/first-call-for-ai-royal-commission-submissions",
       "submissionUrl": "https://engage.royalcommissionai.sa.gov.au/make-submission",
       "sourceDateChecked": "2026-11-06",
-      "verification": "direct official page, Scoping Paper and practice guidelines; Official news confirms open call; Scoping Paper p18 confirms30 November date and default publication.",
+      "verification": "Scoping closed. The Commission reported on 7 December. Checked 30 December 2026.",
       "evidenceNote": "Official news confirms open call; Scoping Paper p18 confirms30 November date and default publication.",
       "guidanceUrl": "https://www.royalcommissionai.sa.gov.au/publications",
       "deadlineSourceUrl": "https://www.royalcommissionai.sa.gov.au/_resources/documents/RCAI_Scoping_Paper.pdf",
@@ -3367,12 +3367,41 @@
           "title": "Official submission guidance",
           "access": "reviewed",
           "supports": "Participation conditions and supporting evidence"
+        },
+        {
+          "url": "https://engage.royalcommissionai.sa.gov.au/make-submission",
+          "title": "Scoping Paper submission form",
+          "access": "Direct form settings and indexed official closure label checked on 30 December 2026",
+          "supports": "The visible timeline retains 30 November. The form end date and indexed closure label agree on 4 December.",
+          "checked": "2026-12-30"
+        },
+        {
+          "url": "https://www.royalcommissionai.sa.gov.au/news/strong-response-to-scoping-paper",
+          "title": "Commission report on the first phase",
+          "access": "Official page read over HTTPS on 30 December 2026",
+          "supports": "Responses received and next engagement stage",
+          "checked": "2026-12-30"
         }
       ],
       "relatedLinks": [],
-      "statusChecked": "2026-12-02",
-      "uncertaintyReason": "The recorded response deadline has elapsed, but a current closure or extension was not verified. The accessible official page retains invitation wording and native origin access returned 403.",
-      "statusNote": "Acceptance rechecked 2 December 2026. The published 2026-11-30 response deadline has passed. An official retrieved copy labelled today still retains invitation wording; ordinary native HTTPS returned 403. This record is uncertain pending current closure, extension or late-acceptance evidence. It does not declare that the inquiry or process ended. Earlier purpose, method, privacy and source-review dates are retained."
+      "statusChecked": "2026-12-30",
+      "uncertaintyReason": "The paper and form had different deadlines.",
+      "statusNote": "The paper requested responses by 30 November. The form closed on 4 December at 11:59 pm, zone unstated. Stage 1 is separate.",
+      "statusHistory": [
+        {
+          "status": "unverified",
+          "checked": "2026-11-06",
+          "verification": "direct official page, Scoping Paper and practice guidelines; Official news confirms open call; Scoping Paper p18 confirms30 November date and default publication.",
+          "method": "Register and write/upload through the official online submission tool. Written submissions are not accepted by email.",
+          "deadline": {
+            "date": "2026-11-30",
+            "time": null,
+            "timezone": null,
+            "precision": "date",
+            "timezoneNote": "Official Scoping Paper requests submissions by30 November 2026; no time or timezone is stated there. Do not reuse third-party11:59pm claims."
+          }
+        }
+      ]
     },
     {
       "id": "tas-electoral-amendment-2025",
