@@ -9333,19 +9333,19 @@
       "body": "Livingstone Shire Council",
       "status": "unverified",
       "purpose": "Bring community and creative-sector insights into a new Livingstone arts and culture strategy.",
-      "method": "The main invitation asks people to register interest in the consultation by 13 November 2026. A conflicting older cutoff remains in the published form configuration, so actual current form acceptance needs confirmation.",
+      "method": "The invitation requested expressions of interest via the project page. No later registration route was verified.",
       "deadline": {
-        "date": "2026-11-13",
+        "date": "2026-11-30",
         "time": null,
         "timezone": null,
         "precision": "date",
-        "note": "Main page says 13 November 2026, without a time or timezone. The embedded form retains an older 25 September cutoff, making current acceptance uncertain."
+        "note": "The invitation and key dates now agree on 30 November, a Monday. The text calls it Friday. The key dates and form show different hours. The 7 November check found 13 November and an older 25 September form date."
       },
       "eligibility": "Individuals, community groups, artists, cultural organisations, businesses and others interested in arts and culture in Livingstone Shire.",
       "disclosure": "Expressing interest consents to sharing contact details with the appointed consultant solely for contacting the person about strategy consultation. Whether names or eventual contributions are published was not established.",
       "sourceUrl": "https://getinvolved.livingstone.qld.gov.au/expression-interest-consultation-lsc-arts-culture-strategy",
       "checked": "2026-11-07",
-      "verification": "Fresh official page updated 30 October 2026 read. Explicit main-text invitation and personal information sharing notice checked; older embedded form date is disclosed rather than ignored. Coordinating researcher also checked the live rendered browser: the main invitation remains, but no participation form or submit tool is visible. The page contact email is not treated as a confirmed application channel.",
+      "verification": "Status and extensions checked 30 December 2026.",
       "connections": [],
       "priority": 0,
       "groups": [],
@@ -9355,14 +9355,39 @@
           "url": "https://getinvolved.livingstone.qld.gov.au/expression-interest-consultation-lsc-arts-culture-strategy",
           "title": "Official participation invitation",
           "supports": "Purpose, responsible council, invitation, method, published timing and participation conditions.",
-          "access": "Fresh official page read"
+          "access": "Fresh official page read",
+          "reviews": [
+            {
+              "url": "https://getinvolved.livingstone.qld.gov.au/expression-interest-consultation-lsc-arts-culture-strategy",
+              "title": "Council update",
+              "checked": "2026-12-30",
+              "access": "Official page read directly on 30 December 2026",
+              "supports": "Published dates and current uncertainty"
+            }
+          ]
         }
       ],
       "topics": [
         "community",
         "arts"
       ],
-      "uncertaintyReason": "The main invitation announces 13 November, but an older embedded form cutoff remains and no application tool is visible in the live browser."
+      "uncertaintyReason": "Council now lists 30 November, with conflicting weekday and hour information. The date has passed and further registrations are unconfirmed.",
+      "statusChecked": "2026-12-30",
+      "uncertaintyFields": [
+        "status",
+        "method",
+        "deadline"
+      ],
+      "statusHistory": [
+        {
+          "status": "unverified",
+          "checked": "2026-11-07",
+          "verification": "Fresh official page updated 30 October 2026 read. Explicit main-text invitation and personal information sharing notice checked; older embedded form date is disclosed rather than ignored. Coordinating researcher also checked the live rendered browser: the main invitation remains, but no participation form or submit tool is visible. The page contact email is not treated as a confirmed application channel.",
+          "method": "The main invitation asks people to register interest in the consultation by 13 November 2026. A conflicting older cutoff remains in the published form configuration, so actual current form acceptance needs confirmation.",
+          "uncertaintyReason": "The main invitation announces 13 November, but an older embedded form cutoff remains and no application tool is visible in the live browser.",
+          "reviewDetails": "Fresh official page updated 30 October 2026 read. Explicit main-text invitation and personal information sharing notice checked; older embedded form date is disclosed rather than ignored. Coordinating researcher also checked the live rendered browser: the main invitation remains, but no participation form or submit tool is visible. The page contact email is not treated as a confirmed application channel. Status and extensions rechecked on 30 December 2026."
+        }
+      ]
     },
     {
       "id": "livingstone-school-holiday-program-activities",
