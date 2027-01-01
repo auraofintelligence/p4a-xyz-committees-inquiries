@@ -9086,9 +9086,9 @@
       "councilId": "qld-council-6370",
       "kind": "council consultation",
       "body": "Rockhampton Regional Council",
-      "status": "open",
+      "status": "closed",
       "purpose": "Review whether the framework for social impacts, community engagement and Community Benefit Agreements is clear, appropriate and transparent. It does not decide individual renewable energy approvals or the specific projects to be funded.",
-      "method": "Complete the linked online feedback survey. A facilitated community workshop is advertised for 17 November 2026, 5pm to 6pm at Southside Library, with a booking link on the official page.",
+      "method": "Original method. Complete the linked online feedback survey. A facilitated community workshop is advertised for 17 November 2026, 5pm to 6pm at Southside Library, with a booking link on the official page.",
       "deadline": {
         "date": "2026-12-06",
         "time": null,
@@ -9100,7 +9100,7 @@
       "disclosure": "Survey participation is voluntary. Council says information is used to gauge feedback and handled in accordance with privacy law. The invitation does not establish whether individual comments or names will be published.",
       "sourceUrl": "https://engage.rockhamptonregion.qld.gov.au/renewable-energy-community-benefit-policy",
       "checked": "2026-11-07",
-      "verification": "Fresh official detail page read on 7 November 2026. Current invitation and explicit deadline extension verified. A contradictory earlier date remains inside the survey introduction and is disclosed.",
+      "verification": "30 December 2026. Council marks the survey concluded. Its 6 December extension superseded the earlier 29 November date.",
       "connections": [
         {
           "type": "twinkle",
@@ -9123,7 +9123,16 @@
           "url": "https://engage.rockhamptonregion.qld.gov.au/renewable-energy-community-benefit-policy",
           "title": "Official participation invitation",
           "supports": "Purpose, responsible council, invitation, method, published timing and participation conditions.",
-          "access": "Fresh official page read"
+          "access": "Fresh official page read",
+          "reviews": [
+            {
+              "url": "https://engage.rockhamptonregion.qld.gov.au/renewable-energy-community-benefit-policy",
+              "title": "Council update",
+              "checked": "2026-12-30",
+              "access": "Official page read directly on 30 December 2026",
+              "supports": "Closure of this round"
+            }
+          ]
         }
       ],
       "topics": [
@@ -9141,6 +9150,17 @@
           "time": "17:00-18:00",
           "label": "Community workshop at Southside Library",
           "note": "Booking link on the official page; timezone not stated."
+        }
+      ],
+      "statusChecked": "2026-12-30",
+      "statusHistory": [
+        {
+          "status": "open",
+          "checked": "2026-11-07",
+          "verification": "Fresh official detail page read on 7 November 2026. Current invitation and explicit deadline extension verified. A contradictory earlier date remains inside the survey introduction and is disclosed.",
+          "method": "Complete the linked online feedback survey. A facilitated community workshop is advertised for 17 November 2026, 5pm to 6pm at Southside Library, with a booking link on the official page.",
+          "uncertaintyReason": "The main notice extends feedback to 6 December, while the embedded survey introduction retains 29 November. The explicit extension is displayed and the conflict remains visible.",
+          "reviewDetails": "Fresh official detail page read on 7 November 2026. Current invitation and explicit deadline extension verified. A contradictory earlier date remains inside the survey introduction and is disclosed. Status and extensions rechecked on 30 December 2026."
         }
       ]
     },
