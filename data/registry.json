@@ -8885,9 +8885,9 @@
       "councilId": "qld-council-7010",
       "kind": "council consultation",
       "body": "Townsville City Council",
-      "status": "open",
+      "status": "closed",
       "purpose": "Use local knowledge, shoreline observations and community priorities to guide erosion management, coastal adaptation and future Council decisions.",
-      "method": "Complete the Round 1 online survey on local coastline use, changes, priorities and management options. A feedback drop-in is advertised for 21 November 2026, 8am to 10am at Bushland Beach Playground.",
+      "method": "Original method. Complete the Round 1 online survey on local coastline use, changes, priorities and management options. A feedback drop-in is advertised for 21 November 2026, 8am to 10am at Bushland Beach Playground.",
       "deadline": {
         "date": "2026-11-30",
         "time": null,
@@ -8899,7 +8899,7 @@
       "disclosure": "Council will consider feedback in preparing the plan. For Rowes Bay to Pallarenda, a Consultation Outcomes Report will be published. The invitation does not establish whether individual survey responses or names are made public; check the survey notice before contributing.",
       "sourceUrl": "https://haveyoursay.townsville.qld.gov.au/bushland-beach-semp",
       "checked": "2026-11-07",
-      "verification": "Fresh official detail page read with the current round dates and Take Survey link. Future timeline descriptions of a closed review stage are not a present closure notice.",
+      "verification": "30 December 2026. Council confirms the Bushland Beach first round closed on 30 November. No new survey was verified.",
       "connections": [
         {
           "type": "twinkle",
@@ -8916,13 +8916,32 @@
           "url": "https://haveyoursay.townsville.qld.gov.au/bushland-beach-semp",
           "title": "Official participation invitation",
           "supports": "Purpose, responsible council, invitation, method, published timing and participation conditions.",
-          "access": "Fresh official page read"
+          "access": "Fresh official page read",
+          "reviews": [
+            {
+              "url": "https://haveyoursay.townsville.qld.gov.au/bushland-beach-semp",
+              "title": "Council update",
+              "checked": "2026-12-30",
+              "access": "Official page read directly on 30 December 2026",
+              "supports": "Closure of this round"
+            }
+          ]
         }
       ],
       "topics": [
         "environment",
         "climate",
         "community"
+      ],
+      "statusChecked": "2026-12-30",
+      "statusHistory": [
+        {
+          "status": "open",
+          "checked": "2026-11-07",
+          "verification": "Fresh official detail page read with the current round dates and Take Survey link. Future timeline descriptions of a closed review stage are not a present closure notice.",
+          "method": "Complete the Round 1 online survey on local coastline use, changes, priorities and management options. A feedback drop-in is advertised for 21 November 2026, 8am to 10am at Bushland Beach Playground.",
+          "reviewDetails": "Fresh official detail page read with the current round dates and Take Survey link. Future timeline descriptions of a closed review stage are not a present closure notice. Status and extensions rechecked on 30 December 2026."
+        }
       ]
     },
     {
